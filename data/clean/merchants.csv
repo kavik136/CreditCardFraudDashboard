@@ -1,0 +1,561 @@
+merchant_id,merchant_name,merchant_category,merchant_state,merchant_region,merchant_country,merchant_size
+ME00001,Summit Services 001,Department Store,Mizoram,Northeast,IN,Small business
+ME00002,Harbor Supply 002,Travel,Uttar Pradesh,North,IN,Mid-market
+ME00003,Harbor Stores 003,Department Store,Meghalaya,Northeast,IN,Mid-market
+ME00004,Pioneer Market 004,Utilities,INTL,International,GB,Small business
+ME00005,Northstar Services 005,Grocery,Bihar,East,IN,Small business
+ME00006,Northstar Retail 006,Dining,Haryana,North,IN,Enterprise
+ME00007,Cedar Point Services 007,Travel,Karnataka,South,IN,Mid-market
+ME00008,Blue Oak Digital 008,Entertainment,Tamil Nadu,South,IN,Mid-market
+ME00009,Cedar Point Stores 009,Utilities,Telangana,South,IN,Small business
+ME00010,Cedar Point Market 010,Department Store,Punjab,North,IN,Small business
+ME00011,Cedar Point Stores 011,Digital Goods,Sikkim,Northeast,IN,Enterprise
+ME00012,Northstar Services 012,Travel,Meghalaya,Northeast,IN,Small business
+ME00013,Metro Services 013,Department Store,Manipur,Northeast,IN,Small business
+ME00014,Northstar Stores 014,Dining,Gujarat,West,IN,Small business
+ME00015,Harbor Stores 015,Entertainment,Nagaland,Northeast,IN,Small business
+ME00016,Metro Digital 016,Gas & Fuel,Telangana,South,IN,Mid-market
+ME00017,Blue Oak Retail 017,Department Store,Manipur,Northeast,IN,Small business
+ME00018,Northstar Digital 018,Electronics,Andhra Pradesh,South,IN,Mid-market
+ME00019,Cedar Point Retail 019,Dining,Arunachal Pradesh,Northeast,IN,Small business
+ME00020,Northstar Services 020,Dining,Kerala,South,IN,Small business
+ME00021,Summit Supply 021,Entertainment,Mizoram,Northeast,IN,Small business
+ME00022,Harbor Digital 022,Gas & Fuel,Telangana,South,IN,Small business
+ME00023,Blue Oak Retail 023,Grocery,Meghalaya,Northeast,IN,Small business
+ME00024,Cedar Point Digital 024,Digital Goods,Telangana,South,IN,Mid-market
+ME00025,Northstar Retail 025,Pharmacy,Uttarakhand,North,IN,Small business
+ME00026,Metro Services 026,Travel,Goa,West,IN,Small business
+ME00027,Metro Market 027,Dining,INTL,International,GB,Small business
+ME00028,Metro Digital 028,Professional Services,Bihar,East,IN,Small business
+ME00029,Summit Market 029,Department Store,Jharkhand,East,IN,Small business
+ME00030,Summit Retail 030,Grocery,Bihar,East,IN,Mid-market
+ME00031,Cedar Point Market 031,Professional Services,Odisha,East,IN,Small business
+ME00032,Metro Stores 032,Grocery,Goa,West,IN,Small business
+ME00033,Harbor Services 033,Grocery,INTL,International,GB,Enterprise
+ME00034,Evergreen Market 034,Dining,INTL,International,US,Mid-market
+ME00035,Pioneer Retail 035,Pharmacy,Madhya Pradesh,Central,IN,Small business
+ME00036,Summit Supply 036,Digital Goods,Punjab,North,IN,Mid-market
+ME00037,Blue Oak Retail 037,Grocery,Rajasthan,North,IN,Small business
+ME00038,Harbor Market 038,Entertainment,West Bengal,East,IN,Small business
+ME00039,Metro Digital 039,Department Store,Haryana,North,IN,Mid-market
+ME00040,Summit Services 040,Entertainment,Uttar Pradesh,North,IN,Small business
+ME00041,Northstar Retail 041,Dining,Kerala,South,IN,Small business
+ME00042,Summit Services 042,Gas & Fuel,Madhya Pradesh,Central,IN,Enterprise
+ME00043,Evergreen Supply 043,Gas & Fuel,Karnataka,South,IN,Enterprise
+ME00044,Evergreen Supply 044,Grocery,Odisha,East,IN,Mid-market
+ME00045,Harbor Retail 045,Entertainment,Chhattisgarh,Central,IN,Small business
+ME00046,Harbor Services 046,Utilities,Meghalaya,Northeast,IN,Mid-market
+ME00047,Pioneer Supply 047,Gas & Fuel,Manipur,Northeast,IN,Small business
+ME00048,Cedar Point Services 048,Professional Services,Jharkhand,East,IN,Enterprise
+ME00049,Metro Market 049,Travel,Sikkim,Northeast,IN,Enterprise
+ME00050,Northstar Retail 050,Department Store,Punjab,North,IN,Small business
+ME00051,Pioneer Supply 051,Grocery,Maharashtra,West,IN,Mid-market
+ME00052,Cedar Point Stores 052,Electronics,Uttarakhand,North,IN,Mid-market
+ME00053,Harbor Stores 053,Grocery,Jharkhand,East,IN,Mid-market
+ME00054,Pioneer Digital 054,Pharmacy,West Bengal,East,IN,Mid-market
+ME00055,Cedar Point Market 055,Grocery,Tamil Nadu,South,IN,Mid-market
+ME00056,Summit Services 056,Digital Goods,West Bengal,East,IN,Small business
+ME00057,Pioneer Services 057,Department Store,Assam,Northeast,IN,Small business
+ME00058,Cedar Point Market 058,Gas & Fuel,Mizoram,Northeast,IN,Mid-market
+ME00059,Evergreen Stores 059,Gas & Fuel,Uttarakhand,North,IN,Small business
+ME00060,Blue Oak Services 060,Utilities,INTL,International,SG,Small business
+ME00061,Evergreen Stores 061,Professional Services,Madhya Pradesh,Central,IN,Enterprise
+ME00062,Summit Market 062,Pharmacy,Andhra Pradesh,South,IN,Enterprise
+ME00063,Summit Supply 063,Professional Services,Jharkhand,East,IN,Small business
+ME00064,Blue Oak Supply 064,Grocery,Tamil Nadu,South,IN,Small business
+ME00065,Metro Digital 065,Dining,Maharashtra,West,IN,Small business
+ME00066,Blue Oak Market 066,Electronics,Mizoram,Northeast,IN,Small business
+ME00067,Pioneer Digital 067,Travel,Mizoram,Northeast,IN,Small business
+ME00068,Pioneer Stores 068,Utilities,Andhra Pradesh,South,IN,Small business
+ME00069,Summit Stores 069,Grocery,Kerala,South,IN,Small business
+ME00070,Metro Services 070,Pharmacy,Goa,West,IN,Small business
+ME00071,Summit Supply 071,Digital Goods,Tripura,Northeast,IN,Small business
+ME00072,Summit Services 072,Professional Services,Punjab,North,IN,Mid-market
+ME00073,Pioneer Services 073,Utilities,Uttarakhand,North,IN,Mid-market
+ME00074,Pioneer Supply 074,Utilities,Goa,West,IN,Small business
+ME00075,Blue Oak Digital 075,Gas & Fuel,Madhya Pradesh,Central,IN,Enterprise
+ME00076,Blue Oak Retail 076,Professional Services,Mizoram,Northeast,IN,Enterprise
+ME00077,Harbor Stores 077,Gas & Fuel,Punjab,North,IN,Enterprise
+ME00078,Northstar Digital 078,Professional Services,Chhattisgarh,Central,IN,Mid-market
+ME00079,Harbor Services 079,Gas & Fuel,Madhya Pradesh,Central,IN,Small business
+ME00080,Cedar Point Retail 080,Dining,Uttar Pradesh,North,IN,Enterprise
+ME00081,Northstar Market 081,Grocery,Haryana,North,IN,Mid-market
+ME00082,Cedar Point Stores 082,Department Store,Mizoram,Northeast,IN,Small business
+ME00083,Evergreen Services 083,Professional Services,Bihar,East,IN,Small business
+ME00084,Pioneer Market 084,Dining,Meghalaya,Northeast,IN,Small business
+ME00085,Northstar Market 085,Grocery,Tripura,Northeast,IN,Enterprise
+ME00086,Cedar Point Supply 086,Travel,Himachal Pradesh,North,IN,Small business
+ME00087,Northstar Market 087,Department Store,Andhra Pradesh,South,IN,Mid-market
+ME00088,Blue Oak Digital 088,Travel,INTL,International,US,Small business
+ME00089,Pioneer Stores 089,Department Store,Kerala,South,IN,Small business
+ME00090,Evergreen Stores 090,Grocery,Chhattisgarh,Central,IN,Small business
+ME00091,Pioneer Retail 091,Dining,Sikkim,Northeast,IN,Small business
+ME00092,Blue Oak Retail 092,Grocery,Madhya Pradesh,Central,IN,Enterprise
+ME00093,Northstar Retail 093,Department Store,Punjab,North,IN,Small business
+ME00094,Blue Oak Stores 094,Pharmacy,Tripura,Northeast,IN,Mid-market
+ME00095,Cedar Point Digital 095,Pharmacy,Tripura,Northeast,IN,Mid-market
+ME00096,Harbor Market 096,Department Store,Jharkhand,East,IN,Mid-market
+ME00097,Metro Market 097,Utilities,Nagaland,Northeast,IN,Small business
+ME00098,Harbor Services 098,Gas & Fuel,Uttarakhand,North,IN,Small business
+ME00099,Pioneer Market 099,Professional Services,Meghalaya,Northeast,IN,Small business
+ME00100,Summit Digital 100,Pharmacy,Meghalaya,Northeast,IN,Small business
+ME00101,Summit Stores 101,Dining,INTL,International,GB,Mid-market
+ME00102,Northstar Digital 102,Grocery,Tamil Nadu,South,IN,Small business
+ME00103,Summit Services 103,Entertainment,Telangana,South,IN,Mid-market
+ME00104,Evergreen Supply 104,Gas & Fuel,Meghalaya,Northeast,IN,Small business
+ME00105,Summit Retail 105,Entertainment,Maharashtra,West,IN,Mid-market
+ME00106,Summit Retail 106,Dining,Jharkhand,East,IN,Mid-market
+ME00107,Summit Retail 107,Grocery,Chhattisgarh,Central,IN,Small business
+ME00108,Pioneer Digital 108,Department Store,Haryana,North,IN,Enterprise
+ME00109,Summit Retail 109,Dining,Meghalaya,Northeast,IN,Small business
+ME00110,Blue Oak Supply 110,Electronics,Meghalaya,Northeast,IN,Mid-market
+ME00111,Northstar Digital 111,Digital Goods,Karnataka,South,IN,Mid-market
+ME00112,Blue Oak Digital 112,Entertainment,Karnataka,South,IN,Mid-market
+ME00113,Northstar Supply 113,Grocery,Manipur,Northeast,IN,Mid-market
+ME00114,Cedar Point Supply 114,Grocery,Bihar,East,IN,Small business
+ME00115,Evergreen Stores 115,Professional Services,Assam,Northeast,IN,Small business
+ME00116,Northstar Supply 116,Grocery,Tamil Nadu,South,IN,Mid-market
+ME00117,Evergreen Market 117,Pharmacy,Andhra Pradesh,South,IN,Mid-market
+ME00118,Evergreen Stores 118,Dining,Assam,Northeast,IN,Mid-market
+ME00119,Cedar Point Services 119,Pharmacy,Rajasthan,North,IN,Small business
+ME00120,Pioneer Digital 120,Electronics,Meghalaya,Northeast,IN,Small business
+ME00121,Cedar Point Market 121,Digital Goods,Madhya Pradesh,Central,IN,Mid-market
+ME00122,Metro Stores 122,Digital Goods,West Bengal,East,IN,Mid-market
+ME00123,Evergreen Digital 123,Electronics,Odisha,East,IN,Enterprise
+ME00124,Harbor Supply 124,Electronics,Madhya Pradesh,Central,IN,Mid-market
+ME00125,Harbor Services 125,Entertainment,Kerala,South,IN,Mid-market
+ME00126,Metro Services 126,Electronics,Andhra Pradesh,South,IN,Small business
+ME00127,Harbor Stores 127,Grocery,INTL,International,GB,Small business
+ME00128,Summit Digital 128,Electronics,Gujarat,West,IN,Small business
+ME00129,Metro Stores 129,Pharmacy,INTL,International,AE,Small business
+ME00130,Metro Supply 130,Utilities,Uttarakhand,North,IN,Mid-market
+ME00131,Harbor Services 131,Utilities,Madhya Pradesh,Central,IN,Small business
+ME00132,Cedar Point Services 132,Grocery,Nagaland,Northeast,IN,Small business
+ME00133,Evergreen Services 133,Entertainment,Himachal Pradesh,North,IN,Mid-market
+ME00134,Cedar Point Digital 134,Professional Services,Karnataka,South,IN,Enterprise
+ME00135,Pioneer Supply 135,Department Store,Manipur,Northeast,IN,Mid-market
+ME00136,Summit Stores 136,Gas & Fuel,Maharashtra,West,IN,Mid-market
+ME00137,Pioneer Retail 137,Grocery,Rajasthan,North,IN,Small business
+ME00138,Summit Services 138,Dining,Goa,West,IN,Mid-market
+ME00139,Blue Oak Supply 139,Dining,Chhattisgarh,Central,IN,Small business
+ME00140,Summit Retail 140,Utilities,Odisha,East,IN,Small business
+ME00141,Metro Retail 141,Dining,Tripura,Northeast,IN,Small business
+ME00142,Blue Oak Retail 142,Department Store,INTL,International,GB,Mid-market
+ME00143,Evergreen Market 143,Department Store,Andhra Pradesh,South,IN,Enterprise
+ME00144,Evergreen Market 144,Department Store,Himachal Pradesh,North,IN,Mid-market
+ME00145,Cedar Point Stores 145,Travel,Goa,West,IN,Mid-market
+ME00146,Harbor Supply 146,Department Store,Gujarat,West,IN,Mid-market
+ME00147,Evergreen Retail 147,Travel,Sikkim,Northeast,IN,Mid-market
+ME00148,Summit Digital 148,Electronics,Sikkim,Northeast,IN,Small business
+ME00149,Pioneer Retail 149,Dining,Kerala,South,IN,Enterprise
+ME00150,Evergreen Digital 150,Utilities,Nagaland,Northeast,IN,Small business
+ME00151,Northstar Market 151,Gas & Fuel,Jharkhand,East,IN,Small business
+ME00152,Blue Oak Digital 152,Electronics,Maharashtra,West,IN,Small business
+ME00153,Northstar Supply 153,Travel,INTL,International,US,Mid-market
+ME00154,Pioneer Digital 154,Entertainment,Nagaland,Northeast,IN,Mid-market
+ME00155,Northstar Market 155,Professional Services,Bihar,East,IN,Mid-market
+ME00156,Blue Oak Market 156,Pharmacy,Haryana,North,IN,Small business
+ME00157,Harbor Services 157,Pharmacy,Uttarakhand,North,IN,Mid-market
+ME00158,Metro Retail 158,Grocery,Himachal Pradesh,North,IN,Small business
+ME00159,Pioneer Services 159,Dining,Nagaland,Northeast,IN,Small business
+ME00160,Harbor Digital 160,Pharmacy,Punjab,North,IN,Enterprise
+ME00161,Blue Oak Market 161,Travel,Andhra Pradesh,South,IN,Small business
+ME00162,Northstar Stores 162,Department Store,Arunachal Pradesh,Northeast,IN,Small business
+ME00163,Pioneer Services 163,Professional Services,Meghalaya,Northeast,IN,Mid-market
+ME00164,Northstar Digital 164,Grocery,Mizoram,Northeast,IN,Enterprise
+ME00165,Blue Oak Retail 165,Entertainment,Karnataka,South,IN,Small business
+ME00166,Evergreen Retail 166,Grocery,Arunachal Pradesh,Northeast,IN,Mid-market
+ME00167,Harbor Retail 167,Department Store,Telangana,South,IN,Mid-market
+ME00168,Evergreen Supply 168,Grocery,Uttar Pradesh,North,IN,Mid-market
+ME00169,Evergreen Stores 169,Pharmacy,Chhattisgarh,Central,IN,Mid-market
+ME00170,Cedar Point Supply 170,Grocery,Karnataka,South,IN,Enterprise
+ME00171,Pioneer Retail 171,Grocery,Odisha,East,IN,Small business
+ME00172,Metro Supply 172,Entertainment,Gujarat,West,IN,Small business
+ME00173,Metro Stores 173,Travel,Meghalaya,Northeast,IN,Enterprise
+ME00174,Blue Oak Services 174,Digital Goods,Andhra Pradesh,South,IN,Mid-market
+ME00175,Evergreen Services 175,Grocery,West Bengal,East,IN,Small business
+ME00176,Summit Retail 176,Gas & Fuel,Maharashtra,West,IN,Mid-market
+ME00177,Evergreen Services 177,Digital Goods,Nagaland,Northeast,IN,Small business
+ME00178,Northstar Supply 178,Digital Goods,Odisha,East,IN,Small business
+ME00179,Northstar Supply 179,Gas & Fuel,Gujarat,West,IN,Mid-market
+ME00180,Evergreen Digital 180,Electronics,Nagaland,Northeast,IN,Small business
+ME00181,Summit Digital 181,Gas & Fuel,West Bengal,East,IN,Small business
+ME00182,Metro Retail 182,Professional Services,Arunachal Pradesh,Northeast,IN,Small business
+ME00183,Evergreen Market 183,Gas & Fuel,Mizoram,Northeast,IN,Mid-market
+ME00184,Metro Digital 184,Department Store,Tamil Nadu,South,IN,Small business
+ME00185,Harbor Supply 185,Professional Services,Odisha,East,IN,Small business
+ME00186,Summit Digital 186,Department Store,West Bengal,East,IN,Small business
+ME00187,Cedar Point Stores 187,Department Store,INTL,International,GB,Enterprise
+ME00188,Northstar Market 188,Entertainment,Assam,Northeast,IN,Small business
+ME00189,Evergreen Services 189,Department Store,INTL,International,CA,Small business
+ME00190,Evergreen Services 190,Pharmacy,Madhya Pradesh,Central,IN,Small business
+ME00191,Harbor Market 191,Pharmacy,Sikkim,Northeast,IN,Small business
+ME00192,Northstar Retail 192,Department Store,Kerala,South,IN,Small business
+ME00193,Evergreen Retail 193,Professional Services,Andhra Pradesh,South,IN,Small business
+ME00194,Cedar Point Services 194,Professional Services,Haryana,North,IN,Small business
+ME00195,Harbor Supply 195,Pharmacy,Haryana,North,IN,Mid-market
+ME00196,Cedar Point Stores 196,Grocery,Chhattisgarh,Central,IN,Mid-market
+ME00197,Summit Services 197,Pharmacy,INTL,International,US,Mid-market
+ME00198,Harbor Retail 198,Department Store,Goa,West,IN,Small business
+ME00199,Blue Oak Digital 199,Professional Services,Tripura,Northeast,IN,Mid-market
+ME00200,Blue Oak Supply 200,Grocery,Goa,West,IN,Small business
+ME00201,Harbor Stores 201,Professional Services,Kerala,South,IN,Enterprise
+ME00202,Summit Supply 202,Entertainment,Odisha,East,IN,Small business
+ME00203,Harbor Stores 203,Gas & Fuel,Kerala,South,IN,Mid-market
+ME00204,Summit Market 204,Gas & Fuel,Arunachal Pradesh,Northeast,IN,Small business
+ME00205,Harbor Stores 205,Grocery,Maharashtra,West,IN,Small business
+ME00206,Northstar Market 206,Travel,Mizoram,Northeast,IN,Small business
+ME00207,Metro Market 207,Professional Services,Nagaland,Northeast,IN,Mid-market
+ME00208,Blue Oak Digital 208,Utilities,Telangana,South,IN,Mid-market
+ME00209,Summit Retail 209,Entertainment,Madhya Pradesh,Central,IN,Mid-market
+ME00210,Northstar Stores 210,Grocery,Odisha,East,IN,Small business
+ME00211,Summit Digital 211,Digital Goods,Mizoram,Northeast,IN,Small business
+ME00212,Harbor Market 212,Pharmacy,Uttarakhand,North,IN,Small business
+ME00213,Northstar Supply 213,Professional Services,Goa,West,IN,Small business
+ME00214,Blue Oak Services 214,Professional Services,INTL,International,AE,Small business
+ME00215,Northstar Services 215,Department Store,Tamil Nadu,South,IN,Mid-market
+ME00216,Summit Retail 216,Digital Goods,Manipur,Northeast,IN,Mid-market
+ME00217,Harbor Stores 217,Professional Services,Telangana,South,IN,Small business
+ME00218,Northstar Services 218,Grocery,Karnataka,South,IN,Small business
+ME00219,Northstar Market 219,Utilities,Telangana,South,IN,Small business
+ME00220,Metro Digital 220,Grocery,Assam,Northeast,IN,Small business
+ME00221,Blue Oak Market 221,Travel,INTL,International,AE,Small business
+ME00222,Pioneer Services 222,Dining,Gujarat,West,IN,Enterprise
+ME00223,Blue Oak Market 223,Utilities,Sikkim,Northeast,IN,Small business
+ME00224,Blue Oak Services 224,Pharmacy,Jharkhand,East,IN,Mid-market
+ME00225,Pioneer Market 225,Travel,Mizoram,Northeast,IN,Small business
+ME00226,Cedar Point Supply 226,Dining,Nagaland,Northeast,IN,Mid-market
+ME00227,Metro Supply 227,Professional Services,Chhattisgarh,Central,IN,Small business
+ME00228,Summit Retail 228,Utilities,INTL,International,US,Small business
+ME00229,Northstar Market 229,Dining,Meghalaya,Northeast,IN,Mid-market
+ME00230,Northstar Retail 230,Dining,Chhattisgarh,Central,IN,Small business
+ME00231,Evergreen Digital 231,Professional Services,Uttarakhand,North,IN,Mid-market
+ME00232,Pioneer Services 232,Grocery,INTL,International,US,Mid-market
+ME00233,Harbor Services 233,Grocery,Haryana,North,IN,Mid-market
+ME00234,Blue Oak Retail 234,Gas & Fuel,Chhattisgarh,Central,IN,Small business
+ME00235,Harbor Stores 235,Grocery,Arunachal Pradesh,Northeast,IN,Small business
+ME00236,Metro Stores 236,Entertainment,Maharashtra,West,IN,Small business
+ME00237,Pioneer Supply 237,Electronics,Odisha,East,IN,Small business
+ME00238,Harbor Stores 238,Professional Services,West Bengal,East,IN,Mid-market
+ME00239,Summit Digital 239,Department Store,Nagaland,Northeast,IN,Mid-market
+ME00240,Harbor Digital 240,Pharmacy,Tripura,Northeast,IN,Mid-market
+ME00241,Metro Supply 241,Electronics,Uttar Pradesh,North,IN,Mid-market
+ME00242,Northstar Supply 242,Pharmacy,Punjab,North,IN,Small business
+ME00243,Evergreen Stores 243,Department Store,Punjab,North,IN,Small business
+ME00244,Evergreen Retail 244,Department Store,Mizoram,Northeast,IN,Small business
+ME00245,Summit Market 245,Utilities,Assam,Northeast,IN,Small business
+ME00246,Cedar Point Digital 246,Gas & Fuel,Jharkhand,East,IN,Mid-market
+ME00247,Evergreen Services 247,Electronics,Karnataka,South,IN,Mid-market
+ME00248,Evergreen Retail 248,Gas & Fuel,Himachal Pradesh,North,IN,Small business
+ME00249,Northstar Digital 249,Dining,Jharkhand,East,IN,Mid-market
+ME00250,Northstar Digital 250,Travel,Goa,West,IN,Small business
+ME00251,Northstar Digital 251,Dining,West Bengal,East,IN,Small business
+ME00252,Evergreen Supply 252,Dining,Uttar Pradesh,North,IN,Small business
+ME00253,Metro Market 253,Utilities,Kerala,South,IN,Enterprise
+ME00254,Harbor Digital 254,Grocery,Chhattisgarh,Central,IN,Small business
+ME00255,Harbor Stores 255,Department Store,Jharkhand,East,IN,Small business
+ME00256,Summit Retail 256,Dining,West Bengal,East,IN,Mid-market
+ME00257,Summit Services 257,Department Store,Bihar,East,IN,Small business
+ME00258,Northstar Retail 258,Electronics,INTL,International,US,Small business
+ME00259,Metro Market 259,Utilities,Madhya Pradesh,Central,IN,Mid-market
+ME00260,Northstar Services 260,Digital Goods,Himachal Pradesh,North,IN,Small business
+ME00261,Pioneer Services 261,Gas & Fuel,INTL,International,AE,Small business
+ME00262,Metro Services 262,Professional Services,Andhra Pradesh,South,IN,Enterprise
+ME00263,Metro Stores 263,Dining,Tamil Nadu,South,IN,Small business
+ME00264,Summit Stores 264,Gas & Fuel,Mizoram,Northeast,IN,Small business
+ME00265,Summit Digital 265,Dining,Assam,Northeast,IN,Enterprise
+ME00266,Harbor Retail 266,Grocery,Assam,Northeast,IN,Small business
+ME00267,Cedar Point Retail 267,Digital Goods,Kerala,South,IN,Mid-market
+ME00268,Summit Retail 268,Grocery,Uttarakhand,North,IN,Small business
+ME00269,Pioneer Supply 269,Digital Goods,Goa,West,IN,Small business
+ME00270,Harbor Services 270,Department Store,Mizoram,Northeast,IN,Small business
+ME00271,Blue Oak Services 271,Dining,Uttar Pradesh,North,IN,Small business
+ME00272,Evergreen Services 272,Dining,Uttarakhand,North,IN,Mid-market
+ME00273,Evergreen Retail 273,Gas & Fuel,Bihar,East,IN,Mid-market
+ME00274,Evergreen Services 274,Pharmacy,Himachal Pradesh,North,IN,Mid-market
+ME00275,Blue Oak Supply 275,Gas & Fuel,Chhattisgarh,Central,IN,Small business
+ME00276,Cedar Point Supply 276,Professional Services,Jharkhand,East,IN,Small business
+ME00277,Cedar Point Digital 277,Department Store,Manipur,Northeast,IN,Small business
+ME00278,Blue Oak Services 278,Digital Goods,Uttarakhand,North,IN,Mid-market
+ME00279,Pioneer Digital 279,Pharmacy,Tripura,Northeast,IN,Mid-market
+ME00280,Pioneer Services 280,Digital Goods,West Bengal,East,IN,Mid-market
+ME00281,Blue Oak Retail 281,Grocery,Manipur,Northeast,IN,Small business
+ME00282,Cedar Point Supply 282,Utilities,Arunachal Pradesh,Northeast,IN,Small business
+ME00283,Evergreen Market 283,Digital Goods,Nagaland,Northeast,IN,Small business
+ME00284,Summit Supply 284,Digital Goods,Arunachal Pradesh,Northeast,IN,Small business
+ME00285,Pioneer Digital 285,Utilities,Karnataka,South,IN,Small business
+ME00286,Northstar Stores 286,Digital Goods,Goa,West,IN,Mid-market
+ME00287,Blue Oak Services 287,Dining,Madhya Pradesh,Central,IN,Small business
+ME00288,Pioneer Digital 288,Grocery,Uttarakhand,North,IN,Small business
+ME00289,Pioneer Stores 289,Grocery,Gujarat,West,IN,Mid-market
+ME00290,Harbor Retail 290,Department Store,Uttar Pradesh,North,IN,Enterprise
+ME00291,Evergreen Services 291,Gas & Fuel,Andhra Pradesh,South,IN,Mid-market
+ME00292,Summit Digital 292,Professional Services,INTL,International,SG,Enterprise
+ME00293,Metro Digital 293,Grocery,Himachal Pradesh,North,IN,Enterprise
+ME00294,Blue Oak Digital 294,Digital Goods,Punjab,North,IN,Small business
+ME00295,Summit Retail 295,Gas & Fuel,Chhattisgarh,Central,IN,Small business
+ME00296,Blue Oak Digital 296,Pharmacy,Rajasthan,North,IN,Small business
+ME00297,Evergreen Supply 297,Dining,Kerala,South,IN,Small business
+ME00298,Evergreen Market 298,Gas & Fuel,Haryana,North,IN,Small business
+ME00299,Pioneer Supply 299,Grocery,Arunachal Pradesh,Northeast,IN,Small business
+ME00300,Pioneer Stores 300,Grocery,Chhattisgarh,Central,IN,Small business
+ME00301,Metro Digital 301,Entertainment,Meghalaya,Northeast,IN,Mid-market
+ME00302,Summit Stores 302,Dining,Arunachal Pradesh,Northeast,IN,Small business
+ME00303,Pioneer Retail 303,Gas & Fuel,Assam,Northeast,IN,Mid-market
+ME00304,Harbor Market 304,Pharmacy,Sikkim,Northeast,IN,Enterprise
+ME00305,Metro Supply 305,Dining,Rajasthan,North,IN,Small business
+ME00306,Cedar Point Services 306,Pharmacy,Telangana,South,IN,Small business
+ME00307,Northstar Stores 307,Grocery,Jharkhand,East,IN,Small business
+ME00308,Evergreen Market 308,Digital Goods,Karnataka,South,IN,Mid-market
+ME00309,Evergreen Retail 309,Travel,INTL,International,AE,Mid-market
+ME00310,Summit Supply 310,Department Store,Tripura,Northeast,IN,Mid-market
+ME00311,Northstar Supply 311,Travel,Meghalaya,Northeast,IN,Enterprise
+ME00312,Summit Market 312,Professional Services,Tamil Nadu,South,IN,Small business
+ME00313,Blue Oak Retail 313,Electronics,Rajasthan,North,IN,Mid-market
+ME00314,Metro Supply 314,Utilities,Sikkim,Northeast,IN,Enterprise
+ME00315,Metro Stores 315,Travel,Jharkhand,East,IN,Mid-market
+ME00316,Summit Stores 316,Digital Goods,Maharashtra,West,IN,Small business
+ME00317,Summit Retail 317,Utilities,Andhra Pradesh,South,IN,Small business
+ME00318,Cedar Point Supply 318,Digital Goods,Uttar Pradesh,North,IN,Mid-market
+ME00319,Evergreen Services 319,Grocery,Karnataka,South,IN,Mid-market
+ME00320,Harbor Retail 320,Dining,Tamil Nadu,South,IN,Mid-market
+ME00321,Pioneer Stores 321,Gas & Fuel,Nagaland,Northeast,IN,Small business
+ME00322,Pioneer Supply 322,Entertainment,Kerala,South,IN,Small business
+ME00323,Blue Oak Digital 323,Grocery,Assam,Northeast,IN,Small business
+ME00324,Blue Oak Stores 324,Electronics,Punjab,North,IN,Small business
+ME00325,Evergreen Stores 325,Electronics,Tamil Nadu,South,IN,Small business
+ME00326,Harbor Digital 326,Department Store,Goa,West,IN,Small business
+ME00327,Harbor Market 327,Pharmacy,Uttarakhand,North,IN,Small business
+ME00328,Cedar Point Stores 328,Digital Goods,Andhra Pradesh,South,IN,Mid-market
+ME00329,Harbor Digital 329,Gas & Fuel,Haryana,North,IN,Enterprise
+ME00330,Summit Digital 330,Gas & Fuel,Meghalaya,Northeast,IN,Enterprise
+ME00331,Metro Services 331,Department Store,Goa,West,IN,Small business
+ME00332,Cedar Point Retail 332,Professional Services,Haryana,North,IN,Small business
+ME00333,Metro Digital 333,Dining,Jharkhand,East,IN,Small business
+ME00334,Evergreen Services 334,Dining,Manipur,Northeast,IN,Enterprise
+ME00335,Blue Oak Market 335,Department Store,Telangana,South,IN,Small business
+ME00336,Harbor Retail 336,Grocery,Nagaland,Northeast,IN,Small business
+ME00337,Harbor Market 337,Electronics,Tamil Nadu,South,IN,Small business
+ME00338,Cedar Point Services 338,Utilities,Arunachal Pradesh,Northeast,IN,Small business
+ME00339,Northstar Market 339,Entertainment,Mizoram,Northeast,IN,Small business
+ME00340,Summit Digital 340,Department Store,Odisha,East,IN,Mid-market
+ME00341,Cedar Point Digital 341,Travel,Punjab,North,IN,Small business
+ME00342,Evergreen Digital 342,Department Store,Haryana,North,IN,Small business
+ME00343,Pioneer Services 343,Gas & Fuel,INTL,International,GB,Small business
+ME00344,Evergreen Supply 344,Electronics,Madhya Pradesh,Central,IN,Small business
+ME00345,Northstar Digital 345,Gas & Fuel,Manipur,Northeast,IN,Small business
+ME00346,Summit Retail 346,Dining,Goa,West,IN,Small business
+ME00347,Evergreen Retail 347,Professional Services,Manipur,Northeast,IN,Small business
+ME00348,Blue Oak Stores 348,Entertainment,Maharashtra,West,IN,Enterprise
+ME00349,Pioneer Stores 349,Pharmacy,Andhra Pradesh,South,IN,Small business
+ME00350,Summit Retail 350,Professional Services,Tamil Nadu,South,IN,Small business
+ME00351,Evergreen Digital 351,Grocery,Uttar Pradesh,North,IN,Mid-market
+ME00352,Blue Oak Digital 352,Pharmacy,Mizoram,Northeast,IN,Small business
+ME00353,Summit Market 353,Department Store,INTL,International,US,Small business
+ME00354,Summit Retail 354,Electronics,Kerala,South,IN,Small business
+ME00355,Harbor Retail 355,Department Store,Meghalaya,Northeast,IN,Small business
+ME00356,Summit Retail 356,Entertainment,Madhya Pradesh,Central,IN,Small business
+ME00357,Blue Oak Digital 357,Gas & Fuel,Uttar Pradesh,North,IN,Small business
+ME00358,Evergreen Supply 358,Utilities,Karnataka,South,IN,Small business
+ME00359,Summit Stores 359,Department Store,Punjab,North,IN,Enterprise
+ME00360,Metro Retail 360,Dining,Arunachal Pradesh,Northeast,IN,Small business
+ME00361,Blue Oak Market 361,Entertainment,Chhattisgarh,Central,IN,Small business
+ME00362,Pioneer Services 362,Gas & Fuel,Himachal Pradesh,North,IN,Mid-market
+ME00363,Metro Stores 363,Dining,West Bengal,East,IN,Small business
+ME00364,Harbor Stores 364,Professional Services,Arunachal Pradesh,Northeast,IN,Mid-market
+ME00365,Pioneer Stores 365,Utilities,Sikkim,Northeast,IN,Small business
+ME00366,Cedar Point Market 366,Gas & Fuel,Tripura,Northeast,IN,Mid-market
+ME00367,Harbor Digital 367,Digital Goods,Manipur,Northeast,IN,Small business
+ME00368,Metro Supply 368,Grocery,Uttarakhand,North,IN,Small business
+ME00369,Northstar Retail 369,Electronics,Rajasthan,North,IN,Small business
+ME00370,Blue Oak Supply 370,Department Store,Tamil Nadu,South,IN,Small business
+ME00371,Metro Digital 371,Pharmacy,Maharashtra,West,IN,Small business
+ME00372,Cedar Point Market 372,Dining,Karnataka,South,IN,Mid-market
+ME00373,Cedar Point Digital 373,Gas & Fuel,Tripura,Northeast,IN,Mid-market
+ME00374,Cedar Point Services 374,Digital Goods,Tamil Nadu,South,IN,Small business
+ME00375,Summit Retail 375,Utilities,Rajasthan,North,IN,Small business
+ME00376,Cedar Point Supply 376,Dining,Punjab,North,IN,Small business
+ME00377,Blue Oak Services 377,Pharmacy,Chhattisgarh,Central,IN,Small business
+ME00378,Metro Supply 378,Grocery,Uttarakhand,North,IN,Small business
+ME00379,Blue Oak Digital 379,Dining,Haryana,North,IN,Small business
+ME00380,Harbor Stores 380,Digital Goods,Andhra Pradesh,South,IN,Small business
+ME00381,Evergreen Stores 381,Travel,Maharashtra,West,IN,Mid-market
+ME00382,Evergreen Stores 382,Grocery,Kerala,South,IN,Small business
+ME00383,Cedar Point Digital 383,Department Store,Sikkim,Northeast,IN,Mid-market
+ME00384,Evergreen Supply 384,Dining,INTL,International,US,Small business
+ME00385,Metro Digital 385,Travel,Meghalaya,Northeast,IN,Small business
+ME00386,Metro Services 386,Department Store,Mizoram,Northeast,IN,Mid-market
+ME00387,Harbor Digital 387,Digital Goods,Jharkhand,East,IN,Small business
+ME00388,Harbor Services 388,Department Store,INTL,International,AE,Enterprise
+ME00389,Northstar Supply 389,Department Store,Karnataka,South,IN,Small business
+ME00390,Harbor Services 390,Dining,Maharashtra,West,IN,Enterprise
+ME00391,Blue Oak Retail 391,Travel,Punjab,North,IN,Enterprise
+ME00392,Northstar Retail 392,Entertainment,Tripura,Northeast,IN,Mid-market
+ME00393,Pioneer Retail 393,Gas & Fuel,Tripura,Northeast,IN,Small business
+ME00394,Harbor Market 394,Entertainment,Tripura,Northeast,IN,Small business
+ME00395,Summit Market 395,Travel,Mizoram,Northeast,IN,Mid-market
+ME00396,Northstar Supply 396,Grocery,Tripura,Northeast,IN,Small business
+ME00397,Metro Digital 397,Grocery,Tripura,Northeast,IN,Small business
+ME00398,Evergreen Services 398,Gas & Fuel,Andhra Pradesh,South,IN,Small business
+ME00399,Blue Oak Supply 399,Dining,West Bengal,East,IN,Mid-market
+ME00400,Metro Supply 400,Department Store,Maharashtra,West,IN,Small business
+ME00401,Harbor Market 401,Dining,Arunachal Pradesh,Northeast,IN,Small business
+ME00402,Blue Oak Market 402,Grocery,Maharashtra,West,IN,Small business
+ME00403,Pioneer Supply 403,Digital Goods,Uttarakhand,North,IN,Small business
+ME00404,Northstar Supply 404,Department Store,INTL,International,AE,Small business
+ME00405,Metro Digital 405,Grocery,Manipur,Northeast,IN,Small business
+ME00406,Pioneer Digital 406,Dining,INTL,International,AE,Mid-market
+ME00407,Evergreen Stores 407,Dining,Meghalaya,Northeast,IN,Mid-market
+ME00408,Evergreen Services 408,Digital Goods,West Bengal,East,IN,Small business
+ME00409,Cedar Point Supply 409,Dining,Andhra Pradesh,South,IN,Small business
+ME00410,Harbor Services 410,Pharmacy,Kerala,South,IN,Small business
+ME00411,Harbor Retail 411,Utilities,Tripura,Northeast,IN,Mid-market
+ME00412,Summit Market 412,Travel,Tripura,Northeast,IN,Enterprise
+ME00413,Pioneer Retail 413,Department Store,Manipur,Northeast,IN,Small business
+ME00414,Cedar Point Digital 414,Professional Services,Bihar,East,IN,Small business
+ME00415,Metro Stores 415,Gas & Fuel,Bihar,East,IN,Small business
+ME00416,Metro Market 416,Travel,Gujarat,West,IN,Small business
+ME00417,Summit Market 417,Department Store,Goa,West,IN,Small business
+ME00418,Evergreen Digital 418,Utilities,Gujarat,West,IN,Enterprise
+ME00419,Summit Services 419,Pharmacy,Tripura,Northeast,IN,Enterprise
+ME00420,Evergreen Market 420,Digital Goods,Mizoram,Northeast,IN,Small business
+ME00421,Cedar Point Services 421,Grocery,Arunachal Pradesh,Northeast,IN,Small business
+ME00422,Summit Supply 422,Digital Goods,Arunachal Pradesh,Northeast,IN,Small business
+ME00423,Harbor Stores 423,Pharmacy,Karnataka,South,IN,Small business
+ME00424,Summit Stores 424,Department Store,Telangana,South,IN,Small business
+ME00425,Metro Market 425,Gas & Fuel,Gujarat,West,IN,Small business
+ME00426,Pioneer Market 426,Professional Services,Uttar Pradesh,North,IN,Small business
+ME00427,Northstar Stores 427,Digital Goods,Assam,Northeast,IN,Small business
+ME00428,Summit Supply 428,Travel,Madhya Pradesh,Central,IN,Mid-market
+ME00429,Pioneer Supply 429,Gas & Fuel,Meghalaya,Northeast,IN,Small business
+ME00430,Cedar Point Services 430,Grocery,Tamil Nadu,South,IN,Small business
+ME00431,Northstar Digital 431,Gas & Fuel,Manipur,Northeast,IN,Mid-market
+ME00432,Cedar Point Services 432,Entertainment,Himachal Pradesh,North,IN,Small business
+ME00433,Metro Retail 433,Professional Services,Rajasthan,North,IN,Small business
+ME00434,Blue Oak Retail 434,Gas & Fuel,Sikkim,Northeast,IN,Mid-market
+ME00435,Metro Digital 435,Professional Services,Chhattisgarh,Central,IN,Small business
+ME00436,Summit Retail 436,Entertainment,Uttar Pradesh,North,IN,Small business
+ME00437,Evergreen Stores 437,Department Store,Arunachal Pradesh,Northeast,IN,Small business
+ME00438,Cedar Point Retail 438,Travel,Odisha,East,IN,Small business
+ME00439,Pioneer Digital 439,Dining,Manipur,Northeast,IN,Small business
+ME00440,Northstar Market 440,Entertainment,Uttarakhand,North,IN,Small business
+ME00441,Summit Digital 441,Dining,Tripura,Northeast,IN,Small business
+ME00442,Metro Supply 442,Gas & Fuel,Madhya Pradesh,Central,IN,Small business
+ME00443,Northstar Services 443,Pharmacy,Sikkim,Northeast,IN,Enterprise
+ME00444,Pioneer Services 444,Dining,Maharashtra,West,IN,Small business
+ME00445,Metro Stores 445,Digital Goods,Nagaland,Northeast,IN,Mid-market
+ME00446,Summit Supply 446,Entertainment,Tamil Nadu,South,IN,Mid-market
+ME00447,Northstar Services 447,Professional Services,West Bengal,East,IN,Small business
+ME00448,Blue Oak Supply 448,Professional Services,Haryana,North,IN,Small business
+ME00449,Metro Digital 449,Travel,Bihar,East,IN,Mid-market
+ME00450,Cedar Point Stores 450,Gas & Fuel,Tripura,Northeast,IN,Mid-market
+ME00451,Blue Oak Retail 451,Professional Services,Uttarakhand,North,IN,Mid-market
+ME00452,Summit Market 452,Department Store,Andhra Pradesh,South,IN,Small business
+ME00453,Pioneer Services 453,Grocery,Meghalaya,Northeast,IN,Small business
+ME00454,Pioneer Supply 454,Grocery,Rajasthan,North,IN,Small business
+ME00455,Northstar Supply 455,Travel,Punjab,North,IN,Mid-market
+ME00456,Evergreen Supply 456,Dining,Maharashtra,West,IN,Enterprise
+ME00457,Summit Stores 457,Utilities,Jharkhand,East,IN,Enterprise
+ME00458,Metro Supply 458,Dining,Uttar Pradesh,North,IN,Small business
+ME00459,Blue Oak Supply 459,Electronics,Bihar,East,IN,Mid-market
+ME00460,Evergreen Market 460,Department Store,Jharkhand,East,IN,Small business
+ME00461,Northstar Market 461,Gas & Fuel,Jharkhand,East,IN,Small business
+ME00462,Blue Oak Digital 462,Grocery,INTL,International,SG,Small business
+ME00463,Metro Market 463,Grocery,Tripura,Northeast,IN,Enterprise
+ME00464,Metro Digital 464,Electronics,Madhya Pradesh,Central,IN,Small business
+ME00465,Summit Retail 465,Utilities,Punjab,North,IN,Mid-market
+ME00466,Pioneer Retail 466,Pharmacy,Punjab,North,IN,Small business
+ME00467,Cedar Point Market 467,Utilities,INTL,International,AE,Small business
+ME00468,Harbor Supply 468,Dining,Andhra Pradesh,South,IN,Small business
+ME00469,Harbor Retail 469,Digital Goods,Uttar Pradesh,North,IN,Small business
+ME00470,Northstar Market 470,Utilities,Nagaland,Northeast,IN,Mid-market
+ME00471,Metro Supply 471,Pharmacy,Karnataka,South,IN,Mid-market
+ME00472,Blue Oak Stores 472,Professional Services,Chhattisgarh,Central,IN,Small business
+ME00473,Northstar Stores 473,Dining,Gujarat,West,IN,Small business
+ME00474,Harbor Retail 474,Digital Goods,Punjab,North,IN,Small business
+ME00475,Blue Oak Retail 475,Grocery,INTL,International,AE,Mid-market
+ME00476,Evergreen Supply 476,Grocery,Chhattisgarh,Central,IN,Enterprise
+ME00477,Blue Oak Retail 477,Dining,Himachal Pradesh,North,IN,Small business
+ME00478,Evergreen Market 478,Professional Services,Kerala,South,IN,Mid-market
+ME00479,Harbor Supply 479,Gas & Fuel,Tamil Nadu,South,IN,Small business
+ME00480,Pioneer Retail 480,Digital Goods,Maharashtra,West,IN,Mid-market
+ME00481,Summit Retail 481,Pharmacy,INTL,International,US,Mid-market
+ME00482,Cedar Point Supply 482,Gas & Fuel,Telangana,South,IN,Enterprise
+ME00483,Northstar Supply 483,Professional Services,Haryana,North,IN,Small business
+ME00484,Metro Digital 484,Department Store,Mizoram,Northeast,IN,Mid-market
+ME00485,Evergreen Services 485,Gas & Fuel,INTL,International,CA,Small business
+ME00486,Northstar Retail 486,Travel,Manipur,Northeast,IN,Enterprise
+ME00487,Evergreen Supply 487,Grocery,Meghalaya,Northeast,IN,Small business
+ME00488,Metro Digital 488,Department Store,Manipur,Northeast,IN,Mid-market
+ME00489,Evergreen Stores 489,Pharmacy,Punjab,North,IN,Small business
+ME00490,Northstar Digital 490,Entertainment,Maharashtra,West,IN,Mid-market
+ME00491,Evergreen Retail 491,Department Store,Madhya Pradesh,Central,IN,Mid-market
+ME00492,Pioneer Supply 492,Gas & Fuel,Gujarat,West,IN,Enterprise
+ME00493,Cedar Point Digital 493,Department Store,INTL,International,SG,Small business
+ME00494,Cedar Point Stores 494,Department Store,Himachal Pradesh,North,IN,Small business
+ME00495,Metro Retail 495,Digital Goods,Sikkim,Northeast,IN,Mid-market
+ME00496,Summit Digital 496,Travel,Telangana,South,IN,Small business
+ME00497,Northstar Retail 497,Grocery,Andhra Pradesh,South,IN,Mid-market
+ME00498,Blue Oak Supply 498,Department Store,Telangana,South,IN,Mid-market
+ME00499,Summit Supply 499,Utilities,Sikkim,Northeast,IN,Small business
+ME00500,Summit Market 500,Grocery,Haryana,North,IN,Mid-market
+ME00501,Harbor Services 501,Department Store,INTL,International,CA,Small business
+ME00502,Harbor Stores 502,Pharmacy,Jharkhand,East,IN,Small business
+ME00503,Cedar Point Market 503,Gas & Fuel,Assam,Northeast,IN,Mid-market
+ME00504,Pioneer Market 504,Grocery,Uttar Pradesh,North,IN,Small business
+ME00505,Northstar Market 505,Dining,Goa,West,IN,Mid-market
+ME00506,Blue Oak Services 506,Travel,Madhya Pradesh,Central,IN,Small business
+ME00507,Harbor Market 507,Pharmacy,Tripura,Northeast,IN,Small business
+ME00508,Blue Oak Services 508,Electronics,Maharashtra,West,IN,Small business
+ME00509,Summit Stores 509,Professional Services,Odisha,East,IN,Small business
+ME00510,Pioneer Retail 510,Gas & Fuel,Chhattisgarh,Central,IN,Small business
+ME00511,Pioneer Retail 511,Gas & Fuel,Gujarat,West,IN,Small business
+ME00512,Northstar Market 512,Travel,Karnataka,South,IN,Mid-market
+ME00513,Harbor Stores 513,Department Store,Rajasthan,North,IN,Mid-market
+ME00514,Pioneer Stores 514,Pharmacy,INTL,International,US,Mid-market
+ME00515,Evergreen Supply 515,Utilities,Maharashtra,West,IN,Mid-market
+ME00516,Evergreen Market 516,Grocery,Andhra Pradesh,South,IN,Mid-market
+ME00517,Harbor Stores 517,Pharmacy,Chhattisgarh,Central,IN,Small business
+ME00518,Cedar Point Digital 518,Department Store,Jharkhand,East,IN,Small business
+ME00519,Summit Stores 519,Digital Goods,Jharkhand,East,IN,Small business
+ME00520,Northstar Stores 520,Gas & Fuel,INTL,International,GB,Enterprise
+ME00521,Pioneer Supply 521,Dining,Arunachal Pradesh,Northeast,IN,Mid-market
+ME00522,Evergreen Retail 522,Digital Goods,Nagaland,Northeast,IN,Mid-market
+ME00523,Summit Retail 523,Grocery,Sikkim,Northeast,IN,Enterprise
+ME00524,Metro Services 524,Gas & Fuel,Manipur,Northeast,IN,Small business
+ME00525,Summit Supply 525,Pharmacy,Karnataka,South,IN,Small business
+ME00526,Metro Retail 526,Digital Goods,Uttarakhand,North,IN,Small business
+ME00527,Metro Services 527,Digital Goods,Karnataka,South,IN,Mid-market
+ME00528,Northstar Retail 528,Travel,Bihar,East,IN,Small business
+ME00529,Metro Stores 529,Gas & Fuel,Mizoram,Northeast,IN,Mid-market
+ME00530,Blue Oak Digital 530,Grocery,Manipur,Northeast,IN,Small business
+ME00531,Summit Retail 531,Utilities,Chhattisgarh,Central,IN,Mid-market
+ME00532,Metro Stores 532,Department Store,Gujarat,West,IN,Small business
+ME00533,Cedar Point Market 533,Dining,Mizoram,Northeast,IN,Small business
+ME00534,Northstar Digital 534,Grocery,Gujarat,West,IN,Mid-market
+ME00535,Harbor Services 535,Travel,Goa,West,IN,Mid-market
+ME00536,Cedar Point Supply 536,Pharmacy,Arunachal Pradesh,Northeast,IN,Mid-market
+ME00537,Pioneer Digital 537,Digital Goods,Gujarat,West,IN,Mid-market
+ME00538,Summit Supply 538,Gas & Fuel,Odisha,East,IN,Small business
+ME00539,Cedar Point Retail 539,Department Store,Goa,West,IN,Enterprise
+ME00540,Northstar Stores 540,Gas & Fuel,Telangana,South,IN,Small business
+ME00541,Cedar Point Services 541,Entertainment,Uttarakhand,North,IN,Mid-market
+ME00542,Harbor Retail 542,Grocery,Andhra Pradesh,South,IN,Mid-market
+ME00543,Cedar Point Stores 543,Pharmacy,Arunachal Pradesh,Northeast,IN,Small business
+ME00544,Blue Oak Retail 544,Dining,Odisha,East,IN,Enterprise
+ME00545,Pioneer Supply 545,Digital Goods,INTL,International,US,Small business
+ME00546,Blue Oak Market 546,Dining,Assam,Northeast,IN,Mid-market
+ME00547,Northstar Retail 547,Electronics,Arunachal Pradesh,Northeast,IN,Mid-market
+ME00548,Pioneer Retail 548,Gas & Fuel,Karnataka,South,IN,Small business
+ME00549,Summit Market 549,Gas & Fuel,Kerala,South,IN,Mid-market
+ME00550,Metro Supply 550,Grocery,Telangana,South,IN,Mid-market
+ME00551,Harbor Market 551,Dining,West Bengal,East,IN,Small business
+ME00552,Harbor Supply 552,Dining,INTL,International,GB,Small business
+ME00553,Northstar Supply 553,Dining,Maharashtra,West,IN,Small business
+ME00554,Pioneer Supply 554,Grocery,Andhra Pradesh,South,IN,Small business
+ME00555,Summit Stores 555,Utilities,Maharashtra,West,IN,Small business
+ME00556,Summit Retail 556,Utilities,Uttarakhand,North,IN,Small business
+ME00557,Blue Oak Stores 557,Department Store,Uttar Pradesh,North,IN,Small business
+ME00558,Blue Oak Services 558,Gas & Fuel,Tamil Nadu,South,IN,Small business
+ME00559,Summit Supply 559,Gas & Fuel,Manipur,Northeast,IN,Mid-market
+ME00560,Metro Digital 560,Pharmacy,Uttarakhand,North,IN,Small business

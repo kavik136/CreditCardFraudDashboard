@@ -1,0 +1,9 @@
+issue,rule_applied,action,rows_affected
+Duplicate transaction_id,Keep first row per transaction_id,row removed,45
+Inconsistent capitalization in authorization_status,Trim whitespace and lowercase categorical values,value standardized,12
+Inconsistent capitalization in channel,Trim whitespace and lowercase categorical values,value standardized,12
+Invalid device_trusted value 'unknown',Map recognized yes/no values; default unrecognized signal to 0,value defaulted to 0,4
+Missing authorization_status,Replace missing authorization_status with unknown,value replaced,12
+Missing channel,Replace missing channel with unknown,value replaced,12
+Missing or non-numeric amount_inr,Require a parseable positive transaction amount,row removed,12
+Non-positive amount_inr,Require amount_inr > 0,row removed,12

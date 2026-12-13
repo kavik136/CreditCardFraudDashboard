@@ -1,0 +1,122 @@
+source_file,source_row,transaction_id,issue,rule_applied,action
+transactions.csv,2996,TX000002995,Inconsistent capitalization in channel,Trim whitespace and lowercase categorical values,value standardized
+transactions.csv,3082,TX000003081,Inconsistent capitalization in channel,Trim whitespace and lowercase categorical values,value standardized
+transactions.csv,3289,TX000003288,Inconsistent capitalization in authorization_status,Trim whitespace and lowercase categorical values,value standardized
+transactions.csv,4717,TX000004716,Inconsistent capitalization in authorization_status,Trim whitespace and lowercase categorical values,value standardized
+transactions.csv,6188,TX000006187,Inconsistent capitalization in authorization_status,Trim whitespace and lowercase categorical values,value standardized
+transactions.csv,7641,TX000007640,Inconsistent capitalization in channel,Trim whitespace and lowercase categorical values,value standardized
+transactions.csv,8176,TX000008175,Inconsistent capitalization in authorization_status,Trim whitespace and lowercase categorical values,value standardized
+transactions.csv,8292,TX000008291,Inconsistent capitalization in channel,Trim whitespace and lowercase categorical values,value standardized
+transactions.csv,8297,TX000008296,Inconsistent capitalization in authorization_status,Trim whitespace and lowercase categorical values,value standardized
+transactions.csv,10698,TX000010697,Inconsistent capitalization in authorization_status,Trim whitespace and lowercase categorical values,value standardized
+transactions.csv,10873,TX000010872,Inconsistent capitalization in channel,Trim whitespace and lowercase categorical values,value standardized
+transactions.csv,12269,TX000012268,Inconsistent capitalization in channel,Trim whitespace and lowercase categorical values,value standardized
+transactions.csv,13323,TX000013322,Inconsistent capitalization in authorization_status,Trim whitespace and lowercase categorical values,value standardized
+transactions.csv,14584,TX000014583,Inconsistent capitalization in channel,Trim whitespace and lowercase categorical values,value standardized
+transactions.csv,19054,TX000019053,Inconsistent capitalization in channel,Trim whitespace and lowercase categorical values,value standardized
+transactions.csv,22814,TX000022813,Inconsistent capitalization in channel,Trim whitespace and lowercase categorical values,value standardized
+transactions.csv,23522,TX000023521,Inconsistent capitalization in authorization_status,Trim whitespace and lowercase categorical values,value standardized
+transactions.csv,23929,TX000023928,Inconsistent capitalization in authorization_status,Trim whitespace and lowercase categorical values,value standardized
+transactions.csv,24509,TX000024508,Inconsistent capitalization in channel,Trim whitespace and lowercase categorical values,value standardized
+transactions.csv,24780,TX000024779,Inconsistent capitalization in authorization_status,Trim whitespace and lowercase categorical values,value standardized
+transactions.csv,25700,TX000025699,Inconsistent capitalization in channel,Trim whitespace and lowercase categorical values,value standardized
+transactions.csv,26190,TX000026189,Inconsistent capitalization in authorization_status,Trim whitespace and lowercase categorical values,value standardized
+transactions.csv,27014,TX000027013,Inconsistent capitalization in authorization_status,Trim whitespace and lowercase categorical values,value standardized
+transactions.csv,29166,TX000029165,Inconsistent capitalization in channel,Trim whitespace and lowercase categorical values,value standardized
+transactions.csv,1602,TX000001601,Missing channel,Replace missing channel with unknown,value replaced
+transactions.csv,1738,TX000001737,Missing channel,Replace missing channel with unknown,value replaced
+transactions.csv,1794,TX000001793,Missing channel,Replace missing channel with unknown,value replaced
+transactions.csv,5324,TX000005323,Missing channel,Replace missing channel with unknown,value replaced
+transactions.csv,5886,TX000005885,Missing channel,Replace missing channel with unknown,value replaced
+transactions.csv,6593,TX000006592,Missing channel,Replace missing channel with unknown,value replaced
+transactions.csv,6846,TX000006845,Missing channel,Replace missing channel with unknown,value replaced
+transactions.csv,9530,TX000009529,Missing channel,Replace missing channel with unknown,value replaced
+transactions.csv,9884,TX000009883,Missing channel,Replace missing channel with unknown,value replaced
+transactions.csv,18842,TX000018841,Missing channel,Replace missing channel with unknown,value replaced
+transactions.csv,21019,TX000021018,Missing channel,Replace missing channel with unknown,value replaced
+transactions.csv,21277,TX000021276,Missing channel,Replace missing channel with unknown,value replaced
+transactions.csv,1602,TX000001601,Missing authorization_status,Replace missing authorization_status with unknown,value replaced
+transactions.csv,1738,TX000001737,Missing authorization_status,Replace missing authorization_status with unknown,value replaced
+transactions.csv,1794,TX000001793,Missing authorization_status,Replace missing authorization_status with unknown,value replaced
+transactions.csv,5324,TX000005323,Missing authorization_status,Replace missing authorization_status with unknown,value replaced
+transactions.csv,5886,TX000005885,Missing authorization_status,Replace missing authorization_status with unknown,value replaced
+transactions.csv,6593,TX000006592,Missing authorization_status,Replace missing authorization_status with unknown,value replaced
+transactions.csv,6846,TX000006845,Missing authorization_status,Replace missing authorization_status with unknown,value replaced
+transactions.csv,9530,TX000009529,Missing authorization_status,Replace missing authorization_status with unknown,value replaced
+transactions.csv,9884,TX000009883,Missing authorization_status,Replace missing authorization_status with unknown,value replaced
+transactions.csv,18842,TX000018841,Missing authorization_status,Replace missing authorization_status with unknown,value replaced
+transactions.csv,21019,TX000021018,Missing authorization_status,Replace missing authorization_status with unknown,value replaced
+transactions.csv,21277,TX000021276,Missing authorization_status,Replace missing authorization_status with unknown,value replaced
+transactions.csv,1602,TX000001601,Missing or non-numeric amount_inr,Require a parseable positive transaction amount,row removed
+transactions.csv,1738,TX000001737,Missing or non-numeric amount_inr,Require a parseable positive transaction amount,row removed
+transactions.csv,1794,TX000001793,Missing or non-numeric amount_inr,Require a parseable positive transaction amount,row removed
+transactions.csv,5324,TX000005323,Missing or non-numeric amount_inr,Require a parseable positive transaction amount,row removed
+transactions.csv,5886,TX000005885,Missing or non-numeric amount_inr,Require a parseable positive transaction amount,row removed
+transactions.csv,6593,TX000006592,Missing or non-numeric amount_inr,Require a parseable positive transaction amount,row removed
+transactions.csv,6846,TX000006845,Missing or non-numeric amount_inr,Require a parseable positive transaction amount,row removed
+transactions.csv,9530,TX000009529,Missing or non-numeric amount_inr,Require a parseable positive transaction amount,row removed
+transactions.csv,9884,TX000009883,Missing or non-numeric amount_inr,Require a parseable positive transaction amount,row removed
+transactions.csv,18842,TX000018841,Missing or non-numeric amount_inr,Require a parseable positive transaction amount,row removed
+transactions.csv,21019,TX000021018,Missing or non-numeric amount_inr,Require a parseable positive transaction amount,row removed
+transactions.csv,21277,TX000021276,Missing or non-numeric amount_inr,Require a parseable positive transaction amount,row removed
+transactions.csv,3672,TX000003671,Non-positive amount_inr,Require amount_inr > 0,row removed
+transactions.csv,8269,TX000008268,Non-positive amount_inr,Require amount_inr > 0,row removed
+transactions.csv,8944,TX000008943,Non-positive amount_inr,Require amount_inr > 0,row removed
+transactions.csv,12802,TX000012801,Non-positive amount_inr,Require amount_inr > 0,row removed
+transactions.csv,14607,TX000014606,Non-positive amount_inr,Require amount_inr > 0,row removed
+transactions.csv,16380,TX000016379,Non-positive amount_inr,Require amount_inr > 0,row removed
+transactions.csv,19891,TX000019890,Non-positive amount_inr,Require amount_inr > 0,row removed
+transactions.csv,21370,TX000021369,Non-positive amount_inr,Require amount_inr > 0,row removed
+transactions.csv,24586,TX000024585,Non-positive amount_inr,Require amount_inr > 0,row removed
+transactions.csv,25006,TX000025005,Non-positive amount_inr,Require amount_inr > 0,row removed
+transactions.csv,25947,TX000025946,Non-positive amount_inr,Require amount_inr > 0,row removed
+transactions.csv,28345,TX000028344,Non-positive amount_inr,Require amount_inr > 0,row removed
+transactions.csv,928,TX000000927,Invalid device_trusted value 'unknown',Map recognized yes/no values; default unrecognized signal to 0,value defaulted to 0
+transactions.csv,8838,TX000008837,Invalid device_trusted value 'unknown',Map recognized yes/no values; default unrecognized signal to 0,value defaulted to 0
+transactions.csv,12155,TX000012154,Invalid device_trusted value 'unknown',Map recognized yes/no values; default unrecognized signal to 0,value defaulted to 0
+transactions.csv,14877,TX000014876,Invalid device_trusted value 'unknown',Map recognized yes/no values; default unrecognized signal to 0,value defaulted to 0
+transactions.csv,30002,TX000020784,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30003,TX000005594,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30004,TX000008796,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30005,TX000005433,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30006,TX000025718,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30007,TX000022343,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30008,TX000017672,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30009,TX000002389,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30010,TX000010765,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30011,TX000025557,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30012,TX000004563,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30013,TX000016289,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30014,TX000012390,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30015,TX000000841,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30016,TX000027592,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30017,TX000028673,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30018,TX000012162,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30019,TX000026638,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30020,TX000029970,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30021,TX000005639,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30022,TX000002547,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30023,TX000008233,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30024,TX000016575,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30025,TX000015213,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30026,TX000027330,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30027,TX000020947,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30028,TX000014002,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30029,TX000015269,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30030,TX000003813,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30031,TX000014231,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30032,TX000019385,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30033,TX000029568,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30034,TX000028043,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30035,TX000025587,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30036,TX000020879,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30037,TX000024235,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30038,TX000010464,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30039,TX000016807,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30040,TX000019482,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30041,TX000028242,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30042,TX000011920,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30043,TX000013398,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30044,TX000006141,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30045,TX000002567,Duplicate transaction_id,Keep first row per transaction_id,row removed
+transactions.csv,30046,TX000023999,Duplicate transaction_id,Keep first row per transaction_id,row removed
