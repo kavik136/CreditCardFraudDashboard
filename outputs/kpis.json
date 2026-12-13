@@ -1,0 +1,215 @@
+{
+  "data_notice": "Generated project portfolio; not suitable for real payment decisions.",
+  "period_start": "2025-01-01T00:13:28+00:00",
+  "period_end": "2025-12-31T23:57:27+00:00",
+  "transaction_count": 29976,
+  "total_spend_inr": 120680621.72,
+  "fraud_count": 250,
+  "fraud_rate_pct": 0.834,
+  "fraud_amount_inr": 1322163.18,
+  "approved_fraud_exposure_inr": 793620.26,
+  "average_transaction_inr": 4025.91,
+  "median_transaction_inr": 1490.14,
+  "approval_rate_pct": 96.43,
+  "unique_cards": 3912,
+  "unique_merchants": 560,
+  "fraud_typologies": {
+    "card_not_present": 73,
+    "account_takeover": 55,
+    "lost_or_stolen": 50,
+    "merchant_dispute": 38,
+    "cross_border_anomaly": 34
+  },
+  "monthly": [
+    {
+      "month": "2025-01",
+      "transactions": 2502,
+      "fraud_count": 25,
+      "fraud_rate_pct": 0.9992,
+      "spend_inr": 10402177.22
+    },
+    {
+      "month": "2025-02",
+      "transactions": 2315,
+      "fraud_count": 21,
+      "fraud_rate_pct": 0.9071,
+      "spend_inr": 9211021.32
+    },
+    {
+      "month": "2025-03",
+      "transactions": 2587,
+      "fraud_count": 18,
+      "fraud_rate_pct": 0.6958,
+      "spend_inr": 10394563.45
+    },
+    {
+      "month": "2025-04",
+      "transactions": 2488,
+      "fraud_count": 24,
+      "fraud_rate_pct": 0.9646,
+      "spend_inr": 9231408.0
+    },
+    {
+      "month": "2025-05",
+      "transactions": 2563,
+      "fraud_count": 17,
+      "fraud_rate_pct": 0.6633,
+      "spend_inr": 10570890.58
+    },
+    {
+      "month": "2025-06",
+      "transactions": 2415,
+      "fraud_count": 19,
+      "fraud_rate_pct": 0.7867,
+      "spend_inr": 9977267.36
+    },
+    {
+      "month": "2025-07",
+      "transactions": 2535,
+      "fraud_count": 21,
+      "fraud_rate_pct": 0.8284,
+      "spend_inr": 10565801.53
+    },
+    {
+      "month": "2025-08",
+      "transactions": 2438,
+      "fraud_count": 25,
+      "fraud_rate_pct": 1.0254,
+      "spend_inr": 10130494.34
+    },
+    {
+      "month": "2025-09",
+      "transactions": 2555,
+      "fraud_count": 15,
+      "fraud_rate_pct": 0.5871,
+      "spend_inr": 9901607.8
+    },
+    {
+      "month": "2025-10",
+      "transactions": 2510,
+      "fraud_count": 22,
+      "fraud_rate_pct": 0.8765,
+      "spend_inr": 9943407.2
+    },
+    {
+      "month": "2025-11",
+      "transactions": 2552,
+      "fraud_count": 22,
+      "fraud_rate_pct": 0.8621,
+      "spend_inr": 10316433.19
+    },
+    {
+      "month": "2025-12",
+      "transactions": 2516,
+      "fraud_count": 21,
+      "fraud_rate_pct": 0.8347,
+      "spend_inr": 10035549.73
+    }
+  ],
+  "by_region": [
+    {
+      "region": "Central",
+      "transactions": 1236,
+      "fraud_count": 9,
+      "fraud_rate_pct": 0.7282
+    },
+    {
+      "region": "East",
+      "transactions": 3099,
+      "fraud_count": 30,
+      "fraud_rate_pct": 0.9681
+    },
+    {
+      "region": "North",
+      "transactions": 5331,
+      "fraud_count": 49,
+      "fraud_rate_pct": 0.9192
+    },
+    {
+      "region": "Northeast",
+      "transactions": 13868,
+      "fraud_count": 112,
+      "fraud_rate_pct": 0.8076
+    },
+    {
+      "region": "South",
+      "transactions": 4190,
+      "fraud_count": 36,
+      "fraud_rate_pct": 0.8592
+    },
+    {
+      "region": "West",
+      "transactions": 2252,
+      "fraud_count": 14,
+      "fraud_rate_pct": 0.6217
+    }
+  ],
+  "by_category": [
+    {
+      "category": "Department Store",
+      "transactions": 4192,
+      "fraud_count": 41,
+      "fraud_rate_pct": 0.9781
+    },
+    {
+      "category": "Digital Goods",
+      "transactions": 1920,
+      "fraud_count": 13,
+      "fraud_rate_pct": 0.6771
+    },
+    {
+      "category": "Dining",
+      "transactions": 4107,
+      "fraud_count": 31,
+      "fraud_rate_pct": 0.7548
+    },
+    {
+      "category": "Electronics",
+      "transactions": 1385,
+      "fraud_count": 17,
+      "fraud_rate_pct": 1.2274
+    },
+    {
+      "category": "Entertainment",
+      "transactions": 1706,
+      "fraud_count": 8,
+      "fraud_rate_pct": 0.4689
+    },
+    {
+      "category": "Gas & Fuel",
+      "transactions": 3096,
+      "fraud_count": 23,
+      "fraud_rate_pct": 0.7429
+    },
+    {
+      "category": "Grocery",
+      "transactions": 3979,
+      "fraud_count": 32,
+      "fraud_rate_pct": 0.8042
+    },
+    {
+      "category": "Pharmacy",
+      "transactions": 2440,
+      "fraud_count": 19,
+      "fraud_rate_pct": 0.7787
+    },
+    {
+      "category": "Professional Services",
+      "transactions": 2369,
+      "fraud_count": 17,
+      "fraud_rate_pct": 0.7176
+    },
+    {
+      "category": "Travel",
+      "transactions": 2445,
+      "fraud_count": 35,
+      "fraud_rate_pct": 1.4315
+    },
+    {
+      "category": "Utilities",
+      "transactions": 2337,
+      "fraud_count": 14,
+      "fraud_rate_pct": 0.5991
+    }
+  ]
+}
