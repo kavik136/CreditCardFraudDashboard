@@ -1,0 +1,12 @@
+merchant_category,transaction_count,fraud_count,fraud_rate_pct
+Travel,2445,35,1.431
+Electronics,1385,17,1.227
+Department Store,4192,41,0.978
+Grocery,3979,32,0.804
+Pharmacy,2440,19,0.779
+Dining,4107,31,0.755
+Gas & Fuel,3096,23,0.743
+Professional Services,2369,17,0.718
+Digital Goods,1920,13,0.677
+Utilities,2337,14,0.599
+Entertainment,1706,8,0.469

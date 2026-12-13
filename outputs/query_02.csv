@@ -1,0 +1,6 @@
+channel,transaction_count,fraud_count,fraud_rate_pct,approval_rate_pct
+e_commerce,6592,98,1.487,96.4
+manual_entry,1360,15,1.103,96.1
+mobile_wallet,4051,32,0.79,96.59
+contactless,7804,50,0.641,96.32
+chip,10169,55,0.541,96.52

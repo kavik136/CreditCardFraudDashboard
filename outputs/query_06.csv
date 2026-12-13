@@ -1,0 +1,7 @@
+fraud_type,transaction_count,average_amount_inr,total_amount_inr
+legitimate,29726,4015.29,119358458.54
+card_not_present,73,6386.89,466243.12
+account_takeover,55,7415.37,407845.45
+lost_or_stolen,50,2380.37,119018.51
+merchant_dispute,38,3098.96,117760.56
+cross_border_anomaly,34,6214.57,211295.54

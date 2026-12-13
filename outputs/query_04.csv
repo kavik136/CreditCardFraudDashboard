@@ -1,0 +1,7 @@
+home_region,transaction_count,fraud_count,fraud_rate_pct,approved_fraud_exposure_inr
+East,3099,30,0.968,130876.24
+North,5331,49,0.919,124096.51
+South,4190,36,0.859,67117.81
+Northeast,13868,112,0.808,353310.21
+Central,1236,9,0.728,76216.01
+West,2252,14,0.622,42003.48
