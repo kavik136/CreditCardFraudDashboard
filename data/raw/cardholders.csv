@@ -1,0 +1,3601 @@
+cardholder_id,home_state,home_region,age_band,tenure_months,customer_segment
+CH000001,Chhattisgarh,Central,25–34,37,Premium
+CH000002,Jharkhand,East,18–24,79,Core
+CH000003,Tamil Nadu,South,35–44,99,Core
+CH000004,Nagaland,Northeast,35–44,16,Established
+CH000005,Assam,Northeast,25–34,32,Premium
+CH000006,Madhya Pradesh,Central,25–34,108,Premium
+CH000007,Maharashtra,West,35–44,21,Premium
+CH000008,Sikkim,Northeast,55–64,93,Established
+CH000009,Himachal Pradesh,North,25–34,65,Premium
+CH000010,Sikkim,Northeast,45–54,134,Core
+CH000011,Haryana,North,25–34,82,Core
+CH000012,Uttarakhand,North,25–34,44,Premium
+CH000013,Tamil Nadu,South,25–34,70,Established
+CH000014,Andhra Pradesh,South,35–44,98,Established
+CH000015,Odisha,East,45–54,133,Premium
+CH000016,Madhya Pradesh,Central,35–44,63,Established
+CH000017,Chhattisgarh,Central,45–54,105,Premium
+CH000018,Tamil Nadu,South,55–64,137,Core
+CH000019,Sikkim,Northeast,25–34,132,Established
+CH000020,Nagaland,Northeast,55–64,54,Established
+CH000021,Kerala,South,45–54,58,Core
+CH000022,Tamil Nadu,South,45–54,79,Core
+CH000023,Telangana,South,25–34,60,Core
+CH000024,Andhra Pradesh,South,65+,31,Established
+CH000025,Tripura,Northeast,45–54,102,Established
+CH000026,Jharkhand,East,55–64,42,Core
+CH000027,Andhra Pradesh,South,25–34,75,Premium
+CH000028,Kerala,South,18–24,28,Premium
+CH000029,Mizoram,Northeast,65+,44,Core
+CH000030,Sikkim,Northeast,45–54,166,Core
+CH000031,Telangana,South,35–44,95,Established
+CH000032,Goa,West,55–64,83,New
+CH000033,West Bengal,East,65+,102,New
+CH000034,Assam,Northeast,45–54,154,Core
+CH000035,Punjab,North,35–44,58,Core
+CH000036,Maharashtra,West,35–44,113,Core
+CH000037,Punjab,North,35–44,67,Established
+CH000038,Uttarakhand,North,55–64,107,Core
+CH000039,Uttarakhand,North,55–64,124,Premium
+CH000040,Mizoram,Northeast,55–64,98,Established
+CH000041,Assam,Northeast,18–24,114,Established
+CH000042,Telangana,South,35–44,73,Established
+CH000043,Andhra Pradesh,South,55–64,66,Premium
+CH000044,Kerala,South,18–24,14,Core
+CH000045,Haryana,North,45–54,153,Core
+CH000046,Nagaland,Northeast,45–54,25,New
+CH000047,Mizoram,Northeast,35–44,103,Core
+CH000048,Haryana,North,65+,128,Core
+CH000049,Jharkhand,East,45–54,162,Established
+CH000050,Arunachal Pradesh,Northeast,45–54,170,Core
+CH000051,Punjab,North,25–34,150,Established
+CH000052,Rajasthan,North,55–64,76,Core
+CH000053,Maharashtra,West,35–44,81,Core
+CH000054,Arunachal Pradesh,Northeast,65+,145,New
+CH000055,Nagaland,Northeast,35–44,66,New
+CH000056,Haryana,North,35–44,88,Established
+CH000057,Meghalaya,Northeast,55–64,127,New
+CH000058,Odisha,East,45–54,44,Core
+CH000059,Jharkhand,East,25–34,98,Established
+CH000060,Haryana,North,18–24,97,Core
+CH000061,Uttarakhand,North,45–54,120,Established
+CH000062,Meghalaya,Northeast,35–44,100,Premium
+CH000063,Manipur,Northeast,25–34,50,New
+CH000064,West Bengal,East,65+,20,Established
+CH000065,Meghalaya,Northeast,25–34,128,Established
+CH000066,Sikkim,Northeast,65+,33,New
+CH000067,Karnataka,South,35–44,38,Core
+CH000068,Kerala,South,25–34,79,Established
+CH000069,Goa,West,35–44,95,Core
+CH000070,Madhya Pradesh,Central,55–64,173,Established
+CH000071,Gujarat,West,55–64,36,Premium
+CH000072,Goa,West,35–44,60,Established
+CH000073,Kerala,South,35–44,49,Core
+CH000074,Chhattisgarh,Central,35–44,60,Established
+CH000075,Haryana,North,18–24,54,Core
+CH000076,Jharkhand,East,45–54,201,Core
+CH000077,Nagaland,Northeast,65+,89,Core
+CH000078,Arunachal Pradesh,Northeast,55–64,86,Established
+CH000079,West Bengal,East,25–34,46,Established
+CH000080,Assam,Northeast,55–64,51,Core
+CH000081,Karnataka,South,25–34,144,Core
+CH000082,Jharkhand,East,35–44,25,Core
+CH000083,Telangana,South,55–64,136,Premium
+CH000084,Meghalaya,Northeast,18–24,75,Core
+CH000085,Nagaland,Northeast,55–64,52,Established
+CH000086,Uttar Pradesh,North,35–44,30,Core
+CH000087,Punjab,North,25–34,60,New
+CH000088,Rajasthan,North,35–44,56,Established
+CH000089,Mizoram,Northeast,35–44,72,Established
+CH000090,Manipur,Northeast,35–44,76,Core
+CH000091,Tamil Nadu,South,25–34,34,Premium
+CH000092,Karnataka,South,65+,32,Established
+CH000093,West Bengal,East,25–34,84,Established
+CH000094,West Bengal,East,35–44,67,Premium
+CH000095,Gujarat,West,45–54,28,Established
+CH000096,Uttar Pradesh,North,25–34,67,Established
+CH000097,Kerala,South,35–44,47,Core
+CH000098,Mizoram,Northeast,25–34,210,Core
+CH000099,Gujarat,West,18–24,30,Established
+CH000100,Manipur,Northeast,35–44,70,Premium
+CH000101,Gujarat,West,25–34,48,Established
+CH000102,Punjab,North,35–44,114,Core
+CH000103,Meghalaya,Northeast,35–44,49,New
+CH000104,Assam,Northeast,25–34,138,Core
+CH000105,West Bengal,East,25–34,160,Established
+CH000106,Rajasthan,North,25–34,132,Established
+CH000107,Meghalaya,Northeast,35–44,85,Established
+CH000108,Meghalaya,Northeast,35–44,67,Core
+CH000109,Karnataka,South,55–64,64,Premium
+CH000110,Meghalaya,Northeast,45–54,28,Core
+CH000111,Bihar,East,65+,68,Core
+CH000112,Arunachal Pradesh,Northeast,45–54,131,New
+CH000113,Rajasthan,North,35–44,155,Premium
+CH000114,Tamil Nadu,South,45–54,116,Established
+CH000115,Uttarakhand,North,55–64,32,Core
+CH000116,Andhra Pradesh,South,55–64,137,Established
+CH000117,Bihar,East,25–34,40,Premium
+CH000118,Bihar,East,45–54,62,Premium
+CH000119,Andhra Pradesh,South,35–44,127,Premium
+CH000120,Odisha,East,25–34,167,Established
+CH000121,Telangana,South,45–54,38,Core
+CH000122,Jharkhand,East,65+,42,Premium
+CH000123,Kerala,South,35–44,61,Established
+CH000124,Mizoram,Northeast,25–34,175,New
+CH000125,Odisha,East,35–44,67,Core
+CH000126,Madhya Pradesh,Central,45–54,40,Established
+CH000127,Bihar,East,18–24,50,Core
+CH000128,Kerala,South,18–24,116,Established
+CH000129,Rajasthan,North,45–54,165,Core
+CH000130,Assam,Northeast,35–44,69,New
+CH000131,Kerala,South,25–34,30,New
+CH000132,Chhattisgarh,Central,55–64,41,Established
+CH000133,Bihar,East,35–44,67,Established
+CH000134,Rajasthan,North,18–24,51,Core
+CH000135,Haryana,North,18–24,160,Core
+CH000136,Jharkhand,East,35–44,83,Established
+CH000137,Kerala,South,55–64,122,Premium
+CH000138,Mizoram,Northeast,55–64,58,Core
+CH000139,Odisha,East,25–34,86,Core
+CH000140,Maharashtra,West,55–64,167,Established
+CH000141,Nagaland,Northeast,35–44,68,Established
+CH000142,Goa,West,35–44,111,New
+CH000143,Chhattisgarh,Central,25–34,36,Established
+CH000144,Madhya Pradesh,Central,25–34,83,Established
+CH000145,Punjab,North,55–64,66,New
+CH000146,Sikkim,Northeast,35–44,65,Premium
+CH000147,Uttar Pradesh,North,25–34,97,Core
+CH000148,Maharashtra,West,45–54,195,Established
+CH000149,Goa,West,35–44,39,Premium
+CH000150,Madhya Pradesh,Central,65+,126,Core
+CH000151,Rajasthan,North,55–64,70,Core
+CH000152,Bihar,East,45–54,28,New
+CH000153,Meghalaya,Northeast,45–54,62,New
+CH000154,Odisha,East,25–34,65,Premium
+CH000155,Tamil Nadu,South,18–24,89,Core
+CH000156,Odisha,East,65+,42,Established
+CH000157,Uttarakhand,North,35–44,86,Established
+CH000158,Andhra Pradesh,South,35–44,108,Established
+CH000159,Uttar Pradesh,North,55–64,147,Established
+CH000160,Mizoram,Northeast,45–54,26,New
+CH000161,Arunachal Pradesh,Northeast,25–34,92,Core
+CH000162,Tamil Nadu,South,45–54,69,Core
+CH000163,Meghalaya,Northeast,25–34,33,Established
+CH000164,Karnataka,South,65+,225,Established
+CH000165,Tripura,Northeast,65+,65,Core
+CH000166,Nagaland,Northeast,35–44,157,Established
+CH000167,Maharashtra,West,35–44,108,Core
+CH000168,Uttar Pradesh,North,65+,136,Premium
+CH000169,Kerala,South,35–44,112,New
+CH000170,Haryana,North,25–34,48,Core
+CH000171,Jharkhand,East,18–24,20,Premium
+CH000172,Assam,Northeast,55–64,55,Premium
+CH000173,Rajasthan,North,45–54,59,Core
+CH000174,Maharashtra,West,45–54,14,Core
+CH000175,Tripura,Northeast,55–64,50,Premium
+CH000176,Goa,West,45–54,35,Core
+CH000177,Goa,West,35–44,44,Established
+CH000178,Kerala,South,55–64,54,Established
+CH000179,Bihar,East,35–44,64,Core
+CH000180,Chhattisgarh,Central,55–64,10,Established
+CH000181,Tripura,Northeast,18–24,46,Core
+CH000182,West Bengal,East,45–54,62,Core
+CH000183,Rajasthan,North,25–34,45,Core
+CH000184,Tripura,Northeast,25–34,174,Premium
+CH000185,Punjab,North,25–34,65,Core
+CH000186,Tripura,Northeast,65+,134,Core
+CH000187,Uttar Pradesh,North,55–64,64,Core
+CH000188,West Bengal,East,45–54,38,Established
+CH000189,Chhattisgarh,Central,35–44,174,Core
+CH000190,Karnataka,South,55–64,54,Established
+CH000191,Telangana,South,65+,80,Established
+CH000192,Arunachal Pradesh,Northeast,45–54,55,New
+CH000193,Meghalaya,Northeast,18–24,80,Established
+CH000194,Odisha,East,35–44,24,Established
+CH000195,Kerala,South,35–44,27,Premium
+CH000196,Gujarat,West,35–44,79,Premium
+CH000197,Goa,West,35–44,40,Core
+CH000198,Tripura,Northeast,18–24,91,Core
+CH000199,Nagaland,Northeast,55–64,5,Core
+CH000200,Uttarakhand,North,45–54,50,Core
+CH000201,Sikkim,Northeast,45–54,34,Core
+CH000202,Nagaland,Northeast,65+,98,New
+CH000203,Assam,Northeast,18–24,37,Established
+CH000204,Andhra Pradesh,South,18–24,118,Premium
+CH000205,Meghalaya,Northeast,18–24,66,Core
+CH000206,Uttar Pradesh,North,25–34,95,Premium
+CH000207,Chhattisgarh,Central,25–34,79,Established
+CH000208,Arunachal Pradesh,Northeast,45–54,59,Established
+CH000209,Andhra Pradesh,South,65+,137,Established
+CH000210,Nagaland,Northeast,45–54,81,New
+CH000211,Telangana,South,25–34,27,Core
+CH000212,Arunachal Pradesh,Northeast,55–64,73,Premium
+CH000213,Bihar,East,35–44,55,Core
+CH000214,Chhattisgarh,Central,55–64,91,Established
+CH000215,Punjab,North,18–24,39,Established
+CH000216,Goa,West,18–24,91,Core
+CH000217,Chhattisgarh,Central,25–34,82,Established
+CH000218,Sikkim,Northeast,45–54,122,Core
+CH000219,Nagaland,Northeast,45–54,104,Core
+CH000220,Himachal Pradesh,North,25–34,67,Core
+CH000221,Kerala,South,45–54,64,New
+CH000222,Jharkhand,East,65+,127,Established
+CH000223,Rajasthan,North,25–34,35,Premium
+CH000224,Bihar,East,35–44,48,New
+CH000225,Andhra Pradesh,South,45–54,80,Core
+CH000226,Nagaland,Northeast,35–44,145,Established
+CH000227,Meghalaya,Northeast,45–54,53,Core
+CH000228,Meghalaya,Northeast,25–34,46,Core
+CH000229,Meghalaya,Northeast,55–64,102,Core
+CH000230,Manipur,Northeast,35–44,8,Core
+CH000231,Rajasthan,North,25–34,240,Premium
+CH000232,Tripura,Northeast,25–34,62,Established
+CH000233,Bihar,East,25–34,80,Established
+CH000234,Chhattisgarh,Central,25–34,38,Core
+CH000235,Mizoram,Northeast,25–34,59,Core
+CH000236,West Bengal,East,18–24,58,Established
+CH000237,Karnataka,South,35–44,17,Established
+CH000238,Assam,Northeast,65+,33,Premium
+CH000239,Arunachal Pradesh,Northeast,25–34,26,Core
+CH000240,Tripura,Northeast,35–44,110,Established
+CH000241,Tamil Nadu,South,45–54,22,Established
+CH000242,Uttar Pradesh,North,18–24,117,Premium
+CH000243,West Bengal,East,55–64,93,New
+CH000244,Mizoram,Northeast,25–34,57,Established
+CH000245,Punjab,North,25–34,36,Core
+CH000246,Nagaland,Northeast,25–34,80,Established
+CH000247,Gujarat,West,45–54,24,Core
+CH000248,Meghalaya,Northeast,65+,75,Core
+CH000249,Meghalaya,Northeast,18–24,43,Established
+CH000250,Goa,West,18–24,38,Premium
+CH000251,Assam,Northeast,25–34,78,Established
+CH000252,Karnataka,South,18–24,112,New
+CH000253,Tripura,Northeast,35–44,186,Premium
+CH000254,Rajasthan,North,45–54,77,Premium
+CH000255,Kerala,South,55–64,77,Core
+CH000256,Manipur,Northeast,25–34,122,Core
+CH000257,Sikkim,Northeast,18–24,40,Premium
+CH000258,Bihar,East,18–24,47,Core
+CH000259,Arunachal Pradesh,Northeast,25–34,110,Premium
+CH000260,Bihar,East,45–54,76,Core
+CH000261,Odisha,East,25–34,152,Premium
+CH000262,Andhra Pradesh,South,45–54,71,Premium
+CH000263,West Bengal,East,35–44,117,Established
+CH000264,Nagaland,Northeast,18–24,133,Premium
+CH000265,Arunachal Pradesh,Northeast,45–54,89,Established
+CH000266,Andhra Pradesh,South,45–54,37,Established
+CH000267,Bihar,East,65+,20,New
+CH000268,Mizoram,Northeast,45–54,134,New
+CH000269,West Bengal,East,55–64,126,Core
+CH000270,Telangana,South,35–44,26,Established
+CH000271,Uttarakhand,North,45–54,69,Premium
+CH000272,Gujarat,West,18–24,183,Core
+CH000273,Nagaland,Northeast,45–54,32,Core
+CH000274,Bihar,East,35–44,40,Established
+CH000275,Manipur,Northeast,45–54,90,New
+CH000276,Arunachal Pradesh,Northeast,35–44,197,Core
+CH000277,Punjab,North,25–34,124,Established
+CH000278,Tripura,Northeast,25–34,225,Established
+CH000279,Haryana,North,35–44,93,Core
+CH000280,Goa,West,65+,89,Core
+CH000281,Assam,Northeast,65+,154,Premium
+CH000282,Odisha,East,65+,192,Established
+CH000283,Chhattisgarh,Central,35–44,89,Core
+CH000284,Uttarakhand,North,25–34,90,Premium
+CH000285,Goa,West,55–64,53,Premium
+CH000286,Uttarakhand,North,45–54,63,Core
+CH000287,Himachal Pradesh,North,55–64,45,Core
+CH000288,Haryana,North,55–64,55,Established
+CH000289,Himachal Pradesh,North,65+,76,Core
+CH000290,Goa,West,45–54,148,Established
+CH000291,Kerala,South,25–34,162,Established
+CH000292,Uttar Pradesh,North,35–44,109,Established
+CH000293,Manipur,Northeast,25–34,80,Core
+CH000294,Tripura,Northeast,35–44,84,New
+CH000295,Madhya Pradesh,Central,55–64,126,Core
+CH000296,Uttarakhand,North,25–34,32,Premium
+CH000297,Sikkim,Northeast,55–64,36,Established
+CH000298,Uttar Pradesh,North,18–24,129,Core
+CH000299,Goa,West,65+,81,Established
+CH000300,Jharkhand,East,65+,33,Established
+CH000301,Bihar,East,45–54,73,Premium
+CH000302,Tripura,Northeast,25–34,21,Established
+CH000303,Nagaland,Northeast,55–64,57,New
+CH000304,Jharkhand,East,65+,60,Established
+CH000305,Kerala,South,35–44,153,Core
+CH000306,Himachal Pradesh,North,25–34,24,Established
+CH000307,Sikkim,Northeast,35–44,112,Established
+CH000308,Maharashtra,West,35–44,90,Established
+CH000309,Andhra Pradesh,South,35–44,240,Established
+CH000310,Tripura,Northeast,35–44,54,Premium
+CH000311,Nagaland,Northeast,25–34,153,Established
+CH000312,Nagaland,Northeast,45–54,36,Established
+CH000313,Maharashtra,West,45–54,88,Established
+CH000314,Gujarat,West,35–44,142,Core
+CH000315,Uttar Pradesh,North,35–44,102,Core
+CH000316,Odisha,East,35–44,12,Premium
+CH000317,Gujarat,West,65+,73,Established
+CH000318,Jharkhand,East,55–64,84,Core
+CH000319,Tripura,Northeast,45–54,81,Core
+CH000320,Tripura,Northeast,65+,46,Established
+CH000321,Punjab,North,25–34,159,Established
+CH000322,Haryana,North,45–54,32,Core
+CH000323,Gujarat,West,35–44,110,Core
+CH000324,Uttarakhand,North,65+,23,Core
+CH000325,Jharkhand,East,65+,64,Established
+CH000326,Sikkim,Northeast,55–64,51,Established
+CH000327,Gujarat,West,18–24,61,New
+CH000328,Haryana,North,25–34,71,Core
+CH000329,Himachal Pradesh,North,25–34,62,Core
+CH000330,Haryana,North,35–44,50,Premium
+CH000331,Madhya Pradesh,Central,35–44,89,Established
+CH000332,Telangana,South,55–64,123,New
+CH000333,Mizoram,Northeast,35–44,76,New
+CH000334,Chhattisgarh,Central,35–44,38,Established
+CH000335,Haryana,North,45–54,63,Core
+CH000336,Telangana,South,35–44,52,New
+CH000337,Tamil Nadu,South,55–64,14,Established
+CH000338,Andhra Pradesh,South,35–44,131,Core
+CH000339,Kerala,South,35–44,60,Established
+CH000340,Haryana,North,55–64,24,Established
+CH000341,Karnataka,South,65+,78,Established
+CH000342,Haryana,North,25–34,124,Core
+CH000343,Karnataka,South,55–64,98,Core
+CH000344,Assam,Northeast,35–44,36,Established
+CH000345,Tamil Nadu,South,25–34,51,Core
+CH000346,Telangana,South,18–24,155,Established
+CH000347,Jharkhand,East,18–24,116,Premium
+CH000348,Maharashtra,West,55–64,68,Core
+CH000349,Andhra Pradesh,South,55–64,54,New
+CH000350,Chhattisgarh,Central,45–54,53,Established
+CH000351,Mizoram,Northeast,45–54,93,Established
+CH000352,Telangana,South,35–44,36,Core
+CH000353,Assam,Northeast,35–44,105,Core
+CH000354,Punjab,North,55–64,49,Premium
+CH000355,Tripura,Northeast,25–34,103,Premium
+CH000356,Haryana,North,35–44,48,Established
+CH000357,Tamil Nadu,South,45–54,49,Core
+CH000358,Nagaland,Northeast,35–44,34,Core
+CH000359,Madhya Pradesh,Central,45–54,42,Established
+CH000360,Sikkim,Northeast,65+,45,New
+CH000361,Gujarat,West,25–34,53,Core
+CH000362,Odisha,East,18–24,184,Premium
+CH000363,Assam,Northeast,55–64,28,Core
+CH000364,Punjab,North,35–44,96,Established
+CH000365,Telangana,South,45–54,37,Core
+CH000366,Gujarat,West,35–44,32,New
+CH000367,Kerala,South,65+,64,Established
+CH000368,Karnataka,South,18–24,98,Core
+CH000369,Himachal Pradesh,North,35–44,40,Established
+CH000370,Uttar Pradesh,North,55–64,62,Established
+CH000371,Haryana,North,55–64,55,Core
+CH000372,Jharkhand,East,45–54,38,Core
+CH000373,Punjab,North,35–44,28,Premium
+CH000374,Punjab,North,25–34,240,Core
+CH000375,Nagaland,Northeast,65+,46,Premium
+CH000376,Nagaland,Northeast,35–44,80,Established
+CH000377,Nagaland,Northeast,18–24,123,Core
+CH000378,Tripura,Northeast,35–44,75,Core
+CH000379,Maharashtra,West,45–54,88,Established
+CH000380,Telangana,South,25–34,58,Core
+CH000381,Tripura,Northeast,45–54,47,Core
+CH000382,West Bengal,East,65+,13,Established
+CH000383,Gujarat,West,65+,152,Core
+CH000384,Rajasthan,North,35–44,150,Premium
+CH000385,Haryana,North,18–24,71,Core
+CH000386,Madhya Pradesh,Central,18–24,110,Established
+CH000387,Arunachal Pradesh,Northeast,35–44,102,Premium
+CH000388,Manipur,Northeast,45–54,46,Established
+CH000389,Rajasthan,North,35–44,69,Core
+CH000390,Goa,West,35–44,85,Established
+CH000391,Himachal Pradesh,North,18–24,77,Premium
+CH000392,Tripura,Northeast,45–54,76,Core
+CH000393,Karnataka,South,45–54,25,Established
+CH000394,Karnataka,South,25–34,84,New
+CH000395,Arunachal Pradesh,Northeast,45–54,115,New
+CH000396,Sikkim,Northeast,45–54,84,Core
+CH000397,Uttar Pradesh,North,65+,108,Core
+CH000398,Tamil Nadu,South,35–44,18,Core
+CH000399,Odisha,East,25–34,64,Established
+CH000400,Arunachal Pradesh,Northeast,45–54,68,Established
+CH000401,Karnataka,South,45–54,71,Core
+CH000402,Maharashtra,West,45–54,15,Core
+CH000403,Maharashtra,West,65+,116,New
+CH000404,Mizoram,Northeast,35–44,67,Core
+CH000405,Tamil Nadu,South,55–64,67,Established
+CH000406,Jharkhand,East,55–64,135,New
+CH000407,Sikkim,Northeast,55–64,38,Core
+CH000408,Jharkhand,East,18–24,72,Established
+CH000409,Arunachal Pradesh,Northeast,25–34,34,Core
+CH000410,Arunachal Pradesh,Northeast,25–34,191,Established
+CH000411,Odisha,East,35–44,118,Core
+CH000412,Sikkim,Northeast,65+,85,Established
+CH000413,Arunachal Pradesh,Northeast,25–34,36,Core
+CH000414,Odisha,East,25–34,61,New
+CH000415,Karnataka,South,35–44,122,New
+CH000416,Himachal Pradesh,North,55–64,100,Established
+CH000417,Rajasthan,North,25–34,92,Core
+CH000418,Kerala,South,65+,120,Established
+CH000419,Assam,Northeast,25–34,37,Premium
+CH000420,Gujarat,West,18–24,66,Core
+CH000421,Telangana,South,25–34,79,New
+CH000422,Tamil Nadu,South,35–44,21,Core
+CH000423,Rajasthan,North,55–64,55,Established
+CH000424,Madhya Pradesh,Central,65+,41,Premium
+CH000425,Kerala,South,55–64,56,Established
+CH000426,Sikkim,Northeast,35–44,37,Established
+CH000427,West Bengal,East,35–44,113,Premium
+CH000428,Maharashtra,West,55–64,89,Established
+CH000429,Tripura,Northeast,35–44,79,Established
+CH000430,Manipur,Northeast,25–34,39,Core
+CH000431,Rajasthan,North,55–64,91,Established
+CH000432,Sikkim,Northeast,35–44,72,Core
+CH000433,Nagaland,Northeast,45–54,35,Core
+CH000434,Nagaland,Northeast,55–64,70,New
+CH000435,Uttar Pradesh,North,55–64,73,New
+CH000436,Jharkhand,East,65+,90,Core
+CH000437,Sikkim,Northeast,25–34,102,New
+CH000438,Tamil Nadu,South,35–44,107,Core
+CH000439,Arunachal Pradesh,Northeast,55–64,84,Established
+CH000440,Sikkim,Northeast,55–64,174,Premium
+CH000441,Himachal Pradesh,North,25–34,136,Core
+CH000442,Karnataka,South,35–44,52,Core
+CH000443,Nagaland,Northeast,45–54,65,Established
+CH000444,Mizoram,Northeast,55–64,89,Premium
+CH000445,Mizoram,Northeast,25–34,85,Core
+CH000446,Madhya Pradesh,Central,25–34,107,Established
+CH000447,Odisha,East,25–34,70,Core
+CH000448,Jharkhand,East,45–54,240,New
+CH000449,Sikkim,Northeast,35–44,72,Core
+CH000450,Karnataka,South,35–44,36,Core
+CH000451,Uttarakhand,North,55–64,182,Established
+CH000452,West Bengal,East,25–34,240,Established
+CH000453,Odisha,East,55–64,110,Established
+CH000454,Karnataka,South,35–44,73,Core
+CH000455,Meghalaya,Northeast,35–44,79,Core
+CH000456,West Bengal,East,35–44,117,New
+CH000457,Jharkhand,East,45–54,14,New
+CH000458,Jharkhand,East,25–34,158,Premium
+CH000459,Uttarakhand,North,18–24,31,Premium
+CH000460,Odisha,East,35–44,124,Established
+CH000461,Jharkhand,East,65+,82,Established
+CH000462,Meghalaya,Northeast,25–34,141,Established
+CH000463,Punjab,North,25–34,36,Premium
+CH000464,Nagaland,Northeast,18–24,72,Established
+CH000465,Karnataka,South,35–44,32,Core
+CH000466,Sikkim,Northeast,35–44,49,Core
+CH000467,Telangana,South,55–64,82,Premium
+CH000468,Karnataka,South,25–34,112,Core
+CH000469,Jharkhand,East,55–64,18,Established
+CH000470,Jharkhand,East,18–24,134,Established
+CH000471,Madhya Pradesh,Central,35–44,91,Core
+CH000472,Goa,West,55–64,154,Core
+CH000473,Sikkim,Northeast,45–54,67,Established
+CH000474,Tamil Nadu,South,45–54,45,New
+CH000475,Uttar Pradesh,North,25–34,164,Core
+CH000476,Tamil Nadu,South,18–24,10,New
+CH000477,Jharkhand,East,65+,41,Established
+CH000478,Telangana,South,45–54,35,Core
+CH000479,Rajasthan,North,65+,44,Core
+CH000480,Karnataka,South,25–34,107,New
+CH000481,Haryana,North,45–54,111,New
+CH000482,Himachal Pradesh,North,25–34,66,New
+CH000483,Meghalaya,Northeast,55–64,112,Established
+CH000484,Jharkhand,East,45–54,71,Established
+CH000485,Meghalaya,Northeast,18–24,111,Core
+CH000486,Assam,Northeast,18–24,117,Core
+CH000487,Punjab,North,45–54,28,New
+CH000488,Andhra Pradesh,South,55–64,109,Established
+CH000489,Telangana,South,35–44,69,Core
+CH000490,Maharashtra,West,45–54,123,Core
+CH000491,Kerala,South,35–44,35,Established
+CH000492,Nagaland,Northeast,55–64,91,Established
+CH000493,Odisha,East,25–34,169,Core
+CH000494,Bihar,East,35–44,20,Core
+CH000495,West Bengal,East,25–34,16,Core
+CH000496,Tamil Nadu,South,45–54,126,Established
+CH000497,Chhattisgarh,Central,55–64,36,Established
+CH000498,Nagaland,Northeast,45–54,86,Core
+CH000499,Assam,Northeast,25–34,80,Established
+CH000500,Tripura,Northeast,45–54,67,Established
+CH000501,Meghalaya,Northeast,55–64,37,Established
+CH000502,Tamil Nadu,South,18–24,113,Core
+CH000503,Punjab,North,55–64,56,Core
+CH000504,Haryana,North,65+,92,Established
+CH000505,Gujarat,West,35–44,69,Premium
+CH000506,Manipur,Northeast,45–54,61,Core
+CH000507,Uttarakhand,North,45–54,91,Core
+CH000508,Telangana,South,25–34,156,Premium
+CH000509,Odisha,East,25–34,97,New
+CH000510,Kerala,South,18–24,53,Established
+CH000511,Meghalaya,Northeast,65+,120,Established
+CH000512,Himachal Pradesh,North,55–64,25,Core
+CH000513,Arunachal Pradesh,Northeast,65+,51,New
+CH000514,Jharkhand,East,18–24,60,Established
+CH000515,Mizoram,Northeast,65+,147,Core
+CH000516,Tamil Nadu,South,35–44,81,Established
+CH000517,Assam,Northeast,35–44,69,Established
+CH000518,Punjab,North,45–54,83,Core
+CH000519,Manipur,Northeast,55–64,94,Established
+CH000520,Kerala,South,55–64,67,New
+CH000521,Bihar,East,45–54,98,Core
+CH000522,Chhattisgarh,Central,25–34,78,Premium
+CH000523,Bihar,East,55–64,105,Core
+CH000524,Gujarat,West,55–64,171,New
+CH000525,Tripura,Northeast,18–24,43,Established
+CH000526,Himachal Pradesh,North,35–44,57,Established
+CH000527,Telangana,South,35–44,115,New
+CH000528,Assam,Northeast,25–34,48,Core
+CH000529,Madhya Pradesh,Central,25–34,199,Core
+CH000530,Meghalaya,Northeast,35–44,108,Established
+CH000531,Sikkim,Northeast,18–24,52,Established
+CH000532,Nagaland,Northeast,45–54,47,Core
+CH000533,Kerala,South,35–44,99,Established
+CH000534,Meghalaya,Northeast,35–44,115,Core
+CH000535,Tripura,Northeast,35–44,62,Established
+CH000536,Bihar,East,35–44,8,New
+CH000537,Meghalaya,Northeast,45–54,77,Established
+CH000538,Nagaland,Northeast,35–44,187,Established
+CH000539,Haryana,North,55–64,173,Established
+CH000540,Arunachal Pradesh,Northeast,18–24,96,Premium
+CH000541,Meghalaya,Northeast,35–44,240,Established
+CH000542,Manipur,Northeast,45–54,89,Established
+CH000543,Tripura,Northeast,35–44,74,Established
+CH000544,Haryana,North,25–34,147,Core
+CH000545,Manipur,Northeast,45–54,43,Core
+CH000546,Punjab,North,18–24,60,Established
+CH000547,Goa,West,55–64,158,Core
+CH000548,Rajasthan,North,25–34,76,Core
+CH000549,Tamil Nadu,South,35–44,86,Established
+CH000550,Sikkim,Northeast,65+,110,Established
+CH000551,Meghalaya,Northeast,18–24,57,Established
+CH000552,Odisha,East,45–54,80,Premium
+CH000553,Madhya Pradesh,Central,65+,132,New
+CH000554,Assam,Northeast,45–54,41,Established
+CH000555,Uttarakhand,North,18–24,77,Core
+CH000556,Mizoram,Northeast,18–24,40,Established
+CH000557,Tripura,Northeast,35–44,103,Established
+CH000558,Punjab,North,35–44,92,New
+CH000559,Arunachal Pradesh,Northeast,35–44,78,Core
+CH000560,Haryana,North,55–64,96,Core
+CH000561,Meghalaya,Northeast,65+,37,Established
+CH000562,Tripura,Northeast,18–24,97,Premium
+CH000563,Andhra Pradesh,South,65+,98,Core
+CH000564,Goa,West,35–44,19,Established
+CH000565,Sikkim,Northeast,45–54,95,Established
+CH000566,Manipur,Northeast,55–64,66,New
+CH000567,Maharashtra,West,35–44,17,Core
+CH000568,Mizoram,Northeast,65+,108,Established
+CH000569,Kerala,South,18–24,51,Core
+CH000570,Uttar Pradesh,North,55–64,93,Premium
+CH000571,Haryana,North,25–34,192,Core
+CH000572,Arunachal Pradesh,Northeast,55–64,145,Core
+CH000573,Madhya Pradesh,Central,35–44,95,New
+CH000574,Rajasthan,North,65+,97,Core
+CH000575,Kerala,South,45–54,42,Core
+CH000576,Tripura,Northeast,25–34,84,Core
+CH000577,Punjab,North,18–24,39,Core
+CH000578,Chhattisgarh,Central,45–54,20,Established
+CH000579,Goa,West,45–54,50,Established
+CH000580,Meghalaya,Northeast,18–24,101,Established
+CH000581,Maharashtra,West,25–34,107,Premium
+CH000582,Arunachal Pradesh,Northeast,35–44,147,Established
+CH000583,Arunachal Pradesh,Northeast,65+,108,New
+CH000584,Kerala,South,35–44,42,Premium
+CH000585,Gujarat,West,25–34,78,Established
+CH000586,Uttarakhand,North,18–24,69,Established
+CH000587,Arunachal Pradesh,Northeast,55–64,72,Core
+CH000588,Maharashtra,West,55–64,49,Premium
+CH000589,Sikkim,Northeast,25–34,63,Premium
+CH000590,Haryana,North,25–34,138,Core
+CH000591,Maharashtra,West,55–64,127,Established
+CH000592,Odisha,East,25–34,89,Core
+CH000593,Haryana,North,55–64,182,Established
+CH000594,Gujarat,West,65+,107,Premium
+CH000595,Kerala,South,45–54,113,Premium
+CH000596,Tamil Nadu,South,25–34,58,Core
+CH000597,Jharkhand,East,45–54,185,Established
+CH000598,Tripura,Northeast,25–34,151,Established
+CH000599,Mizoram,Northeast,18–24,200,Established
+CH000600,Nagaland,Northeast,45–54,63,Core
+CH000601,Meghalaya,Northeast,45–54,116,Core
+CH000602,Madhya Pradesh,Central,25–34,123,Established
+CH000603,Maharashtra,West,45–54,165,Core
+CH000604,Jharkhand,East,25–34,22,Core
+CH000605,Haryana,North,35–44,38,New
+CH000606,Bihar,East,35–44,104,Established
+CH000607,Bihar,East,65+,104,Premium
+CH000608,Kerala,South,35–44,57,Established
+CH000609,Uttarakhand,North,35–44,57,Core
+CH000610,Jharkhand,East,35–44,60,Established
+CH000611,Nagaland,Northeast,55–64,231,Core
+CH000612,Mizoram,Northeast,25–34,60,Premium
+CH000613,Madhya Pradesh,Central,35–44,155,Established
+CH000614,Jharkhand,East,35–44,72,Core
+CH000615,Chhattisgarh,Central,35–44,89,Core
+CH000616,Uttarakhand,North,35–44,162,Premium
+CH000617,Arunachal Pradesh,Northeast,25–34,32,Core
+CH000618,Karnataka,South,35–44,54,Established
+CH000619,Assam,Northeast,35–44,57,Core
+CH000620,Punjab,North,65+,101,Core
+CH000621,Himachal Pradesh,North,25–34,99,Premium
+CH000622,Sikkim,Northeast,35–44,35,Premium
+CH000623,Kerala,South,25–34,48,New
+CH000624,Chhattisgarh,Central,25–34,48,Established
+CH000625,Himachal Pradesh,North,45–54,64,Premium
+CH000626,West Bengal,East,45–54,74,Established
+CH000627,Odisha,East,25–34,90,Established
+CH000628,Himachal Pradesh,North,45–54,60,Core
+CH000629,Meghalaya,Northeast,18–24,72,New
+CH000630,Mizoram,Northeast,55–64,52,Core
+CH000631,Meghalaya,Northeast,45–54,84,Core
+CH000632,Andhra Pradesh,South,18–24,214,Established
+CH000633,Odisha,East,65+,107,Established
+CH000634,Mizoram,Northeast,65+,76,Core
+CH000635,West Bengal,East,55–64,26,Core
+CH000636,Sikkim,Northeast,55–64,132,Premium
+CH000637,Jharkhand,East,25–34,170,Core
+CH000638,Telangana,South,55–64,62,Established
+CH000639,Manipur,Northeast,25–34,76,Established
+CH000640,Uttarakhand,North,35–44,164,Established
+CH000641,Assam,Northeast,35–44,16,Established
+CH000642,Chhattisgarh,Central,18–24,86,Core
+CH000643,Gujarat,West,45–54,38,Established
+CH000644,West Bengal,East,35–44,141,Core
+CH000645,Odisha,East,55–64,45,Established
+CH000646,Jharkhand,East,25–34,40,New
+CH000647,Meghalaya,Northeast,18–24,94,New
+CH000648,Haryana,North,35–44,232,Established
+CH000649,Uttar Pradesh,North,65+,75,New
+CH000650,Haryana,North,65+,93,Core
+CH000651,Gujarat,West,55–64,32,Core
+CH000652,Himachal Pradesh,North,18–24,34,New
+CH000653,Tamil Nadu,South,35–44,58,Established
+CH000654,Meghalaya,Northeast,55–64,8,Established
+CH000655,Maharashtra,West,35–44,104,Premium
+CH000656,Maharashtra,West,45–54,37,Premium
+CH000657,West Bengal,East,18–24,76,Established
+CH000658,West Bengal,East,55–64,43,Established
+CH000659,Madhya Pradesh,Central,35–44,54,Established
+CH000660,Nagaland,Northeast,35–44,92,Established
+CH000661,Bihar,East,25–34,52,Core
+CH000662,Arunachal Pradesh,Northeast,25–34,90,Established
+CH000663,Maharashtra,West,18–24,46,New
+CH000664,Madhya Pradesh,Central,35–44,110,Core
+CH000665,Jharkhand,East,35–44,42,Core
+CH000666,Andhra Pradesh,South,45–54,95,New
+CH000667,Bihar,East,35–44,160,Core
+CH000668,Madhya Pradesh,Central,45–54,137,New
+CH000669,Punjab,North,45–54,84,Established
+CH000670,Uttarakhand,North,25–34,31,New
+CH000671,Uttar Pradesh,North,35–44,180,Premium
+CH000672,Punjab,North,55–64,57,Core
+CH000673,Haryana,North,35–44,142,Core
+CH000674,Rajasthan,North,25–34,153,Premium
+CH000675,Arunachal Pradesh,Northeast,35–44,85,Core
+CH000676,Meghalaya,Northeast,45–54,84,Core
+CH000677,Sikkim,Northeast,25–34,168,Established
+CH000678,Madhya Pradesh,Central,35–44,68,Core
+CH000679,Karnataka,South,35–44,111,Core
+CH000680,Odisha,East,35–44,90,New
+CH000681,Gujarat,West,18–24,77,Premium
+CH000682,Uttarakhand,North,35–44,106,Premium
+CH000683,Bihar,East,45–54,111,Core
+CH000684,Manipur,Northeast,35–44,160,Established
+CH000685,Maharashtra,West,35–44,47,Core
+CH000686,Tripura,Northeast,25–34,56,Established
+CH000687,West Bengal,East,25–34,38,Premium
+CH000688,Telangana,South,25–34,71,Premium
+CH000689,Nagaland,Northeast,65+,47,Core
+CH000690,Haryana,North,45–54,185,Established
+CH000691,Uttar Pradesh,North,35–44,134,New
+CH000692,Gujarat,West,25–34,68,Established
+CH000693,Uttarakhand,North,45–54,81,Premium
+CH000694,Punjab,North,45–54,156,Established
+CH000695,Odisha,East,35–44,85,Premium
+CH000696,Odisha,East,35–44,16,Established
+CH000697,Maharashtra,West,65+,27,Premium
+CH000698,Meghalaya,Northeast,25–34,157,Established
+CH000699,Bihar,East,35–44,58,Core
+CH000700,Maharashtra,West,45–54,50,Core
+CH000701,Tripura,Northeast,65+,113,New
+CH000702,Uttarakhand,North,45–54,74,New
+CH000703,Uttarakhand,North,25–34,80,Core
+CH000704,West Bengal,East,35–44,34,Core
+CH000705,Tripura,Northeast,35–44,79,Established
+CH000706,Meghalaya,Northeast,65+,94,Established
+CH000707,Tripura,Northeast,18–24,133,Premium
+CH000708,Mizoram,Northeast,25–34,168,Established
+CH000709,Maharashtra,West,35–44,117,Core
+CH000710,Tamil Nadu,South,18–24,54,Core
+CH000711,Assam,Northeast,35–44,27,Core
+CH000712,Nagaland,Northeast,18–24,61,Established
+CH000713,Jharkhand,East,55–64,57,Established
+CH000714,Madhya Pradesh,Central,35–44,39,Established
+CH000715,Maharashtra,West,55–64,133,Established
+CH000716,Himachal Pradesh,North,25–34,85,Core
+CH000717,Himachal Pradesh,North,55–64,42,New
+CH000718,Maharashtra,West,45–54,156,New
+CH000719,Manipur,Northeast,25–34,113,Core
+CH000720,Arunachal Pradesh,Northeast,25–34,99,Established
+CH000721,Tripura,Northeast,55–64,106,Established
+CH000722,Goa,West,55–64,70,Established
+CH000723,Himachal Pradesh,North,25–34,49,Core
+CH000724,Meghalaya,Northeast,18–24,193,Core
+CH000725,Himachal Pradesh,North,65+,111,Core
+CH000726,Assam,Northeast,25–34,98,Core
+CH000727,Haryana,North,25–34,240,New
+CH000728,Arunachal Pradesh,Northeast,65+,70,Core
+CH000729,Mizoram,Northeast,35–44,158,Core
+CH000730,Madhya Pradesh,Central,45–54,29,Core
+CH000731,Telangana,South,35–44,49,Established
+CH000732,Goa,West,25–34,21,Established
+CH000733,Tamil Nadu,South,55–64,82,Established
+CH000734,Meghalaya,Northeast,45–54,25,Core
+CH000735,Uttar Pradesh,North,45–54,103,New
+CH000736,Madhya Pradesh,Central,65+,152,Premium
+CH000737,Sikkim,Northeast,45–54,63,Core
+CH000738,Manipur,Northeast,25–34,89,Core
+CH000739,Assam,Northeast,55–64,145,Premium
+CH000740,Tripura,Northeast,65+,24,Core
+CH000741,West Bengal,East,55–64,72,Core
+CH000742,Uttar Pradesh,North,45–54,60,New
+CH000743,Himachal Pradesh,North,35–44,94,Established
+CH000744,Punjab,North,45–54,122,Core
+CH000745,Meghalaya,Northeast,35–44,148,New
+CH000746,Uttarakhand,North,35–44,55,New
+CH000747,Nagaland,Northeast,35–44,52,Core
+CH000748,Manipur,Northeast,55–64,61,New
+CH000749,Rajasthan,North,55–64,91,Established
+CH000750,Tripura,Northeast,18–24,113,New
+CH000751,Haryana,North,55–64,96,Core
+CH000752,West Bengal,East,18–24,25,Established
+CH000753,Punjab,North,25–34,47,Premium
+CH000754,West Bengal,East,35–44,142,Established
+CH000755,Rajasthan,North,65+,67,Premium
+CH000756,West Bengal,East,25–34,111,Core
+CH000757,Uttarakhand,North,65+,37,Core
+CH000758,Haryana,North,55–64,125,Core
+CH000759,Uttarakhand,North,45–54,50,Core
+CH000760,Assam,Northeast,55–64,26,Established
+CH000761,Sikkim,Northeast,18–24,56,Established
+CH000762,Kerala,South,45–54,130,Established
+CH000763,West Bengal,East,65+,34,Established
+CH000764,Gujarat,West,55–64,146,Premium
+CH000765,Himachal Pradesh,North,55–64,27,Core
+CH000766,Himachal Pradesh,North,45–54,85,Core
+CH000767,Andhra Pradesh,South,25–34,82,Premium
+CH000768,Telangana,South,35–44,51,Premium
+CH000769,Jharkhand,East,25–34,110,Established
+CH000770,Andhra Pradesh,South,65+,62,Premium
+CH000771,Odisha,East,25–34,34,New
+CH000772,Kerala,South,65+,67,Core
+CH000773,Sikkim,Northeast,18–24,54,New
+CH000774,Bihar,East,45–54,62,Established
+CH000775,Gujarat,West,45–54,28,Core
+CH000776,Goa,West,35–44,28,New
+CH000777,Tripura,Northeast,25–34,74,Established
+CH000778,Uttar Pradesh,North,18–24,107,Core
+CH000779,Himachal Pradesh,North,35–44,73,Established
+CH000780,Karnataka,South,65+,159,Core
+CH000781,Tripura,Northeast,25–34,119,New
+CH000782,Arunachal Pradesh,Northeast,55–64,96,New
+CH000783,Madhya Pradesh,Central,25–34,232,Core
+CH000784,Telangana,South,55–64,122,Established
+CH000785,Madhya Pradesh,Central,25–34,62,Premium
+CH000786,Gujarat,West,35–44,57,Core
+CH000787,Sikkim,Northeast,55–64,97,Established
+CH000788,West Bengal,East,55–64,88,New
+CH000789,Nagaland,Northeast,18–24,30,Established
+CH000790,Uttar Pradesh,North,25–34,119,Established
+CH000791,Punjab,North,25–34,99,Core
+CH000792,Bihar,East,25–34,58,Core
+CH000793,Gujarat,West,65+,40,Established
+CH000794,Tripura,Northeast,55–64,84,Premium
+CH000795,Sikkim,Northeast,25–34,105,Premium
+CH000796,Goa,West,55–64,20,Established
+CH000797,Sikkim,Northeast,45–54,132,Established
+CH000798,Uttarakhand,North,25–34,80,Established
+CH000799,Manipur,Northeast,45–54,112,Core
+CH000800,Himachal Pradesh,North,45–54,70,Established
+CH000801,Maharashtra,West,45–54,239,Established
+CH000802,Tamil Nadu,South,25–34,102,Premium
+CH000803,Uttar Pradesh,North,45–54,33,Core
+CH000804,Assam,Northeast,25–34,135,Core
+CH000805,Bihar,East,45–54,51,Core
+CH000806,Assam,Northeast,18–24,57,Core
+CH000807,Meghalaya,Northeast,35–44,100,New
+CH000808,Meghalaya,Northeast,25–34,60,Core
+CH000809,Punjab,North,35–44,128,Established
+CH000810,Kerala,South,18–24,59,Core
+CH000811,Uttarakhand,North,25–34,128,Premium
+CH000812,Madhya Pradesh,Central,18–24,65,Established
+CH000813,Haryana,North,55–64,39,Core
+CH000814,Bihar,East,45–54,123,New
+CH000815,Mizoram,Northeast,18–24,129,Established
+CH000816,Kerala,South,25–34,95,Core
+CH000817,Punjab,North,35–44,41,Core
+CH000818,Assam,Northeast,35–44,34,Core
+CH000819,Punjab,North,18–24,81,Core
+CH000820,Mizoram,Northeast,25–34,82,Established
+CH000821,Tripura,Northeast,25–34,80,Established
+CH000822,Maharashtra,West,35–44,73,Core
+CH000823,Madhya Pradesh,Central,35–44,90,Core
+CH000824,Assam,Northeast,45–54,92,Established
+CH000825,Jharkhand,East,25–34,118,Established
+CH000826,Uttarakhand,North,35–44,86,Core
+CH000827,Maharashtra,West,45–54,49,New
+CH000828,Himachal Pradesh,North,55–64,136,Core
+CH000829,Andhra Pradesh,South,25–34,34,Established
+CH000830,Arunachal Pradesh,Northeast,55–64,85,Core
+CH000831,Sikkim,Northeast,25–34,86,Premium
+CH000832,Jharkhand,East,18–24,54,Established
+CH000833,Kerala,South,45–54,74,Premium
+CH000834,Sikkim,Northeast,45–54,72,Established
+CH000835,Meghalaya,Northeast,35–44,73,Established
+CH000836,Jharkhand,East,55–64,72,New
+CH000837,Arunachal Pradesh,Northeast,35–44,116,Established
+CH000838,Goa,West,18–24,47,Established
+CH000839,Himachal Pradesh,North,25–34,28,Established
+CH000840,Nagaland,Northeast,18–24,143,Premium
+CH000841,Sikkim,Northeast,45–54,64,Core
+CH000842,Kerala,South,65+,78,Established
+CH000843,Himachal Pradesh,North,35–44,25,Premium
+CH000844,Haryana,North,45–54,63,Premium
+CH000845,Sikkim,Northeast,25–34,67,Established
+CH000846,Nagaland,Northeast,55–64,120,Core
+CH000847,Uttar Pradesh,North,55–64,115,Core
+CH000848,Assam,Northeast,35–44,55,Premium
+CH000849,Manipur,Northeast,18–24,168,New
+CH000850,Assam,Northeast,35–44,60,New
+CH000851,Arunachal Pradesh,Northeast,35–44,46,Core
+CH000852,Karnataka,South,65+,63,Core
+CH000853,Odisha,East,65+,41,Established
+CH000854,Tripura,Northeast,55–64,61,Core
+CH000855,Bihar,East,45–54,130,Established
+CH000856,Madhya Pradesh,Central,55–64,18,Core
+CH000857,Sikkim,Northeast,25–34,66,Core
+CH000858,Rajasthan,North,45–54,67,New
+CH000859,Rajasthan,North,45–54,120,Established
+CH000860,Goa,West,25–34,102,Core
+CH000861,Tripura,Northeast,35–44,124,Core
+CH000862,Himachal Pradesh,North,65+,45,New
+CH000863,Andhra Pradesh,South,35–44,224,Core
+CH000864,Sikkim,Northeast,35–44,114,Established
+CH000865,Andhra Pradesh,South,45–54,105,Core
+CH000866,Uttarakhand,North,25–34,87,Established
+CH000867,Sikkim,Northeast,45–54,184,Core
+CH000868,Assam,Northeast,25–34,44,New
+CH000869,Arunachal Pradesh,Northeast,25–34,89,Premium
+CH000870,Manipur,Northeast,25–34,95,Established
+CH000871,Nagaland,Northeast,25–34,90,Established
+CH000872,Himachal Pradesh,North,25–34,81,Core
+CH000873,Nagaland,Northeast,25–34,43,Established
+CH000874,Himachal Pradesh,North,25–34,141,Premium
+CH000875,Arunachal Pradesh,Northeast,65+,45,Core
+CH000876,Karnataka,South,45–54,20,Core
+CH000877,Punjab,North,35–44,125,Established
+CH000878,Tamil Nadu,South,45–54,53,Established
+CH000879,Haryana,North,35–44,59,Core
+CH000880,Mizoram,Northeast,25–34,91,Core
+CH000881,Arunachal Pradesh,Northeast,25–34,116,Core
+CH000882,West Bengal,East,25–34,184,Core
+CH000883,Tripura,Northeast,25–34,76,Established
+CH000884,Manipur,Northeast,55–64,212,Established
+CH000885,Telangana,South,18–24,108,Core
+CH000886,Telangana,South,25–34,44,Core
+CH000887,Tamil Nadu,South,55–64,143,Core
+CH000888,Sikkim,Northeast,45–54,130,Established
+CH000889,Mizoram,Northeast,25–34,34,Core
+CH000890,Punjab,North,25–34,28,Established
+CH000891,Tamil Nadu,South,65+,40,Core
+CH000892,Goa,West,55–64,118,Established
+CH000893,Punjab,North,55–64,30,Established
+CH000894,Uttar Pradesh,North,18–24,209,Core
+CH000895,Mizoram,Northeast,35–44,112,Core
+CH000896,Punjab,North,25–34,49,Established
+CH000897,Maharashtra,West,55–64,87,Premium
+CH000898,Goa,West,25–34,69,Core
+CH000899,Uttar Pradesh,North,18–24,83,Core
+CH000900,Nagaland,Northeast,55–64,34,Core
+CH000901,Uttar Pradesh,North,45–54,29,Established
+CH000902,Sikkim,Northeast,45–54,92,Established
+CH000903,Andhra Pradesh,South,55–64,49,Core
+CH000904,Assam,Northeast,45–54,41,Core
+CH000905,Telangana,South,55–64,47,Established
+CH000906,Odisha,East,25–34,126,Core
+CH000907,Bihar,East,35–44,43,Core
+CH000908,Goa,West,35–44,155,Established
+CH000909,Tamil Nadu,South,45–54,96,Core
+CH000910,Rajasthan,North,35–44,230,Established
+CH000911,Tamil Nadu,South,45–54,65,Established
+CH000912,Meghalaya,Northeast,45–54,112,Premium
+CH000913,Nagaland,Northeast,55–64,24,Premium
+CH000914,Kerala,South,35–44,92,Established
+CH000915,Sikkim,Northeast,25–34,28,Core
+CH000916,Uttarakhand,North,25–34,48,Premium
+CH000917,Maharashtra,West,35–44,108,New
+CH000918,Andhra Pradesh,South,25–34,52,Core
+CH000919,Mizoram,Northeast,35–44,53,Core
+CH000920,Chhattisgarh,Central,65+,82,Core
+CH000921,Kerala,South,35–44,88,Core
+CH000922,Andhra Pradesh,South,35–44,53,Core
+CH000923,Telangana,South,55–64,102,Established
+CH000924,Tripura,Northeast,45–54,38,Premium
+CH000925,Uttarakhand,North,65+,124,Premium
+CH000926,Assam,Northeast,25–34,66,Core
+CH000927,Haryana,North,65+,224,Core
+CH000928,Chhattisgarh,Central,35–44,118,Established
+CH000929,Sikkim,Northeast,45–54,78,Established
+CH000930,Maharashtra,West,35–44,176,Core
+CH000931,Rajasthan,North,25–34,84,Established
+CH000932,Nagaland,Northeast,35–44,54,Core
+CH000933,Tamil Nadu,South,45–54,159,Core
+CH000934,Manipur,Northeast,55–64,38,Established
+CH000935,Karnataka,South,55–64,46,New
+CH000936,Uttar Pradesh,North,35–44,14,Established
+CH000937,Himachal Pradesh,North,18–24,84,Core
+CH000938,Rajasthan,North,18–24,92,Established
+CH000939,Kerala,South,45–54,99,Core
+CH000940,Kerala,South,35–44,105,Premium
+CH000941,West Bengal,East,18–24,240,New
+CH000942,Manipur,Northeast,55–64,137,Premium
+CH000943,Haryana,North,18–24,51,Core
+CH000944,Meghalaya,Northeast,35–44,81,Established
+CH000945,Odisha,East,25–34,118,Premium
+CH000946,Manipur,Northeast,45–54,87,Premium
+CH000947,Bihar,East,45–54,19,Premium
+CH000948,Uttar Pradesh,North,35–44,25,Established
+CH000949,Jharkhand,East,65+,76,Established
+CH000950,Uttar Pradesh,North,55–64,190,Premium
+CH000951,Uttar Pradesh,North,35–44,70,Core
+CH000952,Telangana,South,25–34,69,Core
+CH000953,Tamil Nadu,South,45–54,115,Core
+CH000954,Nagaland,Northeast,35–44,105,Core
+CH000955,Mizoram,Northeast,65+,81,Established
+CH000956,Punjab,North,35–44,155,Core
+CH000957,Andhra Pradesh,South,65+,86,Premium
+CH000958,Madhya Pradesh,Central,55–64,91,Core
+CH000959,Arunachal Pradesh,Northeast,45–54,49,New
+CH000960,Rajasthan,North,65+,77,Established
+CH000961,Tamil Nadu,South,35–44,211,New
+CH000962,Sikkim,Northeast,55–64,220,Core
+CH000963,West Bengal,East,65+,84,Core
+CH000964,Assam,Northeast,65+,171,Core
+CH000965,Telangana,South,55–64,122,Established
+CH000966,Tripura,Northeast,25–34,36,Core
+CH000967,Telangana,South,25–34,89,New
+CH000968,Karnataka,South,25–34,85,Established
+CH000969,Tripura,Northeast,55–64,61,New
+CH000970,Madhya Pradesh,Central,35–44,100,Core
+CH000971,Maharashtra,West,35–44,75,Core
+CH000972,Assam,Northeast,45–54,72,Established
+CH000973,Odisha,East,35–44,97,Core
+CH000974,Jharkhand,East,55–64,48,Core
+CH000975,Tamil Nadu,South,25–34,12,Established
+CH000976,Kerala,South,25–34,23,Core
+CH000977,Punjab,North,18–24,46,Established
+CH000978,Jharkhand,East,35–44,108,Core
+CH000979,Maharashtra,West,18–24,20,Premium
+CH000980,Sikkim,Northeast,18–24,68,Established
+CH000981,Telangana,South,35–44,60,Core
+CH000982,Goa,West,25–34,165,Core
+CH000983,Tamil Nadu,South,35–44,40,Premium
+CH000984,Arunachal Pradesh,Northeast,25–34,41,Premium
+CH000985,Himachal Pradesh,North,35–44,77,Established
+CH000986,Manipur,Northeast,55–64,32,Core
+CH000987,Punjab,North,55–64,156,Core
+CH000988,Arunachal Pradesh,Northeast,35–44,69,Core
+CH000989,Meghalaya,Northeast,18–24,60,New
+CH000990,Karnataka,South,65+,157,Core
+CH000991,Nagaland,Northeast,35–44,88,Established
+CH000992,Telangana,South,55–64,43,Established
+CH000993,Arunachal Pradesh,Northeast,45–54,103,Core
+CH000994,Mizoram,Northeast,65+,47,Established
+CH000995,Kerala,South,18–24,44,Established
+CH000996,Madhya Pradesh,Central,55–64,29,Established
+CH000997,Haryana,North,25–34,107,Established
+CH000998,Meghalaya,Northeast,55–64,36,New
+CH000999,Karnataka,South,55–64,30,Established
+CH001000,Arunachal Pradesh,Northeast,18–24,31,Core
+CH001001,Meghalaya,Northeast,35–44,120,Established
+CH001002,Kerala,South,65+,84,Established
+CH001003,West Bengal,East,45–54,52,Core
+CH001004,Bihar,East,65+,109,Core
+CH001005,West Bengal,East,18–24,194,Core
+CH001006,Telangana,South,45–54,50,New
+CH001007,Assam,Northeast,45–54,156,Established
+CH001008,Bihar,East,35–44,115,Core
+CH001009,Odisha,East,18–24,107,Established
+CH001010,Manipur,Northeast,35–44,89,Core
+CH001011,Odisha,East,65+,128,Established
+CH001012,Madhya Pradesh,Central,45–54,77,Premium
+CH001013,Odisha,East,55–64,60,Core
+CH001014,Tamil Nadu,South,55–64,139,Premium
+CH001015,Uttar Pradesh,North,35–44,88,Established
+CH001016,Assam,Northeast,65+,48,Core
+CH001017,Telangana,South,25–34,56,Premium
+CH001018,Meghalaya,Northeast,35–44,68,Premium
+CH001019,Karnataka,South,35–44,36,New
+CH001020,Goa,West,18–24,47,Core
+CH001021,Nagaland,Northeast,25–34,107,Core
+CH001022,Mizoram,Northeast,25–34,67,Established
+CH001023,Bihar,East,35–44,127,Core
+CH001024,Andhra Pradesh,South,18–24,50,Core
+CH001025,Bihar,East,25–34,110,Established
+CH001026,Nagaland,Northeast,25–34,41,Core
+CH001027,Jharkhand,East,45–54,72,Core
+CH001028,Punjab,North,55–64,56,Established
+CH001029,Manipur,Northeast,65+,143,Core
+CH001030,Rajasthan,North,55–64,82,Core
+CH001031,Rajasthan,North,55–64,34,New
+CH001032,Nagaland,Northeast,25–34,70,Core
+CH001033,Jharkhand,East,18–24,33,New
+CH001034,Haryana,North,35–44,36,Core
+CH001035,Andhra Pradesh,South,35–44,127,Established
+CH001036,Telangana,South,25–34,129,Established
+CH001037,Karnataka,South,18–24,175,Premium
+CH001038,Chhattisgarh,Central,65+,65,Established
+CH001039,Gujarat,West,35–44,158,Core
+CH001040,Punjab,North,25–34,85,New
+CH001041,Haryana,North,55–64,69,Premium
+CH001042,West Bengal,East,35–44,68,Core
+CH001043,Kerala,South,35–44,67,Premium
+CH001044,Madhya Pradesh,Central,25–34,237,Premium
+CH001045,Assam,Northeast,45–54,40,Core
+CH001046,Sikkim,Northeast,45–54,95,Premium
+CH001047,Bihar,East,35–44,129,Core
+CH001048,Arunachal Pradesh,Northeast,25–34,20,Core
+CH001049,Goa,West,45–54,54,New
+CH001050,Himachal Pradesh,North,45–54,65,Core
+CH001051,Arunachal Pradesh,Northeast,35–44,51,Core
+CH001052,Chhattisgarh,Central,65+,221,Established
+CH001053,Kerala,South,55–64,127,New
+CH001054,Tripura,Northeast,55–64,22,Premium
+CH001055,Uttarakhand,North,25–34,105,Core
+CH001056,Goa,West,25–34,98,Premium
+CH001057,Haryana,North,35–44,103,Established
+CH001058,Madhya Pradesh,Central,65+,79,Established
+CH001059,Uttar Pradesh,North,45–54,59,Established
+CH001060,Manipur,Northeast,35–44,62,Established
+CH001061,Andhra Pradesh,South,65+,63,Core
+CH001062,Goa,West,25–34,47,Core
+CH001063,Haryana,North,35–44,42,New
+CH001064,West Bengal,East,55–64,73,Core
+CH001065,Mizoram,Northeast,18–24,5,Core
+CH001066,Assam,Northeast,55–64,71,Established
+CH001067,Rajasthan,North,35–44,75,New
+CH001068,Goa,West,35–44,22,Established
+CH001069,West Bengal,East,45–54,52,Core
+CH001070,Punjab,North,35–44,54,Established
+CH001071,Gujarat,West,18–24,88,Established
+CH001072,Meghalaya,Northeast,45–54,42,Premium
+CH001073,Assam,Northeast,35–44,35,Established
+CH001074,Arunachal Pradesh,Northeast,35–44,77,Core
+CH001075,Meghalaya,Northeast,65+,53,Established
+CH001076,Haryana,North,55–64,93,New
+CH001077,Meghalaya,Northeast,55–64,40,Established
+CH001078,Madhya Pradesh,Central,55–64,41,Core
+CH001079,Maharashtra,West,55–64,77,Established
+CH001080,Meghalaya,Northeast,25–34,49,Core
+CH001081,Tripura,Northeast,35–44,64,Premium
+CH001082,Goa,West,25–34,173,Core
+CH001083,Arunachal Pradesh,Northeast,25–34,25,Core
+CH001084,Madhya Pradesh,Central,18–24,80,Core
+CH001085,Karnataka,South,35–44,16,Established
+CH001086,Rajasthan,North,25–34,113,Core
+CH001087,Haryana,North,25–34,92,Established
+CH001088,Chhattisgarh,Central,45–54,35,Established
+CH001089,Chhattisgarh,Central,35–44,108,Established
+CH001090,Andhra Pradesh,South,45–54,34,Core
+CH001091,Himachal Pradesh,North,18–24,207,Established
+CH001092,Assam,Northeast,55–64,48,Core
+CH001093,Tripura,Northeast,35–44,82,Established
+CH001094,Jharkhand,East,25–34,103,Core
+CH001095,Gujarat,West,65+,139,Established
+CH001096,Tamil Nadu,South,25–34,103,Core
+CH001097,Goa,West,35–44,73,Core
+CH001098,Maharashtra,West,25–34,91,Core
+CH001099,Goa,West,65+,160,Premium
+CH001100,Goa,West,25–34,207,New
+CH001101,Uttarakhand,North,45–54,70,Premium
+CH001102,Odisha,East,45–54,69,Core
+CH001103,Nagaland,Northeast,45–54,43,Established
+CH001104,Karnataka,South,25–34,21,New
+CH001105,Andhra Pradesh,South,45–54,53,New
+CH001106,Telangana,South,25–34,88,New
+CH001107,Manipur,Northeast,45–54,49,Core
+CH001108,Uttar Pradesh,North,35–44,17,Core
+CH001109,Chhattisgarh,Central,25–34,120,Established
+CH001110,Chhattisgarh,Central,18–24,68,Core
+CH001111,Meghalaya,Northeast,55–64,56,Established
+CH001112,Telangana,South,55–64,79,Established
+CH001113,Mizoram,Northeast,35–44,104,Core
+CH001114,Maharashtra,West,55–64,75,Core
+CH001115,Goa,West,35–44,84,Established
+CH001116,Arunachal Pradesh,Northeast,35–44,34,Core
+CH001117,Punjab,North,25–34,93,Core
+CH001118,West Bengal,East,65+,25,Core
+CH001119,Telangana,South,35–44,98,Established
+CH001120,Sikkim,Northeast,35–44,175,Core
+CH001121,Tripura,Northeast,55–64,106,New
+CH001122,Manipur,Northeast,25–34,47,Established
+CH001123,Bihar,East,35–44,21,Premium
+CH001124,Haryana,North,65+,73,Core
+CH001125,Chhattisgarh,Central,35–44,78,Established
+CH001126,Tamil Nadu,South,25–34,151,Established
+CH001127,Manipur,Northeast,35–44,94,Established
+CH001128,Assam,Northeast,45–54,54,Established
+CH001129,Arunachal Pradesh,Northeast,18–24,81,Established
+CH001130,Kerala,South,65+,113,New
+CH001131,Odisha,East,45–54,101,Established
+CH001132,Mizoram,Northeast,25–34,63,Core
+CH001133,Haryana,North,35–44,71,Core
+CH001134,Chhattisgarh,Central,55–64,28,New
+CH001135,Mizoram,Northeast,18–24,52,Established
+CH001136,Mizoram,Northeast,35–44,51,Established
+CH001137,Odisha,East,18–24,85,Core
+CH001138,Himachal Pradesh,North,55–64,98,Core
+CH001139,Assam,Northeast,55–64,204,Core
+CH001140,Punjab,North,45–54,132,Established
+CH001141,Bihar,East,25–34,4,Established
+CH001142,Himachal Pradesh,North,55–64,75,Core
+CH001143,Manipur,Northeast,55–64,218,Core
+CH001144,Manipur,Northeast,18–24,24,Established
+CH001145,Telangana,South,55–64,42,Premium
+CH001146,Goa,West,55–64,35,Established
+CH001147,Madhya Pradesh,Central,65+,61,Established
+CH001148,Uttar Pradesh,North,35–44,61,Established
+CH001149,Karnataka,South,45–54,93,Premium
+CH001150,Haryana,North,18–24,100,Core
+CH001151,Maharashtra,West,45–54,89,New
+CH001152,Karnataka,South,25–34,35,Established
+CH001153,Rajasthan,North,35–44,45,New
+CH001154,Nagaland,Northeast,55–64,105,New
+CH001155,Arunachal Pradesh,Northeast,45–54,204,Established
+CH001156,Arunachal Pradesh,Northeast,55–64,59,Core
+CH001157,Nagaland,Northeast,65+,38,Premium
+CH001158,Nagaland,Northeast,25–34,65,Core
+CH001159,Madhya Pradesh,Central,65+,86,New
+CH001160,Punjab,North,25–34,36,Core
+CH001161,Haryana,North,35–44,158,Premium
+CH001162,Nagaland,Northeast,45–54,29,Established
+CH001163,Maharashtra,West,65+,21,Core
+CH001164,Sikkim,Northeast,35–44,26,Established
+CH001165,Telangana,South,18–24,20,Established
+CH001166,Bihar,East,35–44,105,Core
+CH001167,Mizoram,Northeast,35–44,99,Premium
+CH001168,Mizoram,Northeast,25–34,195,Core
+CH001169,West Bengal,East,45–54,141,Established
+CH001170,Mizoram,Northeast,25–34,76,Established
+CH001171,Uttar Pradesh,North,18–24,130,Established
+CH001172,Punjab,North,35–44,33,Core
+CH001173,Punjab,North,25–34,98,Established
+CH001174,Karnataka,South,35–44,35,Core
+CH001175,Punjab,North,35–44,101,Premium
+CH001176,Tripura,Northeast,35–44,42,Established
+CH001177,Haryana,North,35–44,19,New
+CH001178,Manipur,Northeast,18–24,30,Premium
+CH001179,Haryana,North,25–34,135,Established
+CH001180,Meghalaya,Northeast,65+,82,Core
+CH001181,Tamil Nadu,South,25–34,156,Premium
+CH001182,Madhya Pradesh,Central,35–44,40,Core
+CH001183,Uttarakhand,North,25–34,143,Established
+CH001184,Chhattisgarh,Central,35–44,56,Core
+CH001185,Tamil Nadu,South,45–54,66,Established
+CH001186,Uttarakhand,North,35–44,85,Core
+CH001187,Assam,Northeast,18–24,7,Premium
+CH001188,Tripura,Northeast,25–34,62,Core
+CH001189,Jharkhand,East,25–34,86,Established
+CH001190,Nagaland,Northeast,55–64,98,New
+CH001191,Punjab,North,35–44,56,Established
+CH001192,Andhra Pradesh,South,65+,14,Established
+CH001193,Assam,Northeast,45–54,49,Established
+CH001194,Odisha,East,35–44,40,Established
+CH001195,Kerala,South,35–44,100,Established
+CH001196,Chhattisgarh,Central,35–44,114,Premium
+CH001197,Mizoram,Northeast,35–44,109,Established
+CH001198,Tripura,Northeast,35–44,152,Established
+CH001199,Gujarat,West,35–44,24,New
+CH001200,Arunachal Pradesh,Northeast,65+,110,Established
+CH001201,Telangana,South,18–24,91,Core
+CH001202,Andhra Pradesh,South,35–44,18,New
+CH001203,Telangana,South,45–54,10,Core
+CH001204,Assam,Northeast,25–34,51,Established
+CH001205,Tripura,Northeast,18–24,78,Established
+CH001206,Maharashtra,West,45–54,107,Core
+CH001207,Andhra Pradesh,South,35–44,15,Premium
+CH001208,West Bengal,East,25–34,29,Established
+CH001209,Uttar Pradesh,North,45–54,64,Core
+CH001210,Himachal Pradesh,North,35–44,141,Established
+CH001211,Chhattisgarh,Central,35–44,28,Established
+CH001212,Sikkim,Northeast,18–24,23,Core
+CH001213,Tripura,Northeast,18–24,75,Established
+CH001214,West Bengal,East,65+,32,Core
+CH001215,Jharkhand,East,25–34,28,Core
+CH001216,Arunachal Pradesh,Northeast,45–54,12,Core
+CH001217,Bihar,East,45–54,126,Core
+CH001218,Punjab,North,18–24,101,New
+CH001219,Karnataka,South,35–44,54,Core
+CH001220,Kerala,South,35–44,39,Premium
+CH001221,Tamil Nadu,South,45–54,120,Established
+CH001222,Assam,Northeast,65+,52,Established
+CH001223,Tripura,Northeast,55–64,31,Established
+CH001224,Uttar Pradesh,North,45–54,81,Core
+CH001225,Chhattisgarh,Central,25–34,68,Premium
+CH001226,Sikkim,Northeast,45–54,96,Established
+CH001227,Uttarakhand,North,35–44,70,New
+CH001228,Nagaland,Northeast,55–64,46,Core
+CH001229,Uttarakhand,North,65+,97,Established
+CH001230,Sikkim,Northeast,25–34,61,Established
+CH001231,Tripura,Northeast,55–64,127,New
+CH001232,Meghalaya,Northeast,55–64,71,Established
+CH001233,Rajasthan,North,45–54,41,Core
+CH001234,West Bengal,East,25–34,48,Established
+CH001235,Tamil Nadu,South,65+,135,Established
+CH001236,Gujarat,West,25–34,193,Established
+CH001237,Jharkhand,East,18–24,92,Core
+CH001238,West Bengal,East,18–24,180,Core
+CH001239,Manipur,Northeast,25–34,15,New
+CH001240,Rajasthan,North,65+,49,Established
+CH001241,Gujarat,West,35–44,59,New
+CH001242,Tripura,Northeast,18–24,78,Established
+CH001243,Goa,West,55–64,40,New
+CH001244,Nagaland,Northeast,25–34,79,Core
+CH001245,Maharashtra,West,55–64,105,Established
+CH001246,Himachal Pradesh,North,65+,53,Established
+CH001247,Uttarakhand,North,35–44,103,Premium
+CH001248,Chhattisgarh,Central,55–64,17,Core
+CH001249,Mizoram,Northeast,55–64,64,Core
+CH001250,Himachal Pradesh,North,65+,70,Established
+CH001251,Mizoram,Northeast,55–64,34,Established
+CH001252,Meghalaya,Northeast,25–34,74,Premium
+CH001253,Telangana,South,25–34,76,Established
+CH001254,Manipur,Northeast,25–34,32,Established
+CH001255,Odisha,East,45–54,40,Core
+CH001256,Jharkhand,East,25–34,36,Established
+CH001257,Tamil Nadu,South,55–64,40,Established
+CH001258,Tripura,Northeast,35–44,93,Core
+CH001259,Himachal Pradesh,North,55–64,79,Core
+CH001260,Telangana,South,35–44,72,New
+CH001261,Meghalaya,Northeast,55–64,33,Premium
+CH001262,Mizoram,Northeast,25–34,25,Core
+CH001263,Tamil Nadu,South,25–34,78,Established
+CH001264,Uttarakhand,North,25–34,39,Established
+CH001265,West Bengal,East,45–54,36,Established
+CH001266,West Bengal,East,35–44,13,New
+CH001267,Manipur,Northeast,18–24,23,Core
+CH001268,Goa,West,45–54,38,New
+CH001269,Tripura,Northeast,25–34,164,Established
+CH001270,Nagaland,Northeast,25–34,10,Core
+CH001271,Manipur,Northeast,35–44,125,Established
+CH001272,Punjab,North,45–54,17,Established
+CH001273,Uttarakhand,North,35–44,139,New
+CH001274,Jharkhand,East,45–54,118,Established
+CH001275,Bihar,East,45–54,16,Core
+CH001276,Meghalaya,Northeast,18–24,70,Established
+CH001277,West Bengal,East,55–64,110,Core
+CH001278,Tripura,Northeast,35–44,101,Established
+CH001279,Punjab,North,45–54,49,Established
+CH001280,Sikkim,Northeast,55–64,83,Core
+CH001281,Karnataka,South,35–44,86,Core
+CH001282,Punjab,North,35–44,178,Established
+CH001283,Punjab,North,25–34,68,New
+CH001284,Odisha,East,45–54,165,Core
+CH001285,Mizoram,Northeast,35–44,52,Core
+CH001286,Jharkhand,East,18–24,120,New
+CH001287,Assam,Northeast,55–64,33,Established
+CH001288,Karnataka,South,65+,37,Core
+CH001289,Meghalaya,Northeast,25–34,78,Core
+CH001290,Haryana,North,35–44,105,Core
+CH001291,Maharashtra,West,45–54,33,Established
+CH001292,Odisha,East,25–34,47,Core
+CH001293,Himachal Pradesh,North,35–44,133,Established
+CH001294,Punjab,North,25–34,126,Premium
+CH001295,Tamil Nadu,South,25–34,58,Core
+CH001296,Jharkhand,East,35–44,46,Core
+CH001297,Haryana,North,45–54,75,Established
+CH001298,Odisha,East,55–64,64,Core
+CH001299,Chhattisgarh,Central,55–64,71,Established
+CH001300,Kerala,South,45–54,18,Established
+CH001301,Maharashtra,West,45–54,91,Premium
+CH001302,West Bengal,East,55–64,50,New
+CH001303,Nagaland,Northeast,25–34,70,Core
+CH001304,Telangana,South,55–64,122,Core
+CH001305,Jharkhand,East,45–54,38,Established
+CH001306,Sikkim,Northeast,65+,114,Core
+CH001307,Bihar,East,65+,66,Established
+CH001308,Sikkim,Northeast,45–54,41,New
+CH001309,Meghalaya,Northeast,35–44,48,Core
+CH001310,Bihar,East,45–54,109,Established
+CH001311,Bihar,East,35–44,18,Core
+CH001312,Chhattisgarh,Central,45–54,69,Established
+CH001313,Andhra Pradesh,South,55–64,85,Core
+CH001314,Maharashtra,West,35–44,216,Premium
+CH001315,Goa,West,25–34,71,Core
+CH001316,Bihar,East,35–44,124,Established
+CH001317,Kerala,South,55–64,102,Established
+CH001318,Gujarat,West,45–54,36,Established
+CH001319,Tamil Nadu,South,35–44,107,Established
+CH001320,Uttar Pradesh,North,18–24,20,Core
+CH001321,Arunachal Pradesh,Northeast,55–64,25,Core
+CH001322,Kerala,South,55–64,180,New
+CH001323,West Bengal,East,35–44,9,Premium
+CH001324,Mizoram,Northeast,65+,146,Established
+CH001325,Bihar,East,35–44,118,Core
+CH001326,Meghalaya,Northeast,18–24,123,Core
+CH001327,Mizoram,Northeast,35–44,149,New
+CH001328,Jharkhand,East,35–44,89,New
+CH001329,Rajasthan,North,55–64,135,Core
+CH001330,Tripura,Northeast,65+,57,Core
+CH001331,Jharkhand,East,55–64,148,Established
+CH001332,Odisha,East,55–64,77,Premium
+CH001333,Sikkim,Northeast,35–44,121,Premium
+CH001334,Andhra Pradesh,South,25–34,20,Premium
+CH001335,Assam,Northeast,35–44,148,New
+CH001336,Himachal Pradesh,North,18–24,134,Established
+CH001337,Maharashtra,West,35–44,93,Established
+CH001338,Telangana,South,35–44,105,Established
+CH001339,Bihar,East,45–54,36,Established
+CH001340,Punjab,North,18–24,99,Core
+CH001341,Maharashtra,West,25–34,96,Core
+CH001342,Punjab,North,25–34,77,Established
+CH001343,Mizoram,Northeast,35–44,49,Established
+CH001344,Punjab,North,35–44,87,Established
+CH001345,Karnataka,South,25–34,151,Established
+CH001346,Uttarakhand,North,35–44,86,Core
+CH001347,Uttar Pradesh,North,55–64,36,Core
+CH001348,Gujarat,West,25–34,165,Core
+CH001349,Maharashtra,West,18–24,52,New
+CH001350,Punjab,North,35–44,125,Established
+CH001351,Punjab,North,45–54,61,Established
+CH001352,Arunachal Pradesh,Northeast,18–24,119,Core
+CH001353,Telangana,South,25–34,124,Established
+CH001354,Chhattisgarh,Central,35–44,114,Established
+CH001355,Rajasthan,North,55–64,76,Established
+CH001356,Tamil Nadu,South,45–54,93,Established
+CH001357,Haryana,North,25–34,53,Established
+CH001358,Uttar Pradesh,North,35–44,224,Core
+CH001359,Assam,Northeast,35–44,76,Established
+CH001360,Mizoram,Northeast,55–64,98,Core
+CH001361,Odisha,East,35–44,90,Core
+CH001362,Rajasthan,North,18–24,11,Premium
+CH001363,Nagaland,Northeast,25–34,126,Established
+CH001364,Bihar,East,45–54,57,Established
+CH001365,Maharashtra,West,45–54,59,Established
+CH001366,Nagaland,Northeast,45–54,108,Established
+CH001367,Madhya Pradesh,Central,35–44,54,New
+CH001368,Himachal Pradesh,North,35–44,48,Established
+CH001369,Nagaland,Northeast,55–64,32,Premium
+CH001370,Manipur,Northeast,25–34,65,New
+CH001371,Bihar,East,35–44,18,New
+CH001372,Tamil Nadu,South,18–24,76,Core
+CH001373,Punjab,North,35–44,92,Premium
+CH001374,Chhattisgarh,Central,35–44,43,Established
+CH001375,Meghalaya,Northeast,35–44,46,New
+CH001376,Odisha,East,25–34,95,New
+CH001377,Uttar Pradesh,North,25–34,51,Core
+CH001378,Haryana,North,45–54,181,Core
+CH001379,Nagaland,Northeast,25–34,108,Established
+CH001380,Tamil Nadu,South,65+,50,Established
+CH001381,Mizoram,Northeast,55–64,91,Core
+CH001382,Telangana,South,35–44,70,Established
+CH001383,Andhra Pradesh,South,35–44,44,Premium
+CH001384,Chhattisgarh,Central,65+,125,Core
+CH001385,Andhra Pradesh,South,25–34,39,Established
+CH001386,Gujarat,West,55–64,139,Core
+CH001387,Gujarat,West,45–54,83,Established
+CH001388,Nagaland,Northeast,45–54,49,Premium
+CH001389,Goa,West,18–24,31,Established
+CH001390,Gujarat,West,55–64,73,Core
+CH001391,Maharashtra,West,45–54,54,Established
+CH001392,Chhattisgarh,Central,25–34,61,Established
+CH001393,Mizoram,Northeast,25–34,80,New
+CH001394,Karnataka,South,45–54,45,Established
+CH001395,West Bengal,East,45–54,89,Core
+CH001396,Andhra Pradesh,South,45–54,53,Core
+CH001397,Andhra Pradesh,South,25–34,90,New
+CH001398,Odisha,East,35–44,97,Premium
+CH001399,Maharashtra,West,55–64,68,Core
+CH001400,Punjab,North,55–64,180,Core
+CH001401,West Bengal,East,65+,47,Established
+CH001402,Maharashtra,West,45–54,100,Premium
+CH001403,Punjab,North,45–54,120,Premium
+CH001404,Arunachal Pradesh,Northeast,45–54,156,Premium
+CH001405,Telangana,South,35–44,50,Established
+CH001406,Assam,Northeast,35–44,98,New
+CH001407,Madhya Pradesh,Central,25–34,99,Established
+CH001408,Uttarakhand,North,35–44,56,Established
+CH001409,Odisha,East,65+,71,Established
+CH001410,Bihar,East,65+,67,Premium
+CH001411,Rajasthan,North,25–34,114,Premium
+CH001412,Gujarat,West,35–44,121,Established
+CH001413,Manipur,Northeast,25–34,62,Premium
+CH001414,Odisha,East,45–54,152,Core
+CH001415,Uttar Pradesh,North,65+,73,Core
+CH001416,Uttar Pradesh,North,25–34,54,Core
+CH001417,Uttar Pradesh,North,55–64,77,Established
+CH001418,Arunachal Pradesh,Northeast,25–34,189,Established
+CH001419,Nagaland,Northeast,25–34,88,Core
+CH001420,Gujarat,West,65+,55,Core
+CH001421,Odisha,East,25–34,14,Premium
+CH001422,Haryana,North,55–64,35,Core
+CH001423,Gujarat,West,45–54,63,Core
+CH001424,Jharkhand,East,45–54,78,Established
+CH001425,Assam,Northeast,35–44,163,Core
+CH001426,Rajasthan,North,65+,35,Core
+CH001427,Meghalaya,Northeast,55–64,157,Established
+CH001428,Haryana,North,25–34,132,Premium
+CH001429,Mizoram,Northeast,18–24,85,New
+CH001430,Kerala,South,35–44,20,Established
+CH001431,Andhra Pradesh,South,35–44,37,Established
+CH001432,Goa,West,55–64,154,Core
+CH001433,Odisha,East,55–64,189,Premium
+CH001434,Mizoram,Northeast,65+,89,Established
+CH001435,Punjab,North,25–34,92,New
+CH001436,Haryana,North,18–24,51,Established
+CH001437,Goa,West,65+,126,Established
+CH001438,Mizoram,Northeast,55–64,123,Core
+CH001439,Assam,Northeast,18–24,162,Core
+CH001440,Meghalaya,Northeast,25–34,37,Core
+CH001441,Uttar Pradesh,North,45–54,169,Premium
+CH001442,Rajasthan,North,65+,204,Premium
+CH001443,Haryana,North,35–44,115,Core
+CH001444,Andhra Pradesh,South,25–34,60,Established
+CH001445,Punjab,North,35–44,30,Core
+CH001446,Punjab,North,65+,32,Established
+CH001447,Nagaland,Northeast,35–44,85,Premium
+CH001448,Goa,West,18–24,102,Premium
+CH001449,Tamil Nadu,South,65+,47,Core
+CH001450,Karnataka,South,35–44,156,Established
+CH001451,Madhya Pradesh,Central,55–64,133,Premium
+CH001452,Kerala,South,65+,68,Premium
+CH001453,Madhya Pradesh,Central,45–54,116,Established
+CH001454,Tamil Nadu,South,45–54,69,Premium
+CH001455,Sikkim,Northeast,45–54,54,Premium
+CH001456,Karnataka,South,18–24,164,Core
+CH001457,Assam,Northeast,35–44,61,Premium
+CH001458,Nagaland,Northeast,35–44,78,New
+CH001459,Assam,Northeast,45–54,66,Established
+CH001460,Karnataka,South,55–64,73,Established
+CH001461,Goa,West,65+,40,New
+CH001462,Sikkim,Northeast,18–24,60,Core
+CH001463,Punjab,North,45–54,56,Core
+CH001464,Nagaland,Northeast,25–34,115,Established
+CH001465,Arunachal Pradesh,Northeast,35–44,240,Established
+CH001466,Rajasthan,North,55–64,36,Established
+CH001467,Andhra Pradesh,South,35–44,42,Core
+CH001468,Uttarakhand,North,25–34,59,Established
+CH001469,Gujarat,West,25–34,30,New
+CH001470,Jharkhand,East,35–44,79,Premium
+CH001471,Odisha,East,18–24,60,Established
+CH001472,Uttar Pradesh,North,35–44,112,Premium
+CH001473,Telangana,South,25–34,76,New
+CH001474,Uttar Pradesh,North,45–54,23,Established
+CH001475,Arunachal Pradesh,Northeast,35–44,65,Established
+CH001476,Haryana,North,65+,68,Core
+CH001477,Karnataka,South,25–34,41,Core
+CH001478,Karnataka,South,45–54,125,Core
+CH001479,Bihar,East,18–24,51,Core
+CH001480,Andhra Pradesh,South,25–34,101,Core
+CH001481,Madhya Pradesh,Central,25–34,60,Core
+CH001482,Rajasthan,North,55–64,28,Core
+CH001483,Tripura,Northeast,25–34,34,Premium
+CH001484,Meghalaya,Northeast,35–44,82,Established
+CH001485,Kerala,South,18–24,85,Established
+CH001486,Bihar,East,35–44,41,Core
+CH001487,Punjab,North,25–34,74,Premium
+CH001488,Meghalaya,Northeast,45–54,166,Core
+CH001489,Kerala,South,65+,17,Established
+CH001490,Himachal Pradesh,North,25–34,79,Established
+CH001491,Meghalaya,Northeast,35–44,41,Established
+CH001492,Meghalaya,Northeast,45–54,42,Core
+CH001493,Gujarat,West,65+,48,Established
+CH001494,Jharkhand,East,35–44,52,Premium
+CH001495,Haryana,North,35–44,50,Premium
+CH001496,Jharkhand,East,45–54,51,Established
+CH001497,Andhra Pradesh,South,18–24,112,Established
+CH001498,Uttar Pradesh,North,35–44,54,Core
+CH001499,Jharkhand,East,18–24,33,New
+CH001500,Nagaland,Northeast,55–64,70,New
+CH001501,Mizoram,Northeast,55–64,149,New
+CH001502,Himachal Pradesh,North,65+,135,Established
+CH001503,Uttar Pradesh,North,35–44,152,New
+CH001504,Uttar Pradesh,North,55–64,149,Premium
+CH001505,West Bengal,East,25–34,52,Core
+CH001506,Mizoram,Northeast,65+,88,Core
+CH001507,Mizoram,Northeast,35–44,29,Established
+CH001508,Madhya Pradesh,Central,35–44,35,Established
+CH001509,Kerala,South,25–34,28,Established
+CH001510,Rajasthan,North,25–34,6,Established
+CH001511,Uttar Pradesh,North,18–24,201,New
+CH001512,West Bengal,East,55–64,56,Core
+CH001513,Bihar,East,35–44,125,Established
+CH001514,Mizoram,Northeast,18–24,84,Established
+CH001515,Maharashtra,West,45–54,103,Core
+CH001516,Goa,West,25–34,19,New
+CH001517,Andhra Pradesh,South,65+,80,Core
+CH001518,Bihar,East,65+,135,Premium
+CH001519,Tamil Nadu,South,25–34,88,Established
+CH001520,Mizoram,Northeast,18–24,84,Premium
+CH001521,Madhya Pradesh,Central,45–54,95,Established
+CH001522,Chhattisgarh,Central,55–64,228,Core
+CH001523,Karnataka,South,55–64,46,Established
+CH001524,Chhattisgarh,Central,35–44,30,Premium
+CH001525,Kerala,South,25–34,55,Premium
+CH001526,Assam,Northeast,45–54,57,Core
+CH001527,Madhya Pradesh,Central,45–54,83,Core
+CH001528,Arunachal Pradesh,Northeast,45–54,107,Core
+CH001529,Mizoram,Northeast,25–34,79,Core
+CH001530,Rajasthan,North,45–54,86,Core
+CH001531,Punjab,North,25–34,112,Established
+CH001532,Jharkhand,East,35–44,26,Established
+CH001533,Karnataka,South,35–44,27,Established
+CH001534,Odisha,East,18–24,124,Premium
+CH001535,Arunachal Pradesh,Northeast,65+,104,Premium
+CH001536,Gujarat,West,45–54,17,New
+CH001537,Odisha,East,25–34,27,Established
+CH001538,Haryana,North,45–54,139,Premium
+CH001539,Sikkim,Northeast,25–34,162,Established
+CH001540,Himachal Pradesh,North,35–44,71,Established
+CH001541,Assam,Northeast,25–34,95,Established
+CH001542,Telangana,South,55–64,81,New
+CH001543,Uttar Pradesh,North,25–34,124,Established
+CH001544,Haryana,North,35–44,41,Core
+CH001545,Nagaland,Northeast,35–44,40,Core
+CH001546,Sikkim,Northeast,35–44,65,Core
+CH001547,West Bengal,East,35–44,129,Established
+CH001548,Karnataka,South,35–44,54,Core
+CH001549,Maharashtra,West,55–64,137,Premium
+CH001550,Madhya Pradesh,Central,45–54,54,Established
+CH001551,Uttarakhand,North,35–44,52,Established
+CH001552,Tamil Nadu,South,45–54,72,Established
+CH001553,Kerala,South,55–64,42,Established
+CH001554,Punjab,North,35–44,214,Core
+CH001555,Bihar,East,45–54,62,Established
+CH001556,Chhattisgarh,Central,55–64,38,Core
+CH001557,Bihar,East,35–44,61,Established
+CH001558,Gujarat,West,18–24,10,Established
+CH001559,Tripura,Northeast,25–34,91,Established
+CH001560,Maharashtra,West,55–64,43,Core
+CH001561,Tamil Nadu,South,25–34,82,Established
+CH001562,Himachal Pradesh,North,45–54,70,Established
+CH001563,Kerala,South,25–34,22,Established
+CH001564,Tripura,Northeast,25–34,122,Premium
+CH001565,Karnataka,South,55–64,94,Core
+CH001566,Andhra Pradesh,South,45–54,73,Core
+CH001567,Goa,West,35–44,136,New
+CH001568,Arunachal Pradesh,Northeast,25–34,208,Established
+CH001569,Jharkhand,East,45–54,198,Core
+CH001570,Andhra Pradesh,South,25–34,93,New
+CH001571,Bihar,East,45–54,198,Established
+CH001572,Karnataka,South,35–44,140,Core
+CH001573,Chhattisgarh,Central,18–24,31,Premium
+CH001574,Punjab,North,35–44,109,Core
+CH001575,Madhya Pradesh,Central,25–34,70,New
+CH001576,Manipur,Northeast,55–64,89,Core
+CH001577,Goa,West,45–54,34,New
+CH001578,Chhattisgarh,Central,25–34,28,New
+CH001579,Odisha,East,45–54,59,New
+CH001580,Himachal Pradesh,North,25–34,70,Established
+CH001581,Meghalaya,Northeast,25–34,95,Core
+CH001582,Odisha,East,55–64,52,Premium
+CH001583,Gujarat,West,25–34,76,Core
+CH001584,Gujarat,West,55–64,122,Core
+CH001585,West Bengal,East,18–24,79,Established
+CH001586,Andhra Pradesh,South,45–54,178,Premium
+CH001587,Kerala,South,45–54,79,Core
+CH001588,Manipur,Northeast,35–44,110,New
+CH001589,Himachal Pradesh,North,55–64,54,Established
+CH001590,Punjab,North,25–34,110,Core
+CH001591,West Bengal,East,35–44,112,Core
+CH001592,Sikkim,Northeast,35–44,62,Established
+CH001593,Meghalaya,Northeast,35–44,66,Core
+CH001594,Madhya Pradesh,Central,65+,155,Core
+CH001595,Odisha,East,45–54,94,Established
+CH001596,Jharkhand,East,18–24,118,Core
+CH001597,Karnataka,South,18–24,98,Core
+CH001598,Andhra Pradesh,South,25–34,137,Core
+CH001599,Bihar,East,25–34,134,Established
+CH001600,Kerala,South,25–34,68,Core
+CH001601,Uttar Pradesh,North,35–44,142,Premium
+CH001602,Assam,Northeast,18–24,79,Core
+CH001603,Madhya Pradesh,Central,25–34,4,Core
+CH001604,Madhya Pradesh,Central,45–54,46,Premium
+CH001605,West Bengal,East,45–54,72,New
+CH001606,Kerala,South,35–44,122,Core
+CH001607,Assam,Northeast,25–34,159,New
+CH001608,Maharashtra,West,45–54,132,Core
+CH001609,Rajasthan,North,45–54,240,Established
+CH001610,Punjab,North,35–44,142,Established
+CH001611,Jharkhand,East,18–24,31,Core
+CH001612,Nagaland,Northeast,55–64,94,Established
+CH001613,Mizoram,Northeast,25–34,108,Established
+CH001614,West Bengal,East,35–44,44,Established
+CH001615,Nagaland,Northeast,25–34,64,Core
+CH001616,Goa,West,65+,104,Core
+CH001617,Haryana,North,65+,240,New
+CH001618,Kerala,South,35–44,76,Established
+CH001619,West Bengal,East,35–44,105,Core
+CH001620,Meghalaya,Northeast,35–44,97,Established
+CH001621,Punjab,North,35–44,240,Core
+CH001622,Manipur,Northeast,45–54,157,Core
+CH001623,Tripura,Northeast,35–44,106,Established
+CH001624,Rajasthan,North,45–54,35,Core
+CH001625,Odisha,East,25–34,110,Core
+CH001626,Nagaland,Northeast,35–44,23,Core
+CH001627,Andhra Pradesh,South,45–54,94,New
+CH001628,Kerala,South,25–34,54,Core
+CH001629,Uttarakhand,North,18–24,82,Core
+CH001630,Bihar,East,45–54,30,Core
+CH001631,Gujarat,West,25–34,149,Core
+CH001632,Bihar,East,45–54,87,Core
+CH001633,Gujarat,West,25–34,137,Premium
+CH001634,West Bengal,East,35–44,34,Established
+CH001635,Andhra Pradesh,South,65+,48,Premium
+CH001636,Punjab,North,35–44,26,Core
+CH001637,Odisha,East,55–64,83,Core
+CH001638,Tamil Nadu,South,18–24,60,Established
+CH001639,Tripura,Northeast,35–44,96,Premium
+CH001640,Bihar,East,45–54,80,Core
+CH001641,Goa,West,45–54,87,New
+CH001642,Andhra Pradesh,South,35–44,55,Established
+CH001643,Bihar,East,25–34,123,New
+CH001644,Uttar Pradesh,North,45–54,88,Premium
+CH001645,Karnataka,South,55–64,43,Established
+CH001646,Punjab,North,45–54,53,Premium
+CH001647,Arunachal Pradesh,Northeast,25–34,104,Core
+CH001648,Manipur,Northeast,18–24,122,New
+CH001649,Meghalaya,Northeast,45–54,61,New
+CH001650,Andhra Pradesh,South,45–54,145,Core
+CH001651,Haryana,North,18–24,38,Established
+CH001652,Haryana,North,65+,39,New
+CH001653,Himachal Pradesh,North,25–34,82,Premium
+CH001654,Maharashtra,West,45–54,26,Established
+CH001655,Tamil Nadu,South,55–64,35,Core
+CH001656,Manipur,Northeast,45–54,87,Established
+CH001657,Goa,West,25–34,84,Core
+CH001658,West Bengal,East,55–64,78,Premium
+CH001659,Andhra Pradesh,South,35–44,99,Core
+CH001660,Gujarat,West,18–24,72,Established
+CH001661,Himachal Pradesh,North,35–44,36,Established
+CH001662,Jharkhand,East,18–24,96,New
+CH001663,Tamil Nadu,South,25–34,59,Established
+CH001664,Goa,West,35–44,50,Established
+CH001665,Uttarakhand,North,35–44,117,Established
+CH001666,Sikkim,Northeast,65+,31,Core
+CH001667,Gujarat,West,35–44,84,Core
+CH001668,Nagaland,Northeast,25–34,163,Premium
+CH001669,Telangana,South,35–44,88,Core
+CH001670,Uttarakhand,North,18–24,27,Established
+CH001671,Madhya Pradesh,Central,18–24,67,Core
+CH001672,Rajasthan,North,35–44,50,Established
+CH001673,Himachal Pradesh,North,35–44,68,Core
+CH001674,Uttarakhand,North,35–44,17,Core
+CH001675,Telangana,South,45–54,125,Core
+CH001676,Manipur,Northeast,18–24,66,Core
+CH001677,Bihar,East,55–64,124,Premium
+CH001678,Haryana,North,45–54,23,Core
+CH001679,Manipur,Northeast,35–44,35,Core
+CH001680,Assam,Northeast,25–34,18,Established
+CH001681,Tamil Nadu,South,25–34,95,Core
+CH001682,Tripura,Northeast,25–34,206,Core
+CH001683,Bihar,East,18–24,97,Established
+CH001684,Himachal Pradesh,North,25–34,44,Established
+CH001685,Goa,West,55–64,145,Core
+CH001686,Nagaland,Northeast,55–64,157,Core
+CH001687,Telangana,South,45–54,64,Core
+CH001688,Madhya Pradesh,Central,35–44,121,Established
+CH001689,Telangana,South,65+,49,Established
+CH001690,Madhya Pradesh,Central,45–54,69,Core
+CH001691,Mizoram,Northeast,35–44,31,New
+CH001692,Chhattisgarh,Central,35–44,42,New
+CH001693,Uttarakhand,North,45–54,81,New
+CH001694,Himachal Pradesh,North,65+,186,Established
+CH001695,Rajasthan,North,35–44,107,New
+CH001696,Rajasthan,North,25–34,39,Established
+CH001697,Uttarakhand,North,65+,42,Premium
+CH001698,Sikkim,Northeast,35–44,33,Core
+CH001699,Sikkim,Northeast,25–34,106,Established
+CH001700,Madhya Pradesh,Central,55–64,158,Established
+CH001701,Nagaland,Northeast,65+,124,Established
+CH001702,Uttar Pradesh,North,25–34,24,Established
+CH001703,Rajasthan,North,18–24,58,Core
+CH001704,Punjab,North,25–34,22,Premium
+CH001705,Goa,West,18–24,120,Core
+CH001706,Manipur,Northeast,35–44,132,New
+CH001707,Himachal Pradesh,North,65+,38,Premium
+CH001708,Assam,Northeast,45–54,124,Established
+CH001709,Andhra Pradesh,South,55–64,164,Core
+CH001710,Gujarat,West,25–34,110,Core
+CH001711,Haryana,North,65+,63,Core
+CH001712,Gujarat,West,45–54,39,Established
+CH001713,Rajasthan,North,55–64,32,Premium
+CH001714,Punjab,North,35–44,43,Core
+CH001715,Karnataka,South,35–44,73,Premium
+CH001716,Bihar,East,25–34,85,New
+CH001717,Manipur,Northeast,55–64,70,Premium
+CH001718,Gujarat,West,18–24,15,Core
+CH001719,Bihar,East,35–44,79,Core
+CH001720,Himachal Pradesh,North,65+,68,Core
+CH001721,Bihar,East,25–34,68,New
+CH001722,Bihar,East,55–64,109,Core
+CH001723,West Bengal,East,25–34,58,Premium
+CH001724,Odisha,East,65+,73,Premium
+CH001725,Punjab,North,35–44,144,Established
+CH001726,Andhra Pradesh,South,55–64,52,Established
+CH001727,Chhattisgarh,Central,65+,74,Core
+CH001728,Andhra Pradesh,South,25–34,80,Core
+CH001729,Haryana,North,25–34,85,Core
+CH001730,Madhya Pradesh,Central,25–34,75,Established
+CH001731,Mizoram,Northeast,65+,48,Core
+CH001732,Bihar,East,18–24,37,Core
+CH001733,Haryana,North,45–54,78,Established
+CH001734,Jharkhand,East,18–24,38,Established
+CH001735,Punjab,North,35–44,34,Core
+CH001736,Rajasthan,North,55–64,158,Premium
+CH001737,Assam,Northeast,25–34,35,Core
+CH001738,Maharashtra,West,45–54,85,Established
+CH001739,Nagaland,Northeast,55–64,100,Core
+CH001740,Himachal Pradesh,North,45–54,118,Premium
+CH001741,Nagaland,Northeast,55–64,117,Core
+CH001742,Tripura,Northeast,35–44,92,Core
+CH001743,Karnataka,South,45–54,78,Established
+CH001744,Sikkim,Northeast,45–54,79,Premium
+CH001745,Himachal Pradesh,North,45–54,15,Established
+CH001746,Tripura,Northeast,45–54,27,Premium
+CH001747,Gujarat,West,25–34,53,Established
+CH001748,Uttarakhand,North,65+,19,Core
+CH001749,West Bengal,East,25–34,127,Established
+CH001750,Arunachal Pradesh,Northeast,25–34,68,New
+CH001751,Assam,Northeast,35–44,62,Established
+CH001752,Jharkhand,East,55–64,35,Established
+CH001753,Goa,West,35–44,52,Core
+CH001754,Jharkhand,East,25–34,82,Established
+CH001755,Punjab,North,18–24,54,Established
+CH001756,Kerala,South,65+,94,Established
+CH001757,Telangana,South,18–24,58,Core
+CH001758,Madhya Pradesh,Central,18–24,194,Core
+CH001759,Madhya Pradesh,Central,25–34,13,Established
+CH001760,Maharashtra,West,35–44,35,Core
+CH001761,Madhya Pradesh,Central,55–64,155,Core
+CH001762,West Bengal,East,45–54,58,Core
+CH001763,Andhra Pradesh,South,55–64,120,Premium
+CH001764,Rajasthan,North,65+,150,Premium
+CH001765,Maharashtra,West,45–54,85,Core
+CH001766,Bihar,East,25–34,131,Premium
+CH001767,Telangana,South,18–24,57,New
+CH001768,Himachal Pradesh,North,65+,34,Core
+CH001769,Tamil Nadu,South,35–44,37,Core
+CH001770,Uttar Pradesh,North,45–54,76,Core
+CH001771,Jharkhand,East,25–34,39,Premium
+CH001772,Sikkim,Northeast,18–24,83,Established
+CH001773,Haryana,North,55–64,53,Established
+CH001774,Andhra Pradesh,South,25–34,40,Premium
+CH001775,Bihar,East,45–54,71,Core
+CH001776,West Bengal,East,45–54,66,Core
+CH001777,Meghalaya,Northeast,35–44,69,Core
+CH001778,Madhya Pradesh,Central,18–24,74,Core
+CH001779,Karnataka,South,45–54,23,Core
+CH001780,West Bengal,East,65+,112,Established
+CH001781,Rajasthan,North,45–54,31,Core
+CH001782,Uttarakhand,North,45–54,67,Core
+CH001783,Assam,Northeast,35–44,129,Established
+CH001784,Rajasthan,North,55–64,66,Established
+CH001785,Assam,Northeast,45–54,134,Established
+CH001786,Tripura,Northeast,25–34,34,Established
+CH001787,Karnataka,South,55–64,167,Established
+CH001788,Jharkhand,East,25–34,54,Core
+CH001789,Kerala,South,35–44,74,Core
+CH001790,Telangana,South,65+,143,Premium
+CH001791,Gujarat,West,45–54,79,Established
+CH001792,Chhattisgarh,Central,65+,91,Core
+CH001793,Goa,West,25–34,88,Core
+CH001794,Andhra Pradesh,South,65+,46,Established
+CH001795,Goa,West,35–44,56,Established
+CH001796,West Bengal,East,35–44,97,Core
+CH001797,Jharkhand,East,55–64,55,Established
+CH001798,Andhra Pradesh,South,45–54,58,Core
+CH001799,Punjab,North,65+,110,Established
+CH001800,Kerala,South,65+,52,Core
+CH001801,West Bengal,East,45–54,40,Core
+CH001802,Tamil Nadu,South,35–44,204,Core
+CH001803,Chhattisgarh,Central,65+,164,Established
+CH001804,West Bengal,East,65+,49,Core
+CH001805,Assam,Northeast,45–54,62,Established
+CH001806,Punjab,North,35–44,87,Core
+CH001807,Rajasthan,North,25–34,67,Core
+CH001808,Telangana,South,25–34,78,Established
+CH001809,Telangana,South,25–34,49,Established
+CH001810,Telangana,South,65+,114,Core
+CH001811,Uttarakhand,North,45–54,122,Established
+CH001812,Sikkim,Northeast,25–34,132,Established
+CH001813,Madhya Pradesh,Central,35–44,77,Premium
+CH001814,Sikkim,Northeast,25–34,26,Core
+CH001815,Telangana,South,45–54,94,New
+CH001816,Jharkhand,East,25–34,81,Established
+CH001817,Himachal Pradesh,North,65+,55,Established
+CH001818,Chhattisgarh,Central,45–54,29,Core
+CH001819,Arunachal Pradesh,Northeast,25–34,44,Core
+CH001820,Chhattisgarh,Central,45–54,95,Established
+CH001821,Telangana,South,65+,105,New
+CH001822,Andhra Pradesh,South,25–34,43,Established
+CH001823,Uttarakhand,North,25–34,181,New
+CH001824,Sikkim,Northeast,45–54,115,Established
+CH001825,Arunachal Pradesh,Northeast,25–34,140,Premium
+CH001826,Gujarat,West,55–64,64,Established
+CH001827,Meghalaya,Northeast,35–44,102,New
+CH001828,Telangana,South,35–44,98,Established
+CH001829,Karnataka,South,25–34,150,Core
+CH001830,Jharkhand,East,35–44,91,Core
+CH001831,Gujarat,West,35–44,28,New
+CH001832,Assam,Northeast,45–54,41,Core
+CH001833,Himachal Pradesh,North,55–64,66,Core
+CH001834,Sikkim,Northeast,25–34,57,Core
+CH001835,Telangana,South,45–54,23,Established
+CH001836,Chhattisgarh,Central,45–54,108,New
+CH001837,Manipur,Northeast,25–34,42,New
+CH001838,Maharashtra,West,35–44,71,Established
+CH001839,Himachal Pradesh,North,45–54,73,Established
+CH001840,Haryana,North,45–54,85,Established
+CH001841,Odisha,East,65+,87,Established
+CH001842,Goa,West,25–34,80,Established
+CH001843,Manipur,Northeast,65+,29,Premium
+CH001844,Assam,Northeast,45–54,41,Core
+CH001845,Odisha,East,25–34,45,Core
+CH001846,Nagaland,Northeast,25–34,34,Premium
+CH001847,Punjab,North,45–54,61,Core
+CH001848,Chhattisgarh,Central,25–34,19,Established
+CH001849,Chhattisgarh,Central,35–44,25,Established
+CH001850,Nagaland,Northeast,35–44,106,Core
+CH001851,Tripura,Northeast,45–54,74,Core
+CH001852,Meghalaya,Northeast,25–34,72,Premium
+CH001853,Odisha,East,35–44,67,Core
+CH001854,Tamil Nadu,South,45–54,107,Established
+CH001855,Madhya Pradesh,Central,18–24,42,Established
+CH001856,Karnataka,South,18–24,239,Core
+CH001857,Andhra Pradesh,South,45–54,117,Premium
+CH001858,Mizoram,Northeast,18–24,28,Premium
+CH001859,Manipur,Northeast,55–64,129,New
+CH001860,Andhra Pradesh,South,65+,42,New
+CH001861,Uttar Pradesh,North,45–54,196,Core
+CH001862,Arunachal Pradesh,Northeast,18–24,49,Core
+CH001863,Tamil Nadu,South,35–44,55,Core
+CH001864,Nagaland,Northeast,45–54,65,Established
+CH001865,Uttar Pradesh,North,25–34,171,Core
+CH001866,Andhra Pradesh,South,45–54,107,Premium
+CH001867,Madhya Pradesh,Central,35–44,219,Established
+CH001868,Nagaland,Northeast,35–44,146,Core
+CH001869,Tamil Nadu,South,55–64,95,Core
+CH001870,Uttar Pradesh,North,45–54,237,Core
+CH001871,Uttarakhand,North,25–34,123,New
+CH001872,Madhya Pradesh,Central,25–34,38,Core
+CH001873,Jharkhand,East,55–64,136,Core
+CH001874,Madhya Pradesh,Central,35–44,69,Core
+CH001875,Meghalaya,Northeast,55–64,175,Core
+CH001876,Arunachal Pradesh,Northeast,45–54,146,Core
+CH001877,Tamil Nadu,South,45–54,24,Established
+CH001878,Rajasthan,North,35–44,135,Premium
+CH001879,Himachal Pradesh,North,35–44,36,Established
+CH001880,Gujarat,West,25–34,124,New
+CH001881,Rajasthan,North,25–34,153,Core
+CH001882,Odisha,East,55–64,65,New
+CH001883,Uttarakhand,North,45–54,98,Core
+CH001884,Meghalaya,Northeast,45–54,41,Established
+CH001885,Gujarat,West,25–34,125,Core
+CH001886,Karnataka,South,18–24,67,Established
+CH001887,Tripura,Northeast,25–34,36,Established
+CH001888,Madhya Pradesh,Central,35–44,143,Core
+CH001889,Tripura,Northeast,35–44,24,Established
+CH001890,Sikkim,Northeast,25–34,110,Established
+CH001891,Jharkhand,East,25–34,197,Established
+CH001892,Uttarakhand,North,35–44,68,Premium
+CH001893,Gujarat,West,55–64,60,Established
+CH001894,Meghalaya,Northeast,18–24,62,Premium
+CH001895,Tamil Nadu,South,45–54,78,New
+CH001896,Bihar,East,55–64,85,Core
+CH001897,Assam,Northeast,25–34,60,New
+CH001898,Assam,Northeast,45–54,158,Established
+CH001899,Rajasthan,North,35–44,29,Core
+CH001900,Tamil Nadu,South,65+,45,Core
+CH001901,Mizoram,Northeast,65+,166,Established
+CH001902,Nagaland,Northeast,25–34,16,Established
+CH001903,Madhya Pradesh,Central,18–24,81,Established
+CH001904,Uttarakhand,North,35–44,54,Core
+CH001905,Uttar Pradesh,North,35–44,75,Premium
+CH001906,Himachal Pradesh,North,35–44,211,Core
+CH001907,Tamil Nadu,South,55–64,156,Core
+CH001908,Himachal Pradesh,North,18–24,32,Core
+CH001909,Karnataka,South,18–24,94,Established
+CH001910,Jharkhand,East,55–64,78,Established
+CH001911,Kerala,South,45–54,50,Premium
+CH001912,Haryana,North,35–44,47,Established
+CH001913,Andhra Pradesh,South,35–44,123,Established
+CH001914,Manipur,Northeast,35–44,56,Core
+CH001915,Haryana,North,65+,70,Core
+CH001916,Goa,West,18–24,36,Core
+CH001917,Chhattisgarh,Central,55–64,40,Premium
+CH001918,Punjab,North,65+,92,Core
+CH001919,Tamil Nadu,South,45–54,75,Core
+CH001920,Karnataka,South,35–44,35,Established
+CH001921,Andhra Pradesh,South,35–44,85,Core
+CH001922,Uttarakhand,North,35–44,45,Established
+CH001923,Tripura,Northeast,55–64,37,Premium
+CH001924,Manipur,Northeast,45–54,55,Established
+CH001925,Punjab,North,35–44,31,Established
+CH001926,Odisha,East,25–34,41,Established
+CH001927,Haryana,North,25–34,47,New
+CH001928,Goa,West,25–34,15,Established
+CH001929,Haryana,North,25–34,38,Established
+CH001930,Nagaland,Northeast,45–54,24,New
+CH001931,Haryana,North,45–54,110,Core
+CH001932,Bihar,East,35–44,92,Premium
+CH001933,Karnataka,South,65+,38,Established
+CH001934,Goa,West,65+,149,New
+CH001935,Kerala,South,18–24,32,Core
+CH001936,Tamil Nadu,South,45–54,65,Established
+CH001937,West Bengal,East,35–44,22,Premium
+CH001938,Andhra Pradesh,South,55–64,160,Core
+CH001939,Rajasthan,North,55–64,58,Core
+CH001940,Andhra Pradesh,South,35–44,71,Premium
+CH001941,Sikkim,Northeast,18–24,67,Established
+CH001942,Sikkim,Northeast,35–44,53,Established
+CH001943,Sikkim,Northeast,35–44,56,Core
+CH001944,Goa,West,35–44,111,Core
+CH001945,Odisha,East,35–44,45,Core
+CH001946,Tamil Nadu,South,18–24,44,Core
+CH001947,Himachal Pradesh,North,25–34,39,Core
+CH001948,Assam,Northeast,45–54,84,Core
+CH001949,Haryana,North,45–54,41,Core
+CH001950,Mizoram,Northeast,25–34,39,Core
+CH001951,Arunachal Pradesh,Northeast,45–54,22,Core
+CH001952,Maharashtra,West,65+,128,New
+CH001953,Gujarat,West,35–44,43,Core
+CH001954,Meghalaya,Northeast,25–34,107,Established
+CH001955,Tripura,Northeast,25–34,66,Established
+CH001956,Meghalaya,Northeast,35–44,105,Core
+CH001957,Haryana,North,45–54,89,Core
+CH001958,Gujarat,West,55–64,105,Core
+CH001959,Telangana,South,35–44,59,Premium
+CH001960,Mizoram,Northeast,35–44,40,Established
+CH001961,Tripura,Northeast,45–54,174,Core
+CH001962,Punjab,North,45–54,41,Established
+CH001963,Karnataka,South,35–44,98,New
+CH001964,Bihar,East,45–54,132,New
+CH001965,Himachal Pradesh,North,18–24,68,Core
+CH001966,Nagaland,Northeast,25–34,86,Premium
+CH001967,Sikkim,Northeast,55–64,16,New
+CH001968,Meghalaya,Northeast,35–44,133,Core
+CH001969,Madhya Pradesh,Central,35–44,18,New
+CH001970,Uttar Pradesh,North,65+,38,Premium
+CH001971,Rajasthan,North,35–44,88,Established
+CH001972,Chhattisgarh,Central,25–34,64,Established
+CH001973,Nagaland,Northeast,18–24,50,Established
+CH001974,Himachal Pradesh,North,25–34,39,Established
+CH001975,Arunachal Pradesh,Northeast,25–34,35,Premium
+CH001976,Goa,West,25–34,24,Core
+CH001977,Himachal Pradesh,North,45–54,102,Established
+CH001978,Nagaland,Northeast,25–34,44,Core
+CH001979,Maharashtra,West,35–44,150,Established
+CH001980,Assam,Northeast,45–54,32,Core
+CH001981,Uttar Pradesh,North,55–64,25,Established
+CH001982,Uttar Pradesh,North,55–64,72,New
+CH001983,Telangana,South,45–54,118,Core
+CH001984,Goa,West,45–54,116,Premium
+CH001985,Punjab,North,25–34,92,Established
+CH001986,Odisha,East,55–64,73,Established
+CH001987,Arunachal Pradesh,Northeast,65+,53,Established
+CH001988,Chhattisgarh,Central,18–24,64,Core
+CH001989,Tamil Nadu,South,25–34,90,Established
+CH001990,Bihar,East,25–34,67,Established
+CH001991,Assam,Northeast,65+,89,Core
+CH001992,Karnataka,South,55–64,80,Premium
+CH001993,Gujarat,West,45–54,49,Established
+CH001994,Mizoram,Northeast,45–54,184,Premium
+CH001995,Meghalaya,Northeast,45–54,115,Core
+CH001996,Uttar Pradesh,North,25–34,31,Core
+CH001997,Uttarakhand,North,55–64,44,New
+CH001998,Madhya Pradesh,Central,18–24,101,Core
+CH001999,Rajasthan,North,25–34,50,Core
+CH002000,Rajasthan,North,35–44,83,Established
+CH002001,Tamil Nadu,South,35–44,104,Established
+CH002002,Maharashtra,West,35–44,72,Established
+CH002003,Andhra Pradesh,South,45–54,168,Premium
+CH002004,Karnataka,South,55–64,51,Established
+CH002005,Nagaland,Northeast,65+,33,Established
+CH002006,Rajasthan,North,45–54,76,Established
+CH002007,Assam,Northeast,35–44,29,New
+CH002008,Uttarakhand,North,35–44,110,Core
+CH002009,Sikkim,Northeast,25–34,51,Core
+CH002010,Maharashtra,West,55–64,82,Core
+CH002011,Maharashtra,West,25–34,42,New
+CH002012,Sikkim,Northeast,55–64,34,Premium
+CH002013,Tripura,Northeast,45–54,96,Established
+CH002014,Goa,West,45–54,101,Core
+CH002015,Punjab,North,65+,117,Established
+CH002016,Manipur,Northeast,55–64,188,Premium
+CH002017,Maharashtra,West,35–44,34,Established
+CH002018,Nagaland,Northeast,35–44,101,Core
+CH002019,Manipur,Northeast,18–24,44,Core
+CH002020,Rajasthan,North,35–44,57,Core
+CH002021,Telangana,South,55–64,71,Core
+CH002022,Telangana,South,35–44,99,Core
+CH002023,Nagaland,Northeast,55–64,107,Core
+CH002024,Jharkhand,East,35–44,51,Core
+CH002025,Madhya Pradesh,Central,25–34,162,Established
+CH002026,Andhra Pradesh,South,35–44,93,New
+CH002027,Tamil Nadu,South,55–64,157,Premium
+CH002028,Kerala,South,45–54,99,Established
+CH002029,Andhra Pradesh,South,35–44,50,Core
+CH002030,Karnataka,South,35–44,112,Premium
+CH002031,Chhattisgarh,Central,35–44,125,Established
+CH002032,Uttar Pradesh,North,35–44,148,Core
+CH002033,Punjab,North,55–64,58,New
+CH002034,Kerala,South,18–24,22,Premium
+CH002035,Gujarat,West,65+,40,Established
+CH002036,Jharkhand,East,25–34,81,Established
+CH002037,Bihar,East,45–54,67,Premium
+CH002038,Arunachal Pradesh,Northeast,55–64,30,Established
+CH002039,Assam,Northeast,35–44,27,Established
+CH002040,Madhya Pradesh,Central,18–24,15,Established
+CH002041,Sikkim,Northeast,45–54,93,Established
+CH002042,Kerala,South,65+,38,Established
+CH002043,Nagaland,Northeast,55–64,85,Core
+CH002044,Andhra Pradesh,South,35–44,44,Established
+CH002045,Gujarat,West,65+,113,Core
+CH002046,Maharashtra,West,25–34,76,Core
+CH002047,Gujarat,West,25–34,47,Premium
+CH002048,Gujarat,West,18–24,16,New
+CH002049,Nagaland,Northeast,25–34,85,Established
+CH002050,Telangana,South,45–54,17,Premium
+CH002051,Nagaland,Northeast,45–54,173,New
+CH002052,Jharkhand,East,55–64,59,Core
+CH002053,Goa,West,45–54,50,Core
+CH002054,Kerala,South,55–64,71,Core
+CH002055,Madhya Pradesh,Central,18–24,72,Core
+CH002056,Assam,Northeast,18–24,16,Core
+CH002057,Nagaland,Northeast,45–54,66,Premium
+CH002058,West Bengal,East,18–24,80,Core
+CH002059,Tamil Nadu,South,55–64,53,Established
+CH002060,Punjab,North,55–64,56,Core
+CH002061,Arunachal Pradesh,Northeast,35–44,101,Core
+CH002062,Uttar Pradesh,North,25–34,96,Established
+CH002063,Kerala,South,25–34,134,Established
+CH002064,Uttarakhand,North,55–64,202,Core
+CH002065,Gujarat,West,55–64,120,Established
+CH002066,Odisha,East,45–54,89,Core
+CH002067,Madhya Pradesh,Central,55–64,138,Established
+CH002068,Tamil Nadu,South,45–54,55,Established
+CH002069,Karnataka,South,35–44,119,Established
+CH002070,Himachal Pradesh,North,25–34,100,Core
+CH002071,Kerala,South,35–44,94,Premium
+CH002072,Gujarat,West,55–64,60,Established
+CH002073,Rajasthan,North,25–34,71,Established
+CH002074,Uttar Pradesh,North,45–54,114,Core
+CH002075,Telangana,South,35–44,89,Core
+CH002076,Meghalaya,Northeast,35–44,89,Established
+CH002077,Bihar,East,45–54,60,Core
+CH002078,Uttar Pradesh,North,35–44,140,Established
+CH002079,Madhya Pradesh,Central,55–64,145,Established
+CH002080,Telangana,South,25–34,20,Established
+CH002081,Tamil Nadu,South,25–34,220,New
+CH002082,Arunachal Pradesh,Northeast,45–54,34,Established
+CH002083,Jharkhand,East,55–64,44,Premium
+CH002084,West Bengal,East,35–44,48,Core
+CH002085,Sikkim,Northeast,35–44,66,Core
+CH002086,Tripura,Northeast,18–24,30,Established
+CH002087,Assam,Northeast,65+,63,Core
+CH002088,Telangana,South,35–44,60,New
+CH002089,Meghalaya,Northeast,25–34,114,Premium
+CH002090,Telangana,South,45–54,181,Core
+CH002091,Bihar,East,25–34,240,Core
+CH002092,Arunachal Pradesh,Northeast,35–44,33,Core
+CH002093,Tamil Nadu,South,18–24,145,Premium
+CH002094,Assam,Northeast,25–34,35,Premium
+CH002095,Assam,Northeast,45–54,125,Established
+CH002096,Manipur,Northeast,65+,108,Core
+CH002097,Sikkim,Northeast,35–44,137,Core
+CH002098,Telangana,South,25–34,37,Core
+CH002099,Uttar Pradesh,North,25–34,135,Established
+CH002100,Rajasthan,North,65+,42,New
+CH002101,Kerala,South,35–44,85,Established
+CH002102,Jharkhand,East,55–64,159,Core
+CH002103,West Bengal,East,45–54,61,Established
+CH002104,Maharashtra,West,45–54,67,Core
+CH002105,Uttarakhand,North,35–44,85,Core
+CH002106,Kerala,South,25–34,34,Established
+CH002107,Himachal Pradesh,North,65+,29,Core
+CH002108,Nagaland,Northeast,25–34,125,Premium
+CH002109,Assam,Northeast,25–34,49,Established
+CH002110,Kerala,South,35–44,113,Core
+CH002111,Punjab,North,18–24,99,Premium
+CH002112,Chhattisgarh,Central,25–34,135,Core
+CH002113,Manipur,Northeast,18–24,78,Established
+CH002114,Mizoram,Northeast,18–24,113,Core
+CH002115,Karnataka,South,25–34,16,Core
+CH002116,Punjab,North,25–34,61,Core
+CH002117,Kerala,South,55–64,33,New
+CH002118,Haryana,North,45–54,183,Established
+CH002119,Himachal Pradesh,North,35–44,37,Established
+CH002120,Karnataka,South,25–34,152,Established
+CH002121,Odisha,East,55–64,135,Premium
+CH002122,Sikkim,Northeast,18–24,93,Premium
+CH002123,Himachal Pradesh,North,55–64,138,Core
+CH002124,Madhya Pradesh,Central,65+,82,Core
+CH002125,Andhra Pradesh,South,18–24,81,Premium
+CH002126,Assam,Northeast,25–34,109,Established
+CH002127,Chhattisgarh,Central,45–54,119,New
+CH002128,Odisha,East,25–34,59,Core
+CH002129,Meghalaya,Northeast,25–34,31,Premium
+CH002130,Maharashtra,West,65+,123,Established
+CH002131,Goa,West,45–54,93,Premium
+CH002132,Telangana,South,18–24,37,Established
+CH002133,Gujarat,West,18–24,101,Core
+CH002134,Chhattisgarh,Central,25–34,84,Premium
+CH002135,Madhya Pradesh,Central,35–44,65,Premium
+CH002136,Kerala,South,25–34,104,New
+CH002137,Haryana,North,25–34,73,New
+CH002138,Manipur,Northeast,35–44,19,Core
+CH002139,Andhra Pradesh,South,35–44,87,New
+CH002140,Madhya Pradesh,Central,18–24,103,Established
+CH002141,Madhya Pradesh,Central,45–54,141,Premium
+CH002142,Karnataka,South,25–34,85,Core
+CH002143,Haryana,North,35–44,33,Established
+CH002144,Assam,Northeast,25–34,63,Premium
+CH002145,Tamil Nadu,South,45–54,89,Core
+CH002146,Goa,West,35–44,101,Established
+CH002147,Tamil Nadu,South,18–24,59,Established
+CH002148,Nagaland,Northeast,35–44,123,Premium
+CH002149,Haryana,North,35–44,21,Premium
+CH002150,Telangana,South,35–44,135,Core
+CH002151,Tripura,Northeast,25–34,131,Core
+CH002152,Tripura,Northeast,55–64,71,Established
+CH002153,Bihar,East,18–24,72,Core
+CH002154,Mizoram,Northeast,18–24,48,Core
+CH002155,Andhra Pradesh,South,45–54,100,Established
+CH002156,Assam,Northeast,35–44,38,New
+CH002157,Bihar,East,18–24,49,Established
+CH002158,Andhra Pradesh,South,35–44,25,New
+CH002159,Bihar,East,25–34,102,Established
+CH002160,Chhattisgarh,Central,55–64,4,New
+CH002161,Uttarakhand,North,18–24,98,Established
+CH002162,Jharkhand,East,25–34,88,Premium
+CH002163,Uttarakhand,North,35–44,73,Core
+CH002164,Jharkhand,East,25–34,37,Core
+CH002165,Sikkim,Northeast,25–34,87,Established
+CH002166,Maharashtra,West,35–44,63,New
+CH002167,Uttar Pradesh,North,65+,111,Established
+CH002168,Madhya Pradesh,Central,25–34,182,Established
+CH002169,Tamil Nadu,South,55–64,80,Core
+CH002170,Karnataka,South,65+,111,Established
+CH002171,Maharashtra,West,35–44,50,Core
+CH002172,Maharashtra,West,35–44,75,Established
+CH002173,Kerala,South,25–34,153,Established
+CH002174,Manipur,Northeast,65+,56,Established
+CH002175,Nagaland,Northeast,25–34,55,New
+CH002176,Uttarakhand,North,55–64,85,Core
+CH002177,Gujarat,West,45–54,123,Core
+CH002178,Karnataka,South,65+,90,Core
+CH002179,Jharkhand,East,35–44,39,Established
+CH002180,Uttarakhand,North,35–44,80,Established
+CH002181,Chhattisgarh,Central,35–44,52,Core
+CH002182,Odisha,East,45–54,116,Core
+CH002183,Meghalaya,Northeast,18–24,52,Established
+CH002184,Meghalaya,Northeast,25–34,168,Core
+CH002185,Rajasthan,North,35–44,126,Established
+CH002186,Gujarat,West,55–64,51,Premium
+CH002187,Manipur,Northeast,35–44,73,Core
+CH002188,Tamil Nadu,South,25–34,51,Established
+CH002189,Haryana,North,45–54,123,Established
+CH002190,Rajasthan,North,35–44,139,Core
+CH002191,Arunachal Pradesh,Northeast,18–24,81,Core
+CH002192,Odisha,East,65+,23,Established
+CH002193,Telangana,South,45–54,107,Established
+CH002194,Tripura,Northeast,18–24,28,Core
+CH002195,Meghalaya,Northeast,35–44,22,Established
+CH002196,Chhattisgarh,Central,18–24,214,Premium
+CH002197,West Bengal,East,25–34,69,Established
+CH002198,Nagaland,Northeast,55–64,32,Core
+CH002199,Chhattisgarh,Central,45–54,78,Premium
+CH002200,Tamil Nadu,South,55–64,64,Established
+CH002201,West Bengal,East,55–64,65,Core
+CH002202,Manipur,Northeast,65+,170,Premium
+CH002203,Sikkim,Northeast,45–54,94,Core
+CH002204,Jharkhand,East,35–44,56,Premium
+CH002205,Madhya Pradesh,Central,25–34,31,Core
+CH002206,Meghalaya,Northeast,55–64,58,Core
+CH002207,Maharashtra,West,45–54,29,Core
+CH002208,West Bengal,East,65+,23,Established
+CH002209,Tamil Nadu,South,65+,44,Core
+CH002210,Uttarakhand,North,45–54,80,Established
+CH002211,Tamil Nadu,South,45–54,89,Established
+CH002212,Manipur,Northeast,35–44,42,New
+CH002213,Sikkim,Northeast,18–24,93,Established
+CH002214,Goa,West,45–54,46,Established
+CH002215,Uttar Pradesh,North,45–54,58,Premium
+CH002216,Maharashtra,West,55–64,91,New
+CH002217,Punjab,North,18–24,48,Established
+CH002218,Telangana,South,65+,229,Established
+CH002219,Tripura,Northeast,25–34,58,Established
+CH002220,Mizoram,Northeast,35–44,71,Established
+CH002221,Mizoram,Northeast,55–64,28,Established
+CH002222,West Bengal,East,25–34,61,Established
+CH002223,Jharkhand,East,25–34,22,New
+CH002224,Haryana,North,35–44,60,Established
+CH002225,Bihar,East,45–54,121,Core
+CH002226,Chhattisgarh,Central,45–54,114,Established
+CH002227,Sikkim,Northeast,25–34,83,New
+CH002228,Haryana,North,45–54,117,Core
+CH002229,Maharashtra,West,65+,125,Core
+CH002230,Kerala,South,55–64,81,Core
+CH002231,Chhattisgarh,Central,45–54,89,Core
+CH002232,Bihar,East,35–44,32,Established
+CH002233,West Bengal,East,65+,124,Core
+CH002234,Haryana,North,35–44,56,Established
+CH002235,Punjab,North,45–54,65,Core
+CH002236,Nagaland,Northeast,18–24,66,Established
+CH002237,Arunachal Pradesh,Northeast,25–34,179,Established
+CH002238,Arunachal Pradesh,Northeast,35–44,111,Established
+CH002239,Kerala,South,25–34,77,Established
+CH002240,West Bengal,East,35–44,43,Established
+CH002241,Punjab,North,65+,26,Core
+CH002242,Assam,Northeast,65+,73,Core
+CH002243,Tripura,Northeast,65+,21,Core
+CH002244,Haryana,North,25–34,38,Premium
+CH002245,Odisha,East,35–44,62,Premium
+CH002246,Goa,West,45–54,93,Premium
+CH002247,Mizoram,Northeast,45–54,176,Established
+CH002248,Nagaland,Northeast,25–34,13,Established
+CH002249,Uttarakhand,North,35–44,118,Premium
+CH002250,Mizoram,Northeast,35–44,86,Premium
+CH002251,Meghalaya,Northeast,25–34,66,Core
+CH002252,Manipur,Northeast,35–44,79,Established
+CH002253,Telangana,South,25–34,23,Core
+CH002254,Nagaland,Northeast,25–34,31,Premium
+CH002255,Madhya Pradesh,Central,55–64,141,Premium
+CH002256,Gujarat,West,35–44,235,Core
+CH002257,Madhya Pradesh,Central,55–64,108,New
+CH002258,Goa,West,45–54,97,Established
+CH002259,Karnataka,South,35–44,48,New
+CH002260,Rajasthan,North,45–54,170,Core
+CH002261,Gujarat,West,55–64,115,New
+CH002262,Haryana,North,18–24,58,Established
+CH002263,Tamil Nadu,South,45–54,51,Established
+CH002264,Bihar,East,35–44,40,Premium
+CH002265,Meghalaya,Northeast,55–64,51,Premium
+CH002266,Uttar Pradesh,North,65+,49,Core
+CH002267,Gujarat,West,35–44,157,New
+CH002268,Bihar,East,35–44,78,Core
+CH002269,Himachal Pradesh,North,55–64,103,Premium
+CH002270,Himachal Pradesh,North,55–64,47,Established
+CH002271,Madhya Pradesh,Central,65+,62,Core
+CH002272,Manipur,Northeast,55–64,119,Established
+CH002273,Meghalaya,Northeast,45–54,20,New
+CH002274,Manipur,Northeast,25–34,62,Established
+CH002275,Meghalaya,Northeast,45–54,128,Established
+CH002276,Maharashtra,West,35–44,113,Core
+CH002277,Gujarat,West,35–44,82,Established
+CH002278,Nagaland,Northeast,45–54,49,Core
+CH002279,Assam,Northeast,25–34,21,New
+CH002280,Haryana,North,65+,27,Premium
+CH002281,West Bengal,East,25–34,205,Established
+CH002282,Uttarakhand,North,45–54,78,Core
+CH002283,Maharashtra,West,25–34,172,Core
+CH002284,Tripura,Northeast,55–64,62,Core
+CH002285,Telangana,South,55–64,103,New
+CH002286,Andhra Pradesh,South,45–54,66,Established
+CH002287,Tamil Nadu,South,55–64,103,Established
+CH002288,Gujarat,West,65+,124,New
+CH002289,Karnataka,South,25–34,49,New
+CH002290,Madhya Pradesh,Central,35–44,128,Established
+CH002291,Uttar Pradesh,North,25–34,143,Established
+CH002292,Kerala,South,65+,50,Established
+CH002293,Mizoram,Northeast,18–24,107,Premium
+CH002294,Uttar Pradesh,North,25–34,85,Established
+CH002295,Telangana,South,45–54,54,Core
+CH002296,Punjab,North,55–64,69,Core
+CH002297,Mizoram,Northeast,55–64,55,Established
+CH002298,Tamil Nadu,South,25–34,76,Established
+CH002299,Karnataka,South,65+,40,Established
+CH002300,Punjab,North,18–24,162,New
+CH002301,Odisha,East,45–54,132,New
+CH002302,Andhra Pradesh,South,45–54,112,Core
+CH002303,Himachal Pradesh,North,45–54,59,Established
+CH002304,Manipur,Northeast,45–54,73,Established
+CH002305,Nagaland,Northeast,35–44,45,Core
+CH002306,Tamil Nadu,South,35–44,88,Core
+CH002307,Himachal Pradesh,North,25–34,63,Core
+CH002308,Punjab,North,45–54,64,Core
+CH002309,Nagaland,Northeast,45–54,89,Established
+CH002310,Bihar,East,55–64,40,Established
+CH002311,Mizoram,Northeast,55–64,40,Core
+CH002312,Madhya Pradesh,Central,18–24,104,New
+CH002313,Uttar Pradesh,North,65+,105,Core
+CH002314,Andhra Pradesh,South,55–64,128,Premium
+CH002315,Jharkhand,East,25–34,60,New
+CH002316,Tamil Nadu,South,18–24,34,Core
+CH002317,Rajasthan,North,25–34,104,Established
+CH002318,Uttarakhand,North,55–64,57,Established
+CH002319,Telangana,South,45–54,39,Core
+CH002320,West Bengal,East,25–34,51,Core
+CH002321,Telangana,South,65+,55,Core
+CH002322,Tamil Nadu,South,35–44,127,Core
+CH002323,Nagaland,Northeast,55–64,104,Established
+CH002324,Manipur,Northeast,55–64,43,Established
+CH002325,Kerala,South,35–44,49,Core
+CH002326,Jharkhand,East,25–34,78,Core
+CH002327,Assam,Northeast,45–54,38,Core
+CH002328,Meghalaya,Northeast,35–44,50,Core
+CH002329,Bihar,East,55–64,75,Premium
+CH002330,Odisha,East,45–54,23,Core
+CH002331,Manipur,Northeast,55–64,96,Established
+CH002332,Arunachal Pradesh,Northeast,18–24,17,Established
+CH002333,Haryana,North,25–34,63,Core
+CH002334,Uttarakhand,North,35–44,90,Core
+CH002335,Kerala,South,45–54,224,Premium
+CH002336,Sikkim,Northeast,35–44,22,Core
+CH002337,Telangana,South,25–34,92,Established
+CH002338,Maharashtra,West,35–44,71,Established
+CH002339,Arunachal Pradesh,Northeast,25–34,16,Core
+CH002340,Uttarakhand,North,35–44,202,Premium
+CH002341,Sikkim,Northeast,25–34,33,Premium
+CH002342,Haryana,North,25–34,82,Core
+CH002343,West Bengal,East,35–44,155,Premium
+CH002344,Tripura,Northeast,55–64,198,Core
+CH002345,Bihar,East,25–34,46,New
+CH002346,Odisha,East,45–54,54,Established
+CH002347,Rajasthan,North,45–54,88,Established
+CH002348,Uttar Pradesh,North,55–64,123,New
+CH002349,Kerala,South,65+,81,New
+CH002350,Odisha,East,65+,129,Premium
+CH002351,Uttarakhand,North,18–24,49,Established
+CH002352,Mizoram,Northeast,45–54,26,Established
+CH002353,Telangana,South,45–54,19,Established
+CH002354,Arunachal Pradesh,Northeast,55–64,138,Core
+CH002355,Madhya Pradesh,Central,25–34,154,Established
+CH002356,Bihar,East,65+,60,Premium
+CH002357,Maharashtra,West,18–24,73,New
+CH002358,Andhra Pradesh,South,35–44,35,Premium
+CH002359,Chhattisgarh,Central,45–54,64,Established
+CH002360,Uttarakhand,North,65+,163,Established
+CH002361,Jharkhand,East,25–34,41,Core
+CH002362,Mizoram,Northeast,55–64,21,Established
+CH002363,Rajasthan,North,35–44,51,Established
+CH002364,Uttar Pradesh,North,55–64,169,Core
+CH002365,Arunachal Pradesh,Northeast,55–64,110,Core
+CH002366,West Bengal,East,55–64,128,Core
+CH002367,Jharkhand,East,45–54,8,Established
+CH002368,West Bengal,East,35–44,56,Established
+CH002369,Himachal Pradesh,North,65+,2,New
+CH002370,Odisha,East,35–44,69,Core
+CH002371,Meghalaya,Northeast,25–34,41,Established
+CH002372,Uttar Pradesh,North,18–24,218,Premium
+CH002373,Goa,West,35–44,94,Core
+CH002374,Punjab,North,35–44,64,Established
+CH002375,Uttar Pradesh,North,25–34,78,Established
+CH002376,Maharashtra,West,65+,81,Established
+CH002377,Karnataka,South,35–44,100,Established
+CH002378,Punjab,North,45–54,140,Established
+CH002379,Odisha,East,25–34,120,Core
+CH002380,Tamil Nadu,South,35–44,74,Core
+CH002381,Chhattisgarh,Central,55–64,71,Core
+CH002382,Manipur,Northeast,65+,68,Established
+CH002383,Himachal Pradesh,North,35–44,88,Core
+CH002384,Himachal Pradesh,North,45–54,43,Established
+CH002385,Goa,West,35–44,89,Premium
+CH002386,Haryana,North,18–24,166,Premium
+CH002387,Tamil Nadu,South,35–44,73,New
+CH002388,Rajasthan,North,18–24,73,Premium
+CH002389,Madhya Pradesh,Central,45–54,137,Premium
+CH002390,Tamil Nadu,South,35–44,158,Established
+CH002391,Meghalaya,Northeast,65+,158,New
+CH002392,Tamil Nadu,South,55–64,50,Established
+CH002393,Kerala,South,35–44,50,New
+CH002394,Meghalaya,Northeast,55–64,81,New
+CH002395,Bihar,East,55–64,55,New
+CH002396,Telangana,South,25–34,82,New
+CH002397,Sikkim,Northeast,25–34,123,New
+CH002398,Bihar,East,45–54,135,Core
+CH002399,Andhra Pradesh,South,55–64,102,Core
+CH002400,Tripura,Northeast,35–44,36,Established
+CH002401,Uttar Pradesh,North,45–54,67,Core
+CH002402,Meghalaya,Northeast,25–34,45,Premium
+CH002403,West Bengal,East,55–64,56,Core
+CH002404,Tripura,Northeast,35–44,183,Established
+CH002405,Assam,Northeast,35–44,80,Core
+CH002406,Manipur,Northeast,35–44,84,Core
+CH002407,Tamil Nadu,South,45–54,72,Core
+CH002408,Nagaland,Northeast,55–64,48,Premium
+CH002409,Uttar Pradesh,North,18–24,82,Core
+CH002410,West Bengal,East,35–44,55,Core
+CH002411,Manipur,Northeast,18–24,38,Premium
+CH002412,West Bengal,East,65+,87,Established
+CH002413,Maharashtra,West,45–54,82,Core
+CH002414,Assam,Northeast,35–44,210,Core
+CH002415,Uttar Pradesh,North,25–34,33,Established
+CH002416,Goa,West,25–34,158,Established
+CH002417,Gujarat,West,18–24,108,Core
+CH002418,Sikkim,Northeast,45–54,135,New
+CH002419,Uttar Pradesh,North,55–64,34,Core
+CH002420,Tamil Nadu,South,55–64,57,Core
+CH002421,Maharashtra,West,55–64,105,Core
+CH002422,West Bengal,East,35–44,121,Core
+CH002423,Mizoram,Northeast,35–44,117,Core
+CH002424,Gujarat,West,65+,128,New
+CH002425,Sikkim,Northeast,35–44,65,Core
+CH002426,Meghalaya,Northeast,35–44,41,New
+CH002427,Odisha,East,65+,82,Premium
+CH002428,Gujarat,West,45–54,35,Core
+CH002429,Meghalaya,Northeast,35–44,225,Established
+CH002430,Kerala,South,55–64,68,New
+CH002431,West Bengal,East,35–44,127,Premium
+CH002432,Haryana,North,35–44,199,Established
+CH002433,Haryana,North,45–54,86,New
+CH002434,Tripura,Northeast,18–24,83,New
+CH002435,Arunachal Pradesh,Northeast,35–44,70,New
+CH002436,Tripura,Northeast,35–44,41,Core
+CH002437,Arunachal Pradesh,Northeast,18–24,24,Established
+CH002438,Goa,West,55–64,65,Established
+CH002439,Goa,West,45–54,63,Established
+CH002440,Madhya Pradesh,Central,35–44,58,Established
+CH002441,Jharkhand,East,65+,27,Premium
+CH002442,Karnataka,South,25–34,38,Core
+CH002443,Assam,Northeast,25–34,120,Established
+CH002444,Bihar,East,18–24,110,Established
+CH002445,Chhattisgarh,Central,25–34,30,Premium
+CH002446,Karnataka,South,25–34,39,Core
+CH002447,Arunachal Pradesh,Northeast,45–54,75,Established
+CH002448,Tripura,Northeast,25–34,11,New
+CH002449,Kerala,South,25–34,56,Core
+CH002450,Uttarakhand,North,18–24,37,Established
+CH002451,Chhattisgarh,Central,55–64,49,Core
+CH002452,Manipur,Northeast,35–44,69,Core
+CH002453,Rajasthan,North,35–44,53,Premium
+CH002454,Goa,West,55–64,95,Premium
+CH002455,Bihar,East,35–44,35,Core
+CH002456,Meghalaya,Northeast,35–44,84,Core
+CH002457,Punjab,North,35–44,29,Premium
+CH002458,Nagaland,Northeast,25–34,148,Established
+CH002459,Chhattisgarh,Central,25–34,39,Established
+CH002460,Madhya Pradesh,Central,18–24,185,Core
+CH002461,Himachal Pradesh,North,25–34,53,Established
+CH002462,Goa,West,35–44,122,Core
+CH002463,Bihar,East,25–34,97,Premium
+CH002464,Haryana,North,25–34,127,New
+CH002465,Maharashtra,West,18–24,92,Established
+CH002466,Goa,West,25–34,190,Premium
+CH002467,Manipur,Northeast,35–44,181,Premium
+CH002468,Himachal Pradesh,North,65+,86,Core
+CH002469,Andhra Pradesh,South,18–24,80,Core
+CH002470,Karnataka,South,35–44,82,Established
+CH002471,Rajasthan,North,25–34,52,Core
+CH002472,Madhya Pradesh,Central,35–44,93,Established
+CH002473,Tamil Nadu,South,25–34,137,Core
+CH002474,Haryana,North,18–24,170,Premium
+CH002475,Haryana,North,45–54,76,New
+CH002476,Arunachal Pradesh,Northeast,25–34,146,Core
+CH002477,West Bengal,East,55–64,118,New
+CH002478,Haryana,North,35–44,59,New
+CH002479,Punjab,North,18–24,70,Core
+CH002480,Madhya Pradesh,Central,35–44,116,Established
+CH002481,Uttarakhand,North,65+,99,Core
+CH002482,Mizoram,Northeast,35–44,116,Established
+CH002483,Himachal Pradesh,North,55–64,62,Established
+CH002484,Maharashtra,West,55–64,61,Core
+CH002485,Andhra Pradesh,South,65+,163,Core
+CH002486,Bihar,East,55–64,22,Core
+CH002487,Meghalaya,Northeast,65+,59,Established
+CH002488,Arunachal Pradesh,Northeast,45–54,26,Established
+CH002489,Telangana,South,35–44,83,Premium
+CH002490,Karnataka,South,25–34,87,Established
+CH002491,Uttar Pradesh,North,35–44,162,Established
+CH002492,Bihar,East,35–44,180,New
+CH002493,Haryana,North,55–64,14,Established
+CH002494,Maharashtra,West,35–44,36,Core
+CH002495,Tripura,Northeast,35–44,87,New
+CH002496,Maharashtra,West,45–54,69,Established
+CH002497,Arunachal Pradesh,Northeast,55–64,62,Established
+CH002498,Tamil Nadu,South,35–44,50,Core
+CH002499,Chhattisgarh,Central,25–34,64,Premium
+CH002500,Karnataka,South,55–64,97,Established
+CH002501,Mizoram,Northeast,55–64,89,Premium
+CH002502,Tripura,Northeast,65+,66,Core
+CH002503,Goa,West,25–34,93,Core
+CH002504,West Bengal,East,35–44,84,Established
+CH002505,Goa,West,55–64,170,Established
+CH002506,Nagaland,Northeast,35–44,78,New
+CH002507,Jharkhand,East,35–44,93,Established
+CH002508,Tripura,Northeast,18–24,16,Core
+CH002509,Bihar,East,25–34,53,Premium
+CH002510,West Bengal,East,25–34,70,Core
+CH002511,Himachal Pradesh,North,45–54,58,Established
+CH002512,Rajasthan,North,25–34,166,Core
+CH002513,Sikkim,Northeast,65+,94,New
+CH002514,Meghalaya,Northeast,45–54,185,Established
+CH002515,Bihar,East,55–64,156,Established
+CH002516,Karnataka,South,55–64,81,Established
+CH002517,Telangana,South,35–44,130,Premium
+CH002518,Gujarat,West,65+,30,Established
+CH002519,Kerala,South,55–64,36,Core
+CH002520,Goa,West,65+,32,Core
+CH002521,Odisha,East,55–64,61,Core
+CH002522,Manipur,Northeast,18–24,139,Core
+CH002523,Uttarakhand,North,25–34,41,Core
+CH002524,Andhra Pradesh,South,35–44,138,Core
+CH002525,Nagaland,Northeast,35–44,61,Premium
+CH002526,Nagaland,Northeast,55–64,126,Established
+CH002527,Karnataka,South,25–34,76,Core
+CH002528,Gujarat,West,35–44,55,Established
+CH002529,Karnataka,South,45–54,76,Premium
+CH002530,Madhya Pradesh,Central,45–54,123,Established
+CH002531,Assam,Northeast,65+,23,Premium
+CH002532,Tripura,Northeast,65+,80,Established
+CH002533,Assam,Northeast,35–44,39,Established
+CH002534,Arunachal Pradesh,Northeast,35–44,29,Core
+CH002535,Punjab,North,25–34,50,Established
+CH002536,Himachal Pradesh,North,45–54,96,Established
+CH002537,Assam,Northeast,25–34,27,Established
+CH002538,Madhya Pradesh,Central,25–34,112,New
+CH002539,Arunachal Pradesh,Northeast,25–34,64,Core
+CH002540,West Bengal,East,18–24,158,Established
+CH002541,Tamil Nadu,South,25–34,30,Core
+CH002542,Sikkim,Northeast,45–54,159,Core
+CH002543,Mizoram,Northeast,35–44,66,Core
+CH002544,Madhya Pradesh,Central,35–44,57,Established
+CH002545,Assam,Northeast,25–34,86,New
+CH002546,Karnataka,South,45–54,99,Core
+CH002547,Telangana,South,35–44,189,Core
+CH002548,Rajasthan,North,35–44,64,New
+CH002549,West Bengal,East,45–54,46,Established
+CH002550,Rajasthan,North,45–54,25,Core
+CH002551,Chhattisgarh,Central,55–64,95,Core
+CH002552,Telangana,South,25–34,37,Core
+CH002553,Mizoram,Northeast,18–24,65,Established
+CH002554,West Bengal,East,25–34,53,New
+CH002555,Himachal Pradesh,North,35–44,84,Established
+CH002556,Goa,West,65+,118,New
+CH002557,Assam,Northeast,25–34,149,Established
+CH002558,Sikkim,Northeast,45–54,118,New
+CH002559,Meghalaya,Northeast,35–44,69,Established
+CH002560,Telangana,South,45–54,35,Established
+CH002561,Rajasthan,North,65+,17,Established
+CH002562,Madhya Pradesh,Central,65+,191,New
+CH002563,Tripura,Northeast,25–34,34,Established
+CH002564,Rajasthan,North,55–64,115,Established
+CH002565,Kerala,South,35–44,62,Established
+CH002566,Haryana,North,25–34,240,Established
+CH002567,Chhattisgarh,Central,65+,75,Established
+CH002568,Uttar Pradesh,North,45–54,64,Core
+CH002569,Karnataka,South,45–54,50,Core
+CH002570,Nagaland,Northeast,18–24,113,New
+CH002571,Andhra Pradesh,South,25–34,63,Core
+CH002572,Tamil Nadu,South,45–54,122,Premium
+CH002573,West Bengal,East,35–44,52,Core
+CH002574,Gujarat,West,35–44,96,Established
+CH002575,Uttarakhand,North,65+,183,Established
+CH002576,Tamil Nadu,South,45–54,180,Established
+CH002577,Bihar,East,55–64,41,Core
+CH002578,Chhattisgarh,Central,45–54,91,Premium
+CH002579,Himachal Pradesh,North,25–34,68,Core
+CH002580,Uttarakhand,North,55–64,92,Established
+CH002581,Haryana,North,45–54,90,Premium
+CH002582,Uttar Pradesh,North,55–64,94,Core
+CH002583,Himachal Pradesh,North,55–64,55,Established
+CH002584,Arunachal Pradesh,Northeast,18–24,154,Premium
+CH002585,Odisha,East,18–24,90,Established
+CH002586,Nagaland,Northeast,65+,58,Core
+CH002587,Rajasthan,North,45–54,48,Established
+CH002588,Gujarat,West,35–44,83,New
+CH002589,West Bengal,East,35–44,103,Established
+CH002590,Mizoram,Northeast,45–54,120,Premium
+CH002591,Gujarat,West,18–24,77,Established
+CH002592,Goa,West,25–34,83,Established
+CH002593,Jharkhand,East,45–54,24,Established
+CH002594,Andhra Pradesh,South,65+,82,Core
+CH002595,Himachal Pradesh,North,25–34,111,Premium
+CH002596,Goa,West,35–44,72,Premium
+CH002597,Telangana,South,45–54,62,Core
+CH002598,Arunachal Pradesh,Northeast,25–34,38,Core
+CH002599,Odisha,East,65+,79,Established
+CH002600,Manipur,Northeast,25–34,158,New
+CH002601,Andhra Pradesh,South,45–54,195,Core
+CH002602,Nagaland,Northeast,25–34,87,Core
+CH002603,Madhya Pradesh,Central,65+,104,Established
+CH002604,Mizoram,Northeast,18–24,49,Core
+CH002605,Madhya Pradesh,Central,25–34,95,Established
+CH002606,Jharkhand,East,25–34,42,Established
+CH002607,Telangana,South,18–24,65,Core
+CH002608,Jharkhand,East,35–44,67,Established
+CH002609,Haryana,North,25–34,25,Established
+CH002610,Gujarat,West,35–44,149,Core
+CH002611,Karnataka,South,25–34,109,Core
+CH002612,Telangana,South,45–54,70,Premium
+CH002613,Telangana,South,45–54,58,Established
+CH002614,Arunachal Pradesh,Northeast,25–34,77,Core
+CH002615,Nagaland,Northeast,35–44,65,Core
+CH002616,Odisha,East,35–44,177,Premium
+CH002617,Uttarakhand,North,35–44,155,Established
+CH002618,Meghalaya,Northeast,55–64,41,New
+CH002619,Nagaland,Northeast,35–44,37,Core
+CH002620,Tamil Nadu,South,25–34,58,Established
+CH002621,Nagaland,Northeast,55–64,68,Established
+CH002622,Bihar,East,35–44,83,Established
+CH002623,Tamil Nadu,South,25–34,84,New
+CH002624,Mizoram,Northeast,55–64,57,Established
+CH002625,Uttarakhand,North,25–34,80,Core
+CH002626,Tamil Nadu,South,55–64,45,Core
+CH002627,Bihar,East,55–64,158,Core
+CH002628,Haryana,North,25–34,142,Established
+CH002629,Maharashtra,West,18–24,111,Established
+CH002630,Uttar Pradesh,North,45–54,25,Core
+CH002631,Uttar Pradesh,North,35–44,119,Core
+CH002632,Punjab,North,35–44,44,Established
+CH002633,Andhra Pradesh,South,55–64,110,Core
+CH002634,Arunachal Pradesh,Northeast,45–54,97,Established
+CH002635,Haryana,North,65+,120,Core
+CH002636,Mizoram,Northeast,35–44,134,Core
+CH002637,Meghalaya,Northeast,35–44,91,Core
+CH002638,Punjab,North,35–44,115,Established
+CH002639,Nagaland,Northeast,45–54,96,Core
+CH002640,Meghalaya,Northeast,18–24,38,Established
+CH002641,Tripura,Northeast,25–34,63,Established
+CH002642,Karnataka,South,25–34,102,Core
+CH002643,Karnataka,South,45–54,36,Core
+CH002644,Himachal Pradesh,North,25–34,63,Core
+CH002645,Kerala,South,45–54,9,Core
+CH002646,Uttarakhand,North,45–54,102,Established
+CH002647,Meghalaya,Northeast,18–24,62,Core
+CH002648,Uttarakhand,North,35–44,96,New
+CH002649,Tamil Nadu,South,35–44,80,New
+CH002650,Mizoram,Northeast,35–44,78,Established
+CH002651,Meghalaya,Northeast,25–34,93,Premium
+CH002652,Jharkhand,East,45–54,68,Core
+CH002653,Rajasthan,North,25–34,80,Established
+CH002654,Haryana,North,45–54,28,Premium
+CH002655,Manipur,Northeast,45–54,64,Established
+CH002656,Telangana,South,25–34,33,Core
+CH002657,Arunachal Pradesh,Northeast,55–64,70,Established
+CH002658,Haryana,North,25–34,77,Core
+CH002659,Madhya Pradesh,Central,25–34,64,Established
+CH002660,Punjab,North,45–54,95,New
+CH002661,Andhra Pradesh,South,55–64,95,Premium
+CH002662,Manipur,Northeast,45–54,58,Established
+CH002663,Arunachal Pradesh,Northeast,55–64,77,Core
+CH002664,Maharashtra,West,45–54,57,Established
+CH002665,Odisha,East,25–34,88,Core
+CH002666,Madhya Pradesh,Central,18–24,19,Established
+CH002667,Mizoram,Northeast,45–54,77,Established
+CH002668,Gujarat,West,25–34,92,Established
+CH002669,Karnataka,South,45–54,68,Core
+CH002670,Uttar Pradesh,North,55–64,31,Established
+CH002671,West Bengal,East,35–44,58,Core
+CH002672,Jharkhand,East,35–44,90,Core
+CH002673,Tamil Nadu,South,55–64,43,Established
+CH002674,Meghalaya,Northeast,65+,86,New
+CH002675,Bihar,East,65+,63,Established
+CH002676,Odisha,East,65+,57,New
+CH002677,Himachal Pradesh,North,18–24,109,Established
+CH002678,Mizoram,Northeast,18–24,73,Established
+CH002679,Mizoram,Northeast,25–34,124,Core
+CH002680,Uttarakhand,North,55–64,147,Premium
+CH002681,Tamil Nadu,South,55–64,62,Established
+CH002682,Goa,West,35–44,119,Core
+CH002683,Madhya Pradesh,Central,45–54,36,Established
+CH002684,Telangana,South,45–54,79,Established
+CH002685,Goa,West,55–64,44,Established
+CH002686,Uttarakhand,North,65+,70,New
+CH002687,Chhattisgarh,Central,35–44,87,Core
+CH002688,Goa,West,65+,38,Established
+CH002689,Karnataka,South,45–54,107,Established
+CH002690,Jharkhand,East,18–24,150,Premium
+CH002691,Rajasthan,North,35–44,20,Core
+CH002692,Maharashtra,West,35–44,18,Core
+CH002693,Meghalaya,Northeast,65+,78,New
+CH002694,Manipur,Northeast,25–34,117,Core
+CH002695,Himachal Pradesh,North,55–64,31,Core
+CH002696,Tamil Nadu,South,25–34,22,Core
+CH002697,Tripura,Northeast,45–54,109,Premium
+CH002698,Jharkhand,East,25–34,74,Core
+CH002699,Uttarakhand,North,45–54,64,Core
+CH002700,Assam,Northeast,18–24,116,Established
+CH002701,Uttar Pradesh,North,25–34,112,Established
+CH002702,Andhra Pradesh,South,35–44,133,Established
+CH002703,Karnataka,South,65+,90,Core
+CH002704,Chhattisgarh,Central,55–64,58,Core
+CH002705,Madhya Pradesh,Central,55–64,65,Core
+CH002706,Andhra Pradesh,South,45–54,163,Core
+CH002707,Madhya Pradesh,Central,25–34,67,Core
+CH002708,Assam,Northeast,45–54,102,Core
+CH002709,Chhattisgarh,Central,35–44,108,New
+CH002710,Punjab,North,35–44,28,Established
+CH002711,Rajasthan,North,45–54,65,New
+CH002712,Assam,Northeast,25–34,82,Established
+CH002713,Madhya Pradesh,Central,35–44,35,Established
+CH002714,Haryana,North,25–34,69,Established
+CH002715,Chhattisgarh,Central,35–44,109,New
+CH002716,Arunachal Pradesh,Northeast,25–34,55,Core
+CH002717,Goa,West,35–44,102,Established
+CH002718,Karnataka,South,35–44,105,Established
+CH002719,Punjab,North,25–34,202,Established
+CH002720,Goa,West,35–44,213,Premium
+CH002721,Uttarakhand,North,35–44,109,Core
+CH002722,Meghalaya,Northeast,65+,60,New
+CH002723,Goa,West,45–54,30,Core
+CH002724,West Bengal,East,25–34,146,New
+CH002725,Mizoram,Northeast,35–44,31,Core
+CH002726,Karnataka,South,55–64,105,Core
+CH002727,Karnataka,South,65+,89,Established
+CH002728,West Bengal,East,25–34,88,Premium
+CH002729,Sikkim,Northeast,45–54,42,Core
+CH002730,Rajasthan,North,45–54,144,Core
+CH002731,Tripura,Northeast,35–44,172,Core
+CH002732,Tamil Nadu,South,55–64,48,Core
+CH002733,Arunachal Pradesh,Northeast,18–24,116,Core
+CH002734,Uttarakhand,North,18–24,57,New
+CH002735,Manipur,Northeast,35–44,42,New
+CH002736,Tamil Nadu,South,45–54,103,New
+CH002737,Mizoram,Northeast,25–34,59,Premium
+CH002738,Andhra Pradesh,South,45–54,34,Core
+CH002739,Himachal Pradesh,North,25–34,44,Core
+CH002740,Uttarakhand,North,55–64,122,Core
+CH002741,Telangana,South,25–34,115,Premium
+CH002742,Himachal Pradesh,North,65+,137,Established
+CH002743,Goa,West,18–24,59,New
+CH002744,Nagaland,Northeast,18–24,128,Established
+CH002745,Tamil Nadu,South,35–44,37,Premium
+CH002746,Uttar Pradesh,North,35–44,93,Core
+CH002747,Sikkim,Northeast,25–34,70,Core
+CH002748,Rajasthan,North,45–54,59,Core
+CH002749,Nagaland,Northeast,65+,12,Core
+CH002750,Maharashtra,West,35–44,61,New
+CH002751,Sikkim,Northeast,18–24,54,Established
+CH002752,Himachal Pradesh,North,35–44,229,Established
+CH002753,Uttar Pradesh,North,25–34,57,New
+CH002754,Mizoram,Northeast,25–34,71,Established
+CH002755,Kerala,South,55–64,122,Established
+CH002756,Odisha,East,25–34,44,Premium
+CH002757,Andhra Pradesh,South,35–44,45,Established
+CH002758,Sikkim,Northeast,35–44,61,Established
+CH002759,Uttarakhand,North,45–54,24,Core
+CH002760,Arunachal Pradesh,Northeast,25–34,70,Core
+CH002761,Karnataka,South,55–64,20,Established
+CH002762,Uttar Pradesh,North,18–24,101,Core
+CH002763,Telangana,South,55–64,41,Core
+CH002764,Jharkhand,East,25–34,99,Established
+CH002765,Uttar Pradesh,North,55–64,71,Established
+CH002766,Himachal Pradesh,North,55–64,63,Core
+CH002767,Sikkim,Northeast,18–24,65,Established
+CH002768,Haryana,North,45–54,96,Core
+CH002769,Bihar,East,25–34,159,Core
+CH002770,West Bengal,East,45–54,95,Established
+CH002771,Haryana,North,25–34,103,Established
+CH002772,Himachal Pradesh,North,55–64,152,Established
+CH002773,Uttar Pradesh,North,65+,18,New
+CH002774,Kerala,South,55–64,197,Established
+CH002775,Karnataka,South,35–44,85,New
+CH002776,Haryana,North,55–64,121,Established
+CH002777,Manipur,Northeast,18–24,150,Core
+CH002778,West Bengal,East,35–44,48,Established
+CH002779,West Bengal,East,35–44,13,Core
+CH002780,West Bengal,East,65+,45,Core
+CH002781,Assam,Northeast,25–34,100,Core
+CH002782,Himachal Pradesh,North,55–64,162,Core
+CH002783,Uttarakhand,North,35–44,90,New
+CH002784,Andhra Pradesh,South,45–54,88,Core
+CH002785,Manipur,Northeast,18–24,95,Established
+CH002786,Gujarat,West,55–64,9,Core
+CH002787,Bihar,East,45–54,125,Established
+CH002788,Kerala,South,45–54,96,Established
+CH002789,Nagaland,Northeast,65+,69,Core
+CH002790,Telangana,South,35–44,54,Core
+CH002791,Chhattisgarh,Central,35–44,76,Core
+CH002792,Mizoram,Northeast,55–64,89,Established
+CH002793,Jharkhand,East,55–64,109,Premium
+CH002794,Tripura,Northeast,18–24,36,Established
+CH002795,Mizoram,Northeast,25–34,74,Premium
+CH002796,Haryana,North,45–54,125,Core
+CH002797,Rajasthan,North,65+,147,Core
+CH002798,Andhra Pradesh,South,65+,48,Core
+CH002799,Bihar,East,35–44,54,Core
+CH002800,Haryana,North,35–44,32,Established
+CH002801,Himachal Pradesh,North,35–44,94,Core
+CH002802,Gujarat,West,25–34,240,Core
+CH002803,Rajasthan,North,55–64,184,Premium
+CH002804,Maharashtra,West,65+,39,Established
+CH002805,Telangana,South,45–54,96,New
+CH002806,Karnataka,South,25–34,37,Established
+CH002807,Andhra Pradesh,South,35–44,93,Premium
+CH002808,Chhattisgarh,Central,55–64,38,Established
+CH002809,Mizoram,Northeast,18–24,61,Established
+CH002810,Uttar Pradesh,North,25–34,66,Core
+CH002811,Jharkhand,East,35–44,37,Established
+CH002812,Odisha,East,18–24,88,Premium
+CH002813,Jharkhand,East,25–34,40,Premium
+CH002814,Meghalaya,Northeast,18–24,157,Established
+CH002815,Tripura,Northeast,25–34,41,Established
+CH002816,Rajasthan,North,55–64,64,Core
+CH002817,Arunachal Pradesh,Northeast,35–44,66,Established
+CH002818,Mizoram,Northeast,35–44,8,Established
+CH002819,Nagaland,Northeast,25–34,220,Core
+CH002820,Haryana,North,35–44,164,Core
+CH002821,Uttarakhand,North,35–44,32,Established
+CH002822,Uttarakhand,North,35–44,164,Core
+CH002823,Tamil Nadu,South,35–44,56,Core
+CH002824,Jharkhand,East,55–64,125,Established
+CH002825,Manipur,Northeast,25–34,100,Established
+CH002826,Assam,Northeast,65+,38,Core
+CH002827,Rajasthan,North,45–54,86,Established
+CH002828,Madhya Pradesh,Central,18–24,33,Established
+CH002829,Karnataka,South,35–44,42,Premium
+CH002830,Assam,Northeast,25–34,88,Core
+CH002831,Meghalaya,Northeast,35–44,36,Core
+CH002832,Chhattisgarh,Central,45–54,24,Established
+CH002833,Nagaland,Northeast,45–54,192,New
+CH002834,Goa,West,45–54,16,Established
+CH002835,Gujarat,West,55–64,13,Premium
+CH002836,Rajasthan,North,55–64,63,Core
+CH002837,Tripura,Northeast,45–54,71,Established
+CH002838,Tamil Nadu,South,25–34,73,Core
+CH002839,Haryana,North,55–64,55,Established
+CH002840,Manipur,Northeast,25–34,67,Established
+CH002841,Arunachal Pradesh,Northeast,25–34,192,Established
+CH002842,Chhattisgarh,Central,35–44,23,Core
+CH002843,Punjab,North,25–34,88,Core
+CH002844,Haryana,North,25–34,136,Premium
+CH002845,Telangana,South,45–54,58,Established
+CH002846,Madhya Pradesh,Central,45–54,60,Core
+CH002847,Himachal Pradesh,North,18–24,130,Established
+CH002848,Bihar,East,35–44,95,Core
+CH002849,Nagaland,Northeast,45–54,34,Established
+CH002850,Meghalaya,Northeast,55–64,43,Premium
+CH002851,Assam,Northeast,25–34,98,Established
+CH002852,Manipur,Northeast,25–34,87,Established
+CH002853,Kerala,South,35–44,20,Established
+CH002854,Meghalaya,Northeast,18–24,69,Established
+CH002855,Himachal Pradesh,North,45–54,33,Premium
+CH002856,Manipur,Northeast,35–44,111,Core
+CH002857,Himachal Pradesh,North,45–54,51,Established
+CH002858,Chhattisgarh,Central,65+,111,Established
+CH002859,Arunachal Pradesh,Northeast,35–44,31,Core
+CH002860,Punjab,North,55–64,185,Established
+CH002861,Andhra Pradesh,South,65+,84,Core
+CH002862,Punjab,North,35–44,111,Established
+CH002863,Bihar,East,35–44,82,Core
+CH002864,Assam,Northeast,25–34,92,Premium
+CH002865,Arunachal Pradesh,Northeast,45–54,73,Core
+CH002866,Bihar,East,45–54,48,Established
+CH002867,Haryana,North,25–34,54,Core
+CH002868,Assam,Northeast,18–24,147,Established
+CH002869,Odisha,East,25–34,233,Established
+CH002870,Goa,West,35–44,80,Established
+CH002871,Andhra Pradesh,South,35–44,53,Premium
+CH002872,Maharashtra,West,45–54,66,Established
+CH002873,Maharashtra,West,45–54,65,Core
+CH002874,Gujarat,West,35–44,123,Core
+CH002875,Assam,Northeast,35–44,79,Established
+CH002876,Goa,West,55–64,24,Core
+CH002877,Telangana,South,25–34,75,New
+CH002878,Telangana,South,25–34,67,New
+CH002879,Arunachal Pradesh,Northeast,55–64,28,New
+CH002880,Nagaland,Northeast,45–54,76,Established
+CH002881,Odisha,East,55–64,72,Established
+CH002882,Kerala,South,45–54,50,Core
+CH002883,Uttar Pradesh,North,65+,52,Established
+CH002884,Sikkim,Northeast,65+,67,New
+CH002885,Telangana,South,18–24,41,Premium
+CH002886,Chhattisgarh,Central,65+,124,Established
+CH002887,Goa,West,65+,37,Core
+CH002888,Mizoram,Northeast,18–24,48,Core
+CH002889,Tripura,Northeast,45–54,68,Core
+CH002890,Jharkhand,East,25–34,210,Established
+CH002891,Chhattisgarh,Central,65+,111,Established
+CH002892,West Bengal,East,18–24,113,Established
+CH002893,Karnataka,South,55–64,78,New
+CH002894,Punjab,North,35–44,58,Established
+CH002895,Himachal Pradesh,North,45–54,22,Established
+CH002896,Karnataka,South,45–54,62,Core
+CH002897,Gujarat,West,45–54,129,Established
+CH002898,Meghalaya,Northeast,35–44,73,Core
+CH002899,West Bengal,East,35–44,70,Core
+CH002900,Uttar Pradesh,North,45–54,33,Established
+CH002901,Odisha,East,55–64,42,Established
+CH002902,Arunachal Pradesh,Northeast,45–54,141,New
+CH002903,Gujarat,West,35–44,169,Core
+CH002904,Tripura,Northeast,65+,102,Core
+CH002905,Manipur,Northeast,35–44,46,Premium
+CH002906,Tripura,Northeast,55–64,126,Core
+CH002907,Tripura,Northeast,55–64,48,Core
+CH002908,Karnataka,South,45–54,39,Established
+CH002909,Kerala,South,18–24,41,Core
+CH002910,Punjab,North,65+,7,Core
+CH002911,Goa,West,35–44,61,Established
+CH002912,Andhra Pradesh,South,45–54,140,Established
+CH002913,Karnataka,South,45–54,33,Core
+CH002914,Odisha,East,25–34,151,Core
+CH002915,Punjab,North,35–44,68,Core
+CH002916,Maharashtra,West,35–44,93,Core
+CH002917,Punjab,North,55–64,35,Established
+CH002918,Gujarat,West,35–44,49,Core
+CH002919,Kerala,South,45–54,150,Premium
+CH002920,Karnataka,South,55–64,46,Established
+CH002921,Rajasthan,North,45–54,107,Core
+CH002922,West Bengal,East,25–34,177,Established
+CH002923,Gujarat,West,35–44,31,Premium
+CH002924,Odisha,East,45–54,70,Established
+CH002925,Odisha,East,25–34,101,Premium
+CH002926,Gujarat,West,55–64,36,Established
+CH002927,Uttarakhand,North,55–64,70,Established
+CH002928,Chhattisgarh,Central,65+,32,Established
+CH002929,Rajasthan,North,35–44,10,Established
+CH002930,Sikkim,Northeast,65+,84,Premium
+CH002931,Goa,West,35–44,28,Established
+CH002932,Manipur,Northeast,55–64,46,Established
+CH002933,Jharkhand,East,35–44,65,Established
+CH002934,Gujarat,West,65+,38,Core
+CH002935,West Bengal,East,45–54,61,Core
+CH002936,Uttar Pradesh,North,25–34,73,Established
+CH002937,Jharkhand,East,55–64,26,Core
+CH002938,Manipur,Northeast,35–44,66,Core
+CH002939,Punjab,North,35–44,99,Established
+CH002940,Mizoram,Northeast,55–64,60,Core
+CH002941,Arunachal Pradesh,Northeast,35–44,20,Established
+CH002942,Chhattisgarh,Central,35–44,88,New
+CH002943,Tamil Nadu,South,55–64,38,Premium
+CH002944,Punjab,North,35–44,45,Established
+CH002945,Odisha,East,45–54,41,Established
+CH002946,West Bengal,East,45–54,32,Established
+CH002947,Chhattisgarh,Central,18–24,63,Established
+CH002948,Uttar Pradesh,North,65+,47,New
+CH002949,Himachal Pradesh,North,45–54,40,New
+CH002950,Karnataka,South,45–54,117,Premium
+CH002951,Sikkim,Northeast,55–64,122,Core
+CH002952,Odisha,East,35–44,197,Established
+CH002953,Odisha,East,18–24,37,New
+CH002954,Maharashtra,West,35–44,48,Premium
+CH002955,Gujarat,West,18–24,114,Established
+CH002956,Gujarat,West,45–54,216,Established
+CH002957,Chhattisgarh,Central,35–44,43,Core
+CH002958,Arunachal Pradesh,Northeast,18–24,170,Established
+CH002959,Telangana,South,55–64,56,Established
+CH002960,Sikkim,Northeast,55–64,38,Established
+CH002961,Assam,Northeast,35–44,38,Established
+CH002962,Tripura,Northeast,18–24,39,Core
+CH002963,Assam,Northeast,45–54,99,Core
+CH002964,Haryana,North,35–44,139,Premium
+CH002965,Odisha,East,55–64,81,Established
+CH002966,Telangana,South,18–24,219,New
+CH002967,Maharashtra,West,55–64,71,Established
+CH002968,Bihar,East,55–64,74,New
+CH002969,Tamil Nadu,South,45–54,103,Premium
+CH002970,Arunachal Pradesh,Northeast,35–44,27,Established
+CH002971,West Bengal,East,25–34,35,Core
+CH002972,Andhra Pradesh,South,35–44,85,Core
+CH002973,Gujarat,West,25–34,37,Core
+CH002974,Tamil Nadu,South,45–54,36,Core
+CH002975,Maharashtra,West,18–24,39,Established
+CH002976,Bihar,East,35–44,108,New
+CH002977,Gujarat,West,18–24,88,Premium
+CH002978,Kerala,South,35–44,52,New
+CH002979,West Bengal,East,18–24,65,Core
+CH002980,Arunachal Pradesh,Northeast,25–34,32,Core
+CH002981,Mizoram,Northeast,45–54,211,Established
+CH002982,Andhra Pradesh,South,45–54,5,Core
+CH002983,Uttarakhand,North,45–54,92,Core
+CH002984,Haryana,North,25–34,59,Premium
+CH002985,Tamil Nadu,South,65+,159,Core
+CH002986,Telangana,South,55–64,154,Core
+CH002987,Maharashtra,West,45–54,24,Core
+CH002988,Meghalaya,Northeast,65+,138,Established
+CH002989,West Bengal,East,35–44,85,Established
+CH002990,Telangana,South,25–34,110,New
+CH002991,Tamil Nadu,South,55–64,144,Established
+CH002992,Madhya Pradesh,Central,55–64,28,Established
+CH002993,Andhra Pradesh,South,45–54,103,Core
+CH002994,Tripura,Northeast,25–34,143,Established
+CH002995,Tamil Nadu,South,18–24,53,New
+CH002996,Karnataka,South,45–54,102,Established
+CH002997,Sikkim,Northeast,35–44,23,Established
+CH002998,Chhattisgarh,Central,55–64,76,Core
+CH002999,Karnataka,South,45–54,38,Established
+CH003000,Bihar,East,25–34,240,Established
+CH003001,Madhya Pradesh,Central,55–64,66,New
+CH003002,Maharashtra,West,25–34,60,Established
+CH003003,Assam,Northeast,65+,61,Established
+CH003004,Madhya Pradesh,Central,45–54,119,Core
+CH003005,Manipur,Northeast,65+,111,Established
+CH003006,Odisha,East,55–64,109,Premium
+CH003007,Goa,West,35–44,132,Premium
+CH003008,Himachal Pradesh,North,35–44,128,Core
+CH003009,Odisha,East,45–54,30,Core
+CH003010,Maharashtra,West,35–44,72,Established
+CH003011,Arunachal Pradesh,Northeast,35–44,46,New
+CH003012,Manipur,Northeast,25–34,63,Core
+CH003013,Andhra Pradesh,South,55–64,53,Premium
+CH003014,West Bengal,East,25–34,70,Established
+CH003015,Assam,Northeast,25–34,58,Established
+CH003016,Rajasthan,North,35–44,97,Established
+CH003017,Punjab,North,55–64,65,Established
+CH003018,Sikkim,Northeast,45–54,194,Core
+CH003019,West Bengal,East,35–44,57,New
+CH003020,Rajasthan,North,25–34,139,Established
+CH003021,Kerala,South,45–54,54,New
+CH003022,Manipur,Northeast,35–44,29,Core
+CH003023,Odisha,East,45–54,108,Established
+CH003024,Uttarakhand,North,35–44,14,Core
+CH003025,Telangana,South,25–34,196,Premium
+CH003026,Goa,West,35–44,94,Core
+CH003027,Arunachal Pradesh,Northeast,55–64,108,Established
+CH003028,Assam,Northeast,25–34,172,Established
+CH003029,Assam,Northeast,35–44,71,Core
+CH003030,Telangana,South,25–34,60,Established
+CH003031,Madhya Pradesh,Central,18–24,88,Premium
+CH003032,Gujarat,West,65+,52,New
+CH003033,Gujarat,West,35–44,104,Premium
+CH003034,Jharkhand,East,25–34,56,Core
+CH003035,Assam,Northeast,65+,164,Established
+CH003036,Kerala,South,35–44,44,Established
+CH003037,West Bengal,East,35–44,111,Core
+CH003038,Meghalaya,Northeast,35–44,125,New
+CH003039,Haryana,North,45–54,77,Established
+CH003040,Odisha,East,55–64,65,Core
+CH003041,Madhya Pradesh,Central,25–34,180,Core
+CH003042,Uttarakhand,North,35–44,38,Established
+CH003043,Jharkhand,East,25–34,167,Core
+CH003044,Odisha,East,55–64,50,New
+CH003045,Haryana,North,35–44,43,Premium
+CH003046,Nagaland,Northeast,35–44,10,New
+CH003047,Kerala,South,25–34,133,Established
+CH003048,Maharashtra,West,35–44,17,Established
+CH003049,Karnataka,South,45–54,166,New
+CH003050,Uttar Pradesh,North,35–44,214,Core
+CH003051,Madhya Pradesh,Central,35–44,40,Core
+CH003052,Uttar Pradesh,North,55–64,46,Core
+CH003053,West Bengal,East,55–64,103,Established
+CH003054,Goa,West,25–34,56,Established
+CH003055,Himachal Pradesh,North,65+,189,Core
+CH003056,Mizoram,Northeast,18–24,109,Premium
+CH003057,Bihar,East,45–54,60,Core
+CH003058,Punjab,North,25–34,178,Core
+CH003059,Andhra Pradesh,South,18–24,121,Core
+CH003060,Himachal Pradesh,North,35–44,105,Established
+CH003061,Odisha,East,65+,161,Established
+CH003062,Uttarakhand,North,25–34,28,Core
+CH003063,Punjab,North,35–44,101,Established
+CH003064,Chhattisgarh,Central,18–24,125,New
+CH003065,Nagaland,Northeast,35–44,22,Established
+CH003066,Bihar,East,35–44,144,New
+CH003067,Bihar,East,35–44,80,Established
+CH003068,Maharashtra,West,25–34,74,Core
+CH003069,Nagaland,Northeast,25–34,110,Core
+CH003070,Uttar Pradesh,North,25–34,87,New
+CH003071,Tamil Nadu,South,18–24,42,Core
+CH003072,Uttarakhand,North,25–34,39,Established
+CH003073,Odisha,East,55–64,76,Core
+CH003074,Rajasthan,North,45–54,131,Premium
+CH003075,Karnataka,South,25–34,115,New
+CH003076,Uttarakhand,North,55–64,134,Core
+CH003077,Himachal Pradesh,North,25–34,25,Established
+CH003078,Meghalaya,Northeast,65+,66,Established
+CH003079,Goa,West,55–64,136,Core
+CH003080,Andhra Pradesh,South,35–44,26,Core
+CH003081,Haryana,North,35–44,55,Established
+CH003082,Madhya Pradesh,Central,45–54,19,Core
+CH003083,Tamil Nadu,South,45–54,184,Core
+CH003084,Arunachal Pradesh,Northeast,25–34,111,New
+CH003085,Madhya Pradesh,Central,25–34,54,Established
+CH003086,Kerala,South,65+,51,Premium
+CH003087,West Bengal,East,35–44,59,Core
+CH003088,Manipur,Northeast,18–24,90,Core
+CH003089,Mizoram,Northeast,25–34,67,Core
+CH003090,Karnataka,South,55–64,88,Premium
+CH003091,Odisha,East,35–44,60,Established
+CH003092,Karnataka,South,25–34,72,Established
+CH003093,Rajasthan,North,65+,48,Core
+CH003094,Uttarakhand,North,35–44,78,New
+CH003095,Nagaland,Northeast,18–24,60,Established
+CH003096,Assam,Northeast,45–54,82,Established
+CH003097,Rajasthan,North,25–34,9,Established
+CH003098,Haryana,North,45–54,101,Established
+CH003099,Rajasthan,North,18–24,69,Core
+CH003100,Himachal Pradesh,North,65+,128,Core
+CH003101,Bihar,East,45–54,99,Core
+CH003102,Madhya Pradesh,Central,25–34,24,Core
+CH003103,Haryana,North,25–34,55,Core
+CH003104,Jharkhand,East,45–54,116,New
+CH003105,Tamil Nadu,South,25–34,66,Core
+CH003106,Odisha,East,35–44,130,Premium
+CH003107,Rajasthan,North,35–44,23,Core
+CH003108,Mizoram,Northeast,25–34,16,Core
+CH003109,Himachal Pradesh,North,55–64,73,New
+CH003110,Andhra Pradesh,South,25–34,117,Established
+CH003111,Maharashtra,West,55–64,89,Core
+CH003112,Goa,West,35–44,113,Core
+CH003113,Madhya Pradesh,Central,35–44,138,Premium
+CH003114,Uttarakhand,North,35–44,58,Established
+CH003115,Mizoram,Northeast,35–44,63,Core
+CH003116,Goa,West,18–24,11,Core
+CH003117,Himachal Pradesh,North,45–54,158,Established
+CH003118,Mizoram,Northeast,65+,102,Core
+CH003119,Andhra Pradesh,South,25–34,124,Established
+CH003120,Tamil Nadu,South,55–64,69,Core
+CH003121,Nagaland,Northeast,55–64,102,Established
+CH003122,Punjab,North,65+,68,Core
+CH003123,Sikkim,Northeast,25–34,53,Premium
+CH003124,Maharashtra,West,45–54,111,Established
+CH003125,Gujarat,West,45–54,56,Established
+CH003126,Telangana,South,18–24,96,Core
+CH003127,Haryana,North,25–34,130,Established
+CH003128,Punjab,North,55–64,50,Established
+CH003129,Tripura,Northeast,45–54,26,Premium
+CH003130,Chhattisgarh,Central,35–44,33,New
+CH003131,West Bengal,East,18–24,112,Established
+CH003132,Nagaland,Northeast,25–34,78,New
+CH003133,Telangana,South,35–44,53,Established
+CH003134,Chhattisgarh,Central,35–44,39,Established
+CH003135,Rajasthan,North,25–34,47,Core
+CH003136,Telangana,South,25–34,91,Core
+CH003137,Manipur,Northeast,25–34,48,Core
+CH003138,Goa,West,45–54,92,Core
+CH003139,Mizoram,Northeast,18–24,23,Core
+CH003140,Tamil Nadu,South,35–44,28,Established
+CH003141,Goa,West,18–24,90,Core
+CH003142,West Bengal,East,65+,112,Core
+CH003143,Bihar,East,55–64,181,Core
+CH003144,Goa,West,55–64,26,Core
+CH003145,Haryana,North,25–34,20,Core
+CH003146,Telangana,South,65+,61,Established
+CH003147,Uttarakhand,North,65+,55,Core
+CH003148,Sikkim,Northeast,25–34,69,Premium
+CH003149,Karnataka,South,25–34,53,Established
+CH003150,Rajasthan,North,65+,97,Established
+CH003151,Arunachal Pradesh,Northeast,25–34,60,New
+CH003152,Andhra Pradesh,South,25–34,55,Core
+CH003153,Uttar Pradesh,North,25–34,37,Established
+CH003154,Uttar Pradesh,North,45–54,89,Established
+CH003155,Jharkhand,East,65+,49,Established
+CH003156,West Bengal,East,35–44,88,Established
+CH003157,Gujarat,West,25–34,153,Established
+CH003158,Himachal Pradesh,North,18–24,240,Premium
+CH003159,Assam,Northeast,65+,84,Core
+CH003160,Gujarat,West,35–44,160,Established
+CH003161,Jharkhand,East,45–54,67,Established
+CH003162,Mizoram,Northeast,65+,88,Established
+CH003163,Goa,West,55–64,86,Established
+CH003164,Rajasthan,North,35–44,120,Core
+CH003165,West Bengal,East,65+,73,Core
+CH003166,Sikkim,Northeast,25–34,152,Core
+CH003167,Manipur,Northeast,25–34,35,Premium
+CH003168,Karnataka,South,35–44,213,Established
+CH003169,Maharashtra,West,25–34,57,Core
+CH003170,Manipur,Northeast,25–34,99,Established
+CH003171,Haryana,North,65+,110,New
+CH003172,Andhra Pradesh,South,18–24,187,Premium
+CH003173,Uttar Pradesh,North,35–44,109,Core
+CH003174,Kerala,South,18–24,105,Established
+CH003175,Haryana,North,65+,120,Core
+CH003176,Telangana,South,55–64,78,Premium
+CH003177,Chhattisgarh,Central,25–34,178,Established
+CH003178,Gujarat,West,35–44,39,Core
+CH003179,Himachal Pradesh,North,45–54,74,Established
+CH003180,Nagaland,Northeast,55–64,52,Core
+CH003181,Nagaland,Northeast,65+,169,Established
+CH003182,Assam,Northeast,25–34,40,Core
+CH003183,Odisha,East,25–34,51,Established
+CH003184,Tripura,Northeast,55–64,86,Established
+CH003185,Punjab,North,25–34,37,Established
+CH003186,Haryana,North,25–34,86,Core
+CH003187,Sikkim,Northeast,45–54,62,Established
+CH003188,Maharashtra,West,25–34,130,Core
+CH003189,Madhya Pradesh,Central,18–24,183,Core
+CH003190,Rajasthan,North,25–34,82,New
+CH003191,West Bengal,East,45–54,67,Core
+CH003192,Madhya Pradesh,Central,18–24,74,Established
+CH003193,Tripura,Northeast,35–44,38,Core
+CH003194,Nagaland,Northeast,65+,66,New
+CH003195,Telangana,South,55–64,70,Core
+CH003196,Jharkhand,East,65+,117,Core
+CH003197,Maharashtra,West,35–44,106,Core
+CH003198,Maharashtra,West,65+,80,Premium
+CH003199,Andhra Pradesh,South,35–44,226,Established
+CH003200,Manipur,Northeast,45–54,150,Established
+CH003201,Karnataka,South,65+,107,Core
+CH003202,Punjab,North,55–64,56,Established
+CH003203,Assam,Northeast,55–64,70,Established
+CH003204,Telangana,South,55–64,25,Core
+CH003205,Mizoram,Northeast,25–34,150,New
+CH003206,Meghalaya,Northeast,45–54,72,New
+CH003207,Assam,Northeast,25–34,72,Premium
+CH003208,Goa,West,55–64,69,Core
+CH003209,Arunachal Pradesh,Northeast,55–64,60,Established
+CH003210,Gujarat,West,35–44,53,Core
+CH003211,Andhra Pradesh,South,45–54,116,Core
+CH003212,Sikkim,Northeast,25–34,24,Established
+CH003213,Jharkhand,East,45–54,92,Core
+CH003214,Meghalaya,Northeast,25–34,65,Established
+CH003215,Karnataka,South,65+,34,Core
+CH003216,Nagaland,Northeast,35–44,73,Core
+CH003217,Goa,West,25–34,25,Established
+CH003218,Arunachal Pradesh,Northeast,45–54,91,Core
+CH003219,Telangana,South,25–34,97,Core
+CH003220,Madhya Pradesh,Central,65+,118,Premium
+CH003221,Uttarakhand,North,55–64,171,Established
+CH003222,Tripura,Northeast,55–64,49,Core
+CH003223,Mizoram,Northeast,35–44,77,Core
+CH003224,Haryana,North,45–54,99,Established
+CH003225,Tamil Nadu,South,18–24,85,Established
+CH003226,West Bengal,East,55–64,121,Core
+CH003227,Assam,Northeast,35–44,73,Premium
+CH003228,Andhra Pradesh,South,65+,49,Core
+CH003229,Uttar Pradesh,North,35–44,62,Established
+CH003230,Kerala,South,25–34,47,Core
+CH003231,Maharashtra,West,55–64,31,Core
+CH003232,Himachal Pradesh,North,35–44,37,Core
+CH003233,Arunachal Pradesh,Northeast,35–44,105,Established
+CH003234,Odisha,East,65+,112,New
+CH003235,Chhattisgarh,Central,18–24,77,Core
+CH003236,Chhattisgarh,Central,55–64,45,Premium
+CH003237,West Bengal,East,25–34,60,Established
+CH003238,Uttar Pradesh,North,35–44,57,Core
+CH003239,Sikkim,Northeast,35–44,114,Core
+CH003240,Jharkhand,East,25–34,74,Premium
+CH003241,Andhra Pradesh,South,18–24,80,Established
+CH003242,Tamil Nadu,South,55–64,78,Established
+CH003243,Haryana,North,25–34,139,Established
+CH003244,Arunachal Pradesh,Northeast,55–64,87,Core
+CH003245,Kerala,South,25–34,240,Established
+CH003246,Meghalaya,Northeast,45–54,83,New
+CH003247,Jharkhand,East,55–64,16,Premium
+CH003248,Odisha,East,45–54,23,Core
+CH003249,Tripura,Northeast,35–44,50,New
+CH003250,Tamil Nadu,South,65+,122,Established
+CH003251,Jharkhand,East,18–24,111,Established
+CH003252,Gujarat,West,45–54,116,Established
+CH003253,Sikkim,Northeast,35–44,60,New
+CH003254,Nagaland,Northeast,35–44,77,Core
+CH003255,Manipur,Northeast,65+,51,Established
+CH003256,Tamil Nadu,South,25–34,81,Core
+CH003257,Sikkim,Northeast,55–64,52,Core
+CH003258,Tripura,Northeast,65+,95,Established
+CH003259,Sikkim,Northeast,45–54,238,Established
+CH003260,Sikkim,Northeast,25–34,165,Established
+CH003261,Maharashtra,West,45–54,103,Core
+CH003262,Goa,West,45–54,179,Core
+CH003263,Punjab,North,35–44,98,Premium
+CH003264,Uttarakhand,North,65+,34,Established
+CH003265,Uttar Pradesh,North,45–54,41,Core
+CH003266,Goa,West,55–64,111,Established
+CH003267,Manipur,Northeast,25–34,8,New
+CH003268,Mizoram,Northeast,45–54,126,Core
+CH003269,West Bengal,East,35–44,18,New
+CH003270,Karnataka,South,35–44,35,Core
+CH003271,Karnataka,South,18–24,111,Established
+CH003272,Arunachal Pradesh,Northeast,25–34,74,Established
+CH003273,Tripura,Northeast,55–64,37,New
+CH003274,Manipur,Northeast,25–34,38,Core
+CH003275,Nagaland,Northeast,25–34,133,Established
+CH003276,Himachal Pradesh,North,25–34,21,Premium
+CH003277,Gujarat,West,45–54,89,Established
+CH003278,Rajasthan,North,35–44,69,New
+CH003279,Telangana,South,55–64,129,Core
+CH003280,Odisha,East,45–54,38,Established
+CH003281,Tamil Nadu,South,55–64,39,Established
+CH003282,Chhattisgarh,Central,45–54,47,Core
+CH003283,Nagaland,Northeast,35–44,121,Established
+CH003284,Tamil Nadu,South,45–54,134,Established
+CH003285,Mizoram,Northeast,35–44,65,Core
+CH003286,Haryana,North,55–64,90,Established
+CH003287,Haryana,North,35–44,141,Established
+CH003288,Bihar,East,18–24,50,Core
+CH003289,Sikkim,Northeast,35–44,106,Core
+CH003290,Assam,Northeast,45–54,47,Established
+CH003291,Haryana,North,35–44,21,Core
+CH003292,Uttarakhand,North,35–44,66,New
+CH003293,Sikkim,Northeast,45–54,64,Core
+CH003294,Haryana,North,35–44,54,Established
+CH003295,Punjab,North,65+,113,Core
+CH003296,Bihar,East,25–34,115,New
+CH003297,Goa,West,35–44,115,Established
+CH003298,Rajasthan,North,35–44,169,Established
+CH003299,Tripura,Northeast,25–34,76,Established
+CH003300,Manipur,Northeast,45–54,226,Core
+CH003301,Goa,West,35–44,58,Established
+CH003302,Arunachal Pradesh,Northeast,35–44,93,Established
+CH003303,Maharashtra,West,45–54,94,Premium
+CH003304,Sikkim,Northeast,55–64,71,Core
+CH003305,Odisha,East,35–44,57,Core
+CH003306,Meghalaya,Northeast,35–44,146,Established
+CH003307,Manipur,Northeast,25–34,210,New
+CH003308,Uttar Pradesh,North,65+,101,Established
+CH003309,Assam,Northeast,35–44,35,Established
+CH003310,Karnataka,South,55–64,33,New
+CH003311,Sikkim,Northeast,18–24,48,Established
+CH003312,Telangana,South,25–34,86,Premium
+CH003313,Bihar,East,55–64,112,Premium
+CH003314,Meghalaya,Northeast,45–54,240,Established
+CH003315,Sikkim,Northeast,25–34,118,Established
+CH003316,Telangana,South,65+,30,Premium
+CH003317,Manipur,Northeast,65+,27,Premium
+CH003318,Jharkhand,East,45–54,49,New
+CH003319,Uttar Pradesh,North,35–44,92,Established
+CH003320,Gujarat,West,25–34,106,New
+CH003321,Uttarakhand,North,25–34,38,Established
+CH003322,Maharashtra,West,35–44,53,Established
+CH003323,Manipur,Northeast,35–44,148,New
+CH003324,Bihar,East,25–34,34,Established
+CH003325,Odisha,East,65+,102,Premium
+CH003326,Punjab,North,65+,68,Established
+CH003327,Telangana,South,25–34,96,Core
+CH003328,Goa,West,35–44,95,New
+CH003329,Tripura,Northeast,35–44,47,Core
+CH003330,Arunachal Pradesh,Northeast,25–34,53,New
+CH003331,Arunachal Pradesh,Northeast,45–54,214,Established
+CH003332,West Bengal,East,45–54,79,Established
+CH003333,Mizoram,Northeast,55–64,184,Established
+CH003334,Haryana,North,55–64,69,Established
+CH003335,Rajasthan,North,35–44,82,Premium
+CH003336,Mizoram,Northeast,25–34,120,Core
+CH003337,Himachal Pradesh,North,25–34,99,New
+CH003338,Himachal Pradesh,North,65+,126,Core
+CH003339,Rajasthan,North,25–34,69,Established
+CH003340,Maharashtra,West,55–64,140,Established
+CH003341,Bihar,East,45–54,69,Core
+CH003342,Tripura,Northeast,25–34,10,Established
+CH003343,Madhya Pradesh,Central,35–44,36,Core
+CH003344,Goa,West,35–44,164,Core
+CH003345,Nagaland,Northeast,18–24,92,Established
+CH003346,Goa,West,45–54,114,New
+CH003347,Sikkim,Northeast,55–64,109,Core
+CH003348,Uttarakhand,North,18–24,196,Core
+CH003349,Mizoram,Northeast,35–44,80,New
+CH003350,Tripura,Northeast,35–44,50,Core
+CH003351,Nagaland,Northeast,25–34,93,Premium
+CH003352,Tamil Nadu,South,65+,18,Established
+CH003353,Karnataka,South,18–24,149,Premium
+CH003354,Uttarakhand,North,45–54,109,Core
+CH003355,Odisha,East,65+,61,Established
+CH003356,Mizoram,Northeast,55–64,119,Core
+CH003357,Manipur,Northeast,45–54,71,Core
+CH003358,Maharashtra,West,45–54,138,Premium
+CH003359,Mizoram,Northeast,45–54,44,Established
+CH003360,Tripura,Northeast,35–44,142,Established
+CH003361,Karnataka,South,55–64,59,Core
+CH003362,Maharashtra,West,35–44,18,Established
+CH003363,Uttar Pradesh,North,25–34,101,Premium
+CH003364,Tripura,Northeast,35–44,38,Core
+CH003365,Odisha,East,55–64,38,Premium
+CH003366,Haryana,North,55–64,113,New
+CH003367,Gujarat,West,35–44,71,Established
+CH003368,Gujarat,West,25–34,99,New
+CH003369,Karnataka,South,18–24,81,Core
+CH003370,Andhra Pradesh,South,25–34,85,Premium
+CH003371,Madhya Pradesh,Central,35–44,38,Established
+CH003372,Andhra Pradesh,South,45–54,123,Established
+CH003373,Karnataka,South,18–24,95,Core
+CH003374,Chhattisgarh,Central,35–44,80,Core
+CH003375,Sikkim,Northeast,18–24,40,Core
+CH003376,West Bengal,East,45–54,59,Established
+CH003377,Tripura,Northeast,25–34,161,Premium
+CH003378,Tamil Nadu,South,65+,29,Established
+CH003379,Goa,West,18–24,82,New
+CH003380,Rajasthan,North,45–54,114,Established
+CH003381,Rajasthan,North,35–44,87,Core
+CH003382,Assam,Northeast,18–24,27,Premium
+CH003383,Odisha,East,35–44,60,Core
+CH003384,Meghalaya,Northeast,55–64,65,Established
+CH003385,Bihar,East,35–44,150,New
+CH003386,Tripura,Northeast,35–44,67,Core
+CH003387,Odisha,East,55–64,152,Core
+CH003388,Himachal Pradesh,North,25–34,68,New
+CH003389,Bihar,East,55–64,127,Core
+CH003390,Assam,Northeast,65+,26,Core
+CH003391,Haryana,North,55–64,111,Established
+CH003392,Himachal Pradesh,North,65+,121,Core
+CH003393,Kerala,South,18–24,45,Established
+CH003394,Odisha,East,35–44,97,Core
+CH003395,Andhra Pradesh,South,25–34,120,Core
+CH003396,Haryana,North,25–34,87,Premium
+CH003397,Uttar Pradesh,North,18–24,123,Core
+CH003398,Sikkim,Northeast,65+,27,Core
+CH003399,Karnataka,South,45–54,139,Established
+CH003400,Arunachal Pradesh,Northeast,65+,129,Established
+CH003401,Sikkim,Northeast,35–44,147,Premium
+CH003402,Gujarat,West,55–64,115,Established
+CH003403,Maharashtra,West,35–44,36,New
+CH003404,Jharkhand,East,25–34,99,Core
+CH003405,Manipur,Northeast,35–44,106,Core
+CH003406,Manipur,Northeast,45–54,113,Core
+CH003407,Bihar,East,25–34,33,Core
+CH003408,Tripura,Northeast,55–64,80,Established
+CH003409,Goa,West,35–44,82,Established
+CH003410,Himachal Pradesh,North,45–54,32,Premium
+CH003411,Rajasthan,North,35–44,119,Established
+CH003412,Kerala,South,25–34,63,Established
+CH003413,Manipur,Northeast,65+,81,Core
+CH003414,Madhya Pradesh,Central,55–64,23,New
+CH003415,Uttarakhand,North,25–34,94,Core
+CH003416,Kerala,South,35–44,48,New
+CH003417,Madhya Pradesh,Central,55–64,21,Established
+CH003418,Himachal Pradesh,North,45–54,81,Established
+CH003419,Goa,West,25–34,50,New
+CH003420,Tamil Nadu,South,45–54,28,Premium
+CH003421,Sikkim,Northeast,55–64,23,Core
+CH003422,Andhra Pradesh,South,65+,86,Core
+CH003423,Uttarakhand,North,35–44,170,Established
+CH003424,Chhattisgarh,Central,25–34,76,Core
+CH003425,Himachal Pradesh,North,45–54,77,New
+CH003426,Manipur,Northeast,45–54,61,Established
+CH003427,Madhya Pradesh,Central,55–64,118,Core
+CH003428,Himachal Pradesh,North,45–54,60,Core
+CH003429,Karnataka,South,35–44,23,Premium
+CH003430,Goa,West,25–34,52,New
+CH003431,Jharkhand,East,45–54,69,Core
+CH003432,Assam,Northeast,65+,24,Established
+CH003433,Mizoram,Northeast,25–34,106,Premium
+CH003434,West Bengal,East,35–44,91,Core
+CH003435,Chhattisgarh,Central,65+,81,Core
+CH003436,Nagaland,Northeast,65+,45,New
+CH003437,Manipur,Northeast,18–24,29,Established
+CH003438,Nagaland,Northeast,18–24,93,New
+CH003439,Sikkim,Northeast,25–34,49,Established
+CH003440,Jharkhand,East,18–24,55,Established
+CH003441,Nagaland,Northeast,45–54,120,Premium
+CH003442,Haryana,North,65+,107,Premium
+CH003443,Karnataka,South,45–54,22,Established
+CH003444,Uttar Pradesh,North,35–44,38,Established
+CH003445,Sikkim,Northeast,18–24,76,New
+CH003446,Arunachal Pradesh,Northeast,65+,53,Core
+CH003447,Sikkim,Northeast,65+,87,Core
+CH003448,Haryana,North,45–54,195,Premium
+CH003449,Nagaland,Northeast,45–54,82,Core
+CH003450,Meghalaya,Northeast,25–34,90,Core
+CH003451,Sikkim,Northeast,25–34,82,Core
+CH003452,Madhya Pradesh,Central,45–54,171,Core
+CH003453,Telangana,South,45–54,54,Core
+CH003454,Himachal Pradesh,North,35–44,240,Established
+CH003455,Manipur,Northeast,45–54,39,Premium
+CH003456,Rajasthan,North,55–64,63,New
+CH003457,Odisha,East,55–64,123,Established
+CH003458,Kerala,South,55–64,151,Premium
+CH003459,Uttarakhand,North,55–64,86,Premium
+CH003460,Arunachal Pradesh,Northeast,25–34,108,Premium
+CH003461,Bihar,East,55–64,139,Core
+CH003462,Karnataka,South,55–64,42,Core
+CH003463,Odisha,East,55–64,37,Established
+CH003464,Chhattisgarh,Central,18–24,91,Core
+CH003465,Nagaland,Northeast,18–24,127,Established
+CH003466,Nagaland,Northeast,25–34,33,Established
+CH003467,Madhya Pradesh,Central,45–54,149,Established
+CH003468,Telangana,South,45–54,72,Premium
+CH003469,Nagaland,Northeast,35–44,101,Established
+CH003470,Uttar Pradesh,North,25–34,80,New
+CH003471,Odisha,East,35–44,59,Core
+CH003472,Goa,West,25–34,72,Established
+CH003473,Uttar Pradesh,North,25–34,33,New
+CH003474,Meghalaya,Northeast,45–54,125,Core
+CH003475,Arunachal Pradesh,Northeast,35–44,40,Premium
+CH003476,Kerala,South,25–34,35,Established
+CH003477,Jharkhand,East,18–24,34,Premium
+CH003478,Andhra Pradesh,South,45–54,178,Core
+CH003479,Goa,West,25–34,174,Core
+CH003480,Nagaland,Northeast,45–54,54,New
+CH003481,Telangana,South,55–64,70,New
+CH003482,Mizoram,Northeast,45–54,49,Premium
+CH003483,Chhattisgarh,Central,45–54,82,Core
+CH003484,Jharkhand,East,18–24,76,Core
+CH003485,Tripura,Northeast,35–44,240,New
+CH003486,Telangana,South,35–44,43,Premium
+CH003487,Gujarat,West,35–44,22,Established
+CH003488,Nagaland,Northeast,18–24,109,New
+CH003489,Goa,West,35–44,15,Core
+CH003490,Tripura,Northeast,35–44,96,Established
+CH003491,Madhya Pradesh,Central,25–34,137,Established
+CH003492,Kerala,South,45–54,67,Established
+CH003493,Bihar,East,35–44,160,Core
+CH003494,Haryana,North,55–64,101,Core
+CH003495,Goa,West,18–24,102,Premium
+CH003496,Rajasthan,North,55–64,84,Established
+CH003497,Himachal Pradesh,North,55–64,57,Core
+CH003498,Andhra Pradesh,South,35–44,17,Established
+CH003499,Himachal Pradesh,North,35–44,84,Core
+CH003500,Punjab,North,18–24,240,Core
+CH003501,Uttar Pradesh,North,45–54,47,Established
+CH003502,Goa,West,45–54,101,Core
+CH003503,Rajasthan,North,35–44,25,Premium
+CH003504,Bihar,East,35–44,65,Core
+CH003505,Assam,Northeast,45–54,233,Premium
+CH003506,Uttarakhand,North,45–54,81,Established
+CH003507,Uttarakhand,North,55–64,89,Established
+CH003508,Uttar Pradesh,North,25–34,75,Core
+CH003509,Himachal Pradesh,North,55–64,59,Established
+CH003510,Madhya Pradesh,Central,35–44,13,Established
+CH003511,Goa,West,45–54,53,Core
+CH003512,Odisha,East,65+,117,Established
+CH003513,Assam,Northeast,18–24,99,Core
+CH003514,Telangana,South,25–34,143,Core
+CH003515,Meghalaya,Northeast,55–64,133,Established
+CH003516,Nagaland,Northeast,35–44,89,Core
+CH003517,Arunachal Pradesh,Northeast,55–64,162,Core
+CH003518,Uttar Pradesh,North,45–54,98,Established
+CH003519,Andhra Pradesh,South,45–54,78,Established
+CH003520,Rajasthan,North,25–34,222,Core
+CH003521,Kerala,South,55–64,59,Premium
+CH003522,Odisha,East,35–44,112,Established
+CH003523,Arunachal Pradesh,Northeast,65+,93,Premium
+CH003524,Chhattisgarh,Central,55–64,153,Premium
+CH003525,Andhra Pradesh,South,18–24,17,Core
+CH003526,Chhattisgarh,Central,65+,156,Core
+CH003527,Karnataka,South,65+,87,New
+CH003528,Manipur,Northeast,25–34,92,Core
+CH003529,Nagaland,Northeast,55–64,106,New
+CH003530,Uttarakhand,North,65+,128,Core
+CH003531,Gujarat,West,35–44,74,Premium
+CH003532,Assam,Northeast,55–64,34,Premium
+CH003533,Manipur,Northeast,45–54,68,Core
+CH003534,Arunachal Pradesh,Northeast,35–44,56,Established
+CH003535,Chhattisgarh,Central,35–44,64,Established
+CH003536,Jharkhand,East,25–34,133,Core
+CH003537,Gujarat,West,35–44,69,New
+CH003538,Gujarat,West,25–34,217,Established
+CH003539,Sikkim,Northeast,35–44,85,Premium
+CH003540,Maharashtra,West,35–44,36,Established
+CH003541,Karnataka,South,45–54,37,Established
+CH003542,Andhra Pradesh,South,25–34,42,Established
+CH003543,Maharashtra,West,35–44,87,Core
+CH003544,Gujarat,West,25–34,91,New
+CH003545,Madhya Pradesh,Central,45–54,40,Established
+CH003546,Nagaland,Northeast,35–44,52,Established
+CH003547,Maharashtra,West,45–54,78,Core
+CH003548,Uttarakhand,North,45–54,27,Core
+CH003549,West Bengal,East,45–54,84,Core
+CH003550,Tripura,Northeast,55–64,95,Established
+CH003551,Arunachal Pradesh,Northeast,65+,121,Premium
+CH003552,Sikkim,Northeast,18–24,72,Premium
+CH003553,Nagaland,Northeast,25–34,155,New
+CH003554,Nagaland,Northeast,45–54,86,Established
+CH003555,Gujarat,West,55–64,40,Core
+CH003556,Haryana,North,55–64,108,Core
+CH003557,Haryana,North,55–64,37,Premium
+CH003558,Goa,West,65+,55,Premium
+CH003559,Odisha,East,45–54,79,Premium
+CH003560,Manipur,Northeast,45–54,54,Established
+CH003561,Punjab,North,35–44,78,Core
+CH003562,Rajasthan,North,45–54,26,Core
+CH003563,Uttar Pradesh,North,45–54,64,Established
+CH003564,Assam,Northeast,35–44,73,New
+CH003565,Karnataka,South,65+,46,Established
+CH003566,Tripura,Northeast,35–44,112,Core
+CH003567,Kerala,South,35–44,93,Established
+CH003568,Kerala,South,45–54,157,Core
+CH003569,Tamil Nadu,South,25–34,49,Premium
+CH003570,Maharashtra,West,25–34,130,Established
+CH003571,Punjab,North,55–64,156,New
+CH003572,Arunachal Pradesh,Northeast,25–34,36,Established
+CH003573,Himachal Pradesh,North,45–54,47,Core
+CH003574,Karnataka,South,65+,139,Core
+CH003575,Karnataka,South,18–24,95,Core
+CH003576,Assam,Northeast,35–44,126,New
+CH003577,Telangana,South,25–34,33,Established
+CH003578,Bihar,East,55–64,111,Established
+CH003579,Bihar,East,35–44,202,Established
+CH003580,Bihar,East,45–54,119,Established
+CH003581,Odisha,East,35–44,177,Core
+CH003582,Chhattisgarh,Central,55–64,83,Established
+CH003583,Mizoram,Northeast,18–24,26,Core
+CH003584,Gujarat,West,45–54,145,Established
+CH003585,Arunachal Pradesh,Northeast,25–34,62,Core
+CH003586,Rajasthan,North,18–24,114,Core
+CH003587,Goa,West,45–54,71,Established
+CH003588,Tamil Nadu,South,45–54,41,Established
+CH003589,Gujarat,West,25–34,176,Core
+CH003590,Maharashtra,West,35–44,131,Premium
+CH003591,Meghalaya,Northeast,55–64,177,Premium
+CH003592,Himachal Pradesh,North,45–54,63,New
+CH003593,Mizoram,Northeast,25–34,167,Core
+CH003594,Kerala,South,18–24,57,Established
+CH003595,Assam,Northeast,18–24,139,Established
+CH003596,Uttarakhand,North,45–54,34,New
+CH003597,Telangana,South,35–44,43,Established
+CH003598,Arunachal Pradesh,Northeast,45–54,66,Core
+CH003599,Sikkim,Northeast,18–24,51,Core
+CH003600,Bihar,East,35–44,68,Established

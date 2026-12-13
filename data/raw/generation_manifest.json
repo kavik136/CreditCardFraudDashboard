@@ -1,0 +1,48 @@
+{
+  "seed": 20261212,
+  "base_transaction_count": 30000,
+  "defects": [
+    {
+      "issue": "Exact duplicate transaction records",
+      "target": "transactions",
+      "injected_rows": 45,
+      "handling": "Keep the first copy by transaction_id and record the duplicate."
+    },
+    {
+      "issue": "Missing amount_inr",
+      "target": "transactions",
+      "injected_rows": 12,
+      "handling": "Remove rows missing a critical amount; map missing categorical values to 'unknown'."
+    },
+    {
+      "issue": "Missing channel",
+      "target": "transactions",
+      "injected_rows": 12,
+      "handling": "Remove rows missing a critical amount; map missing categorical values to 'unknown'."
+    },
+    {
+      "issue": "Missing authorization_status",
+      "target": "transactions",
+      "injected_rows": 12,
+      "handling": "Remove rows missing a critical amount; map missing categorical values to 'unknown'."
+    },
+    {
+      "issue": "Negative transaction amount",
+      "target": "transactions",
+      "injected_rows": 12,
+      "handling": "Exclude invalid non-positive amounts and record the rows."
+    },
+    {
+      "issue": "Inconsistent category capitalization",
+      "target": "transactions",
+      "injected_rows": 24,
+      "handling": "Trim and standardize case for categorical fields."
+    },
+    {
+      "issue": "Invalid binary indicator text",
+      "target": "transactions",
+      "injected_rows": 9,
+      "handling": "Map yes/no values to 1/0; default unrecognized signal to unknown (0) and log."
+    }
+  ]
+}
